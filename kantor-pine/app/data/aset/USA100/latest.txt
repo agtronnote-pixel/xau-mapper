@@ -1,5 +1,5 @@
 📊 MAPPING USA100 — Sen, 30 Nov 2026, 06.00 WIB
-Harga: 26376.50 | Bias: BULLISH (43%)
+Harga: 26376.50 | Bias: BULLISH (42%)
 
 ➡️ KEPUTUSAN: TUNGGU
 Pasar buka Senin, 30 Nov, 06.00 WIB. Sinyal sedang (62%). Pantau zona BUY 26262.24–26337.76, jangan paksa entry.
@@ -21,16 +21,16 @@ Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: SELL 26471.99–26547.51
-💪 Kekuatan sinyal: 13% (Lemah) · peluang 47% | RR 1:1.01
+💪 Kekuatan sinyal: 14% (Lemah) · peluang 47% | RR 1:1.01
 SL 26717.42 | TP1 26300.00 | TP2 26126.25 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.15): 26379.39
-+1 jam (07.00): 26382.11
-+4 jam (10.00): 26394.81
-+24 jam (06.00): 26345.04
++15 mnt (06.15): 26379.35
++1 jam (07.00): 26382.03
++4 jam (10.00): 26394.57
++24 jam (06.00): 26345.46
 
 🕒 Jadwal
 06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil

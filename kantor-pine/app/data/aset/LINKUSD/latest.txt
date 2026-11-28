@@ -1,38 +1,38 @@
-📊 MAPPING LINKUSD — Min, 29 Nov 2026, 05.07 WIB
-Harga: 9.0450 | Bias: BEARISH (58%)
+📊 MAPPING LINKUSD — Min, 29 Nov 2026, 06.07 WIB
+Harga: 9.0590 | Bias: BEARISH (59%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal kuat (76%). Pantau zona SELL 9.0662–9.0872, jangan paksa entry.
-💪 Kekuatan 76% (Kuat) · Peluang TP1 duluan 45% (39 sampel backtest)
+Sinyal kuat (77%). Pantau zona SELL 9.0662–9.0872, jangan paksa entry.
+💪 Kekuatan 77% (Kuat) · Peluang TP1 duluan 45% (39 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ momentum jual (RSI H1 35)
-✓ struktur range
+✓ struktur lower high/lower low
 ✕ Penghambat: dolar & yield riil melemah
-❌ Batal bila candle H1 close di atas 9.1343.
+❌ Batal bila candle H1 close di atas 9.1346.
 
 🎯 Utama: SELL 9.0662–9.0872
-💪 Kekuatan sinyal: 76% (Kuat) · peluang 45% | RR 1:1.33
-SL 9.1343 | TP1 9.0000 | TP2 8.9039 | s/d 13.07 WIB
+💪 Kekuatan sinyal: 77% (Kuat) · peluang 45% | RR 1:1.34
+SL 9.1346 | TP1 8.9990 | TP2 8.9030 | s/d 14.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 8.9895–9.0105
-💪 Kekuatan sinyal: 25% (Lemah) · peluang 39% | RR 1:1.33
-SL 8.9424 | TP1 9.0767 | TP2 9.1860 | s/d 13.07 WIB
+🎯 Alternatif: BUY 8.9885–9.0095
+💪 Kekuatan sinyal: 24% (Lemah) · peluang 39% | RR 1:1.34
+SL 8.9411 | TP1 9.0767 | TP2 9.1860 | s/d 14.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (05.22): 9.0438
-+1 jam (06.07): 9.0447
-+4 jam (09.07): 9.0467
-+24 jam (05.07): 9.0547
++15 mnt (06.22): 9.0577
++1 jam (07.07): 9.0587
++4 jam (10.07): 9.0609
++24 jam (06.07): 9.0694
 
 🕒 Jadwal
-05.07–05.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 34%
+06.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 34%
 
-🧱 Level: R 9.7180 · R 9.6957 · R 9.4320 · P 9.3973 · R 9.2480 · R 9.2020 · R 9.1860 · R 9.0990 · R 9.0767 · R 9.0500 · S 9.0000
-❌ Invalidasi: Candle H1 close di atas 9.1343
+🧱 Level: R 9.7180 · R 9.6957 · R 9.4320 · P 9.3973 · R 9.2480 · R 9.2020 · R 9.1860 · R 9.0990 · R 9.0767 · S 9.0500 · S 8.9990
+❌ Invalidasi: Candle H1 close di atas 9.1346
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · LINKUSD · Bukan nasihat keuangan, selalu pakai SL.
