@@ -1,37 +1,38 @@
-📊 MAPPING BTCUSD — Min, 29 Nov 2026, 04.07 WIB
-Harga: 59311.99 | Bias: BEARISH (45%)
+📊 MAPPING BTCUSD — Min, 29 Nov 2026, 05.07 WIB
+Harga: 59287.43 | Bias: BEARISH (52%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 59434.52–59565.48 saat harga menyentuh zona.
-💪 Kekuatan 60% (Sedang) · Peluang TP1 duluan 50% (82 sampel backtest)
+SELL di 59441.85–59558.15 saat harga menyentuh zona.
+💪 Kekuatan 68% (Sedang) · Peluang TP1 duluan 50% (82 sampel backtest)
 ✓ trend H1 & harian turun
+✓ struktur lower high/lower low
 ✓ berita cenderung negatif untuk emas
 ✕ Penghambat: dolar & yield riil melemah
-❌ Batal bila candle H1 close di atas 59860.14.
+❌ Batal bila candle H1 close di atas 59819.83.
 
-🎯 Utama: SELL 59434.52–59565.48
-💪 Kekuatan sinyal: 60% (Sedang) · peluang 50% | RR 1:1.26
-SL 59860.14 | TP1 59047.96 | TP2 58792.37 | s/d 12.07 WIB
+🎯 Utama: SELL 59441.85–59558.15
+💪 Kekuatan sinyal: 68% (Sedang) · peluang 50% | RR 1:1.41
+SL 59819.83 | TP1 59047.96 | TP2 58792.37 | s/d 13.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 59122.86–59253.82
-💪 Kekuatan sinyal: 41% (Lemah) · peluang 47% | RR 1:1.45
-SL 58828.20 | TP1 59711.08 | TP2 60000.00 | s/d 12.07 WIB
+🎯 Alternatif: BUY 59130.19–59246.49
+💪 Kekuatan sinyal: 33% (Lemah) · peluang 47% | RR 1:1.22
+SL 58868.51 | TP1 59580.00 | TP2 60000.00 | s/d 13.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (04.22): 59304.89
-+1 jam (05.07): 59309.98
-+4 jam (08.07): 59311.70
-+24 jam (04.07): 59289.06
++15 mnt (05.22): 59279.20
++1 jam (06.07): 59285.09
++4 jam (09.07): 59287.10
++24 jam (05.07): 59260.85
 
 🕒 Jadwal
-04.07–04.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 43%
+05.07–05.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 43%
 
-🧱 Level: R 62248.91 · R 61850.55 · P 60321.46 · R 60000.00 · R 59711.08 · R 59500.00 · S 59188.34 · S 59047.96 · S 58934.56 · S 58792.37 · S 58394.01
-❌ Invalidasi: Candle H1 close di atas 59860.14
+🧱 Level: R 62248.91 · R 61850.55 · P 60321.46 · R 60000.00 · R 59711.08 · R 59580.00 · R 59500.00 · S 59188.34 · S 59047.96 · S 58934.56 · S 58792.37 · S 58394.01
+❌ Invalidasi: Candle H1 close di atas 59819.83
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · BTCUSD · Bukan nasihat keuangan, selalu pakai SL.
