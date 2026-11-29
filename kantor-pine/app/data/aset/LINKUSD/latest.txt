@@ -1,5 +1,5 @@
-📊 MAPPING LINKUSD — Sen, 30 Nov 2026, 00.07 WIB
-Harga: 9.2320 | Bias: SIDEWAYS (44%)
+📊 MAPPING LINKUSD — Sen, 30 Nov 2026, 00.40 WIB
+Harga: 9.2370 | Bias: SIDEWAYS (45%)
 
 ➡️ KEPUTUSAN: BUY
 BUY di 9.1633–9.2087 saat harga menyentuh zona.
@@ -12,29 +12,30 @@ BUY di 9.1633–9.2087 saat harga menyentuh zona.
 
 🎯 Range: BUY 9.1633–9.2087
 💪 Kekuatan sinyal: 59% (Sedang) · peluang 44% | RR 1:1
-SL 9.0611 | TP1 9.3110 | TP2 9.4200 | s/d 08.07 WIB
+SL 9.0611 | TP1 9.3110 | TP2 9.4200 | s/d 08.40 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Range: SELL 9.2883–9.3337
 💪 Kekuatan sinyal: 39% (Lemah) · peluang 39% | RR 1:1
-SL 9.4359 | TP1 9.1860 | TP2 9.0750 | s/d 08.07 WIB
+SL 9.4359 | TP1 9.1860 | TP2 9.0750 | s/d 08.40 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (00.22): 9.2323
-+1 jam (01.07): 9.2321
-+4 jam (04.07): 9.2317
-+24 jam (00.07): 9.2301
++15 mnt (00.55): 9.2373
++1 jam (01.40): 9.2371
++4 jam (04.40): 9.2367
++24 jam (00.40): 9.2350
 
 🕒 Jadwal
-00.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 31%
-06.07–07.07 WAIT: Likuiditas rendah
-07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
-15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
-20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 43%
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 43%
+00.40–06.10 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 31%
+06.10–07.10 WAIT: Likuiditas rendah
+07.10–15.10 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
+15.10–20.10 ENTRY: Sesi London: entry saat zona tersentuh
+20.10–22.10 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 43%
+22.10–00.10 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 43%
+00.10–00.40 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 
 🧱 Level: R 9.4200 · R 9.3690 · R 9.3110 · R 9.2500 · S 9.1860 · P 9.1550 · S 9.0750 · S 8.9990 · S 8.8900
 ❌ Invalidasi: Candle H1 close di bawah 9.0611
