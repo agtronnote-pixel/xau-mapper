@@ -1,44 +1,43 @@
-📊 MAPPING LINKUSD — Min, 29 Nov 2026, 23.07 WIB
-Harga: 9.2830 | Bias: BULLISH (48%)
+📊 MAPPING LINKUSD — Sen, 30 Nov 2026, 00.07 WIB
+Harga: 9.2320 | Bias: SIDEWAYS (44%)
 
 ➡️ KEPUTUSAN: BUY
-BUY di 9.2275–9.2725 saat harga menyentuh zona.
-💪 Kekuatan 64% (Sedang)
-✓ momentum beli (RSI H1 58)
+BUY di 9.1633–9.2087 saat harga menyentuh zona.
+💪 Kekuatan 59% (Sedang) · Peluang TP1 duluan 44% (15 sampel backtest)
 ✓ struktur higher high/higher low
 ✓ dolar & yield riil melemah
 ✕ Penghambat: trend H1 & harian turun
 ✕ Penghambat: berita cenderung negatif untuk emas
-❌ Batal bila candle H1 close di bawah 9.1262.
+❌ Batal bila candle H1 close di bawah 9.0611.
 
-🎯 Utama: BUY 9.2275–9.2725
-💪 Kekuatan sinyal: 64% (Sedang) | RR 1:1.37
-SL 9.1262 | TP1 9.4200 | TP2 9.6214 | s/d 07.07 WIB
+🎯 Range: BUY 9.1633–9.2087
+💪 Kekuatan sinyal: 59% (Sedang) · peluang 44% | RR 1:1
+SL 9.0611 | TP1 9.3110 | TP2 9.4200 | s/d 08.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: SELL 9.2885–9.3335
-💪 Kekuatan sinyal: 35% (Lemah) · peluang 39% | RR 1:1.01
-SL 9.4348 | TP1 9.1860 | TP2 9.0750 | s/d 07.07 WIB
+🎯 Range: SELL 9.2883–9.3337
+💪 Kekuatan sinyal: 39% (Lemah) · peluang 39% | RR 1:1
+SL 9.4359 | TP1 9.1860 | TP2 9.0750 | s/d 08.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (23.22): 9.2840
-+1 jam (00.07): 9.2833
-+4 jam (03.07): 9.2820
-+24 jam (23.07): 9.2766
++15 mnt (00.22): 9.2323
++1 jam (01.07): 9.2321
++4 jam (04.07): 9.2317
++24 jam (00.07): 9.2301
 
 🕒 Jadwal
-23.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 31%
+00.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 31%
 06.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 43%
-22.07–23.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 43%
+22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 43%
 
-🧱 Level: R 9.4200 · R 9.3690 · R 9.3110 · S 9.2500 · S 9.1860 · P 9.1550 · S 9.0750 · S 8.9990 · S 8.8900
-❌ Invalidasi: Candle H1 close di bawah 9.1262
+🧱 Level: R 9.4200 · R 9.3690 · R 9.3110 · R 9.2500 · S 9.1860 · P 9.1550 · S 9.0750 · S 8.9990 · S 8.8900
+❌ Invalidasi: Candle H1 close di bawah 9.0611
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · LINKUSD · Bukan nasihat keuangan, selalu pakai SL.
