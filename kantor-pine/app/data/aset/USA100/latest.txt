@@ -1,36 +1,36 @@
 📊 MAPPING USA100 — Sen, 30 Nov 2026, 06.00 WIB
-Harga: 26376.50 | Bias: BULLISH (42%)
+Harga: 26765.00 | Bias: BULLISH (53%)
 
-➡️ KEPUTUSAN: TUNGGU
-Pasar buka Senin, 30 Nov, 06.00 WIB. Sinyal sedang (62%). Pantau zona BUY 26262.24–26337.76, jangan paksa entry.
-💪 Kekuatan 62% (Sedang) · Peluang TP1 duluan 46% (74 sampel backtest)
+➡️ KEPUTUSAN: BUY
+Pasar buka Senin, 30 Nov, 06.00 WIB. BUY di 26659.82–26740.18 saat harga menyentuh zona.
+💪 Kekuatan 74% (Kuat) · Peluang TP1 duluan 50% (141 sampel backtest)
 ✓ momentum beli (RSI H1 69)
 ✓ trend H1 & harian naik
 ✓ struktur range
-❌ Batal bila candle H1 close di bawah 26092.33.
+❌ Batal bila candle H1 close di bawah 26479.
 
-🔔 Gap pembukaan (tutup 26376.50)
-• Gap naik — Harga buka di atas 26470.89: Jangan kejar. Bila harga kembali turun di bawah 26470.89 di sesi Asia → peluang SELL menutup gap ke 26376.5. Bila bertahan di atas → tunggu pullback ke harga pembukaan untuk BUY.
-• Tanpa gap / gap kecil — Harga buka di 26282.11–26470.89: Ikuti rencana utama setelah 60 menit pertama.
-• Gap turun — Harga buka di bawah 26282.11: Jangan kejar. Bila harga kembali naik di atas 26282.11 di sesi Asia → peluang BUY menutup gap ke 26376.5. Bila bertahan di bawah → tunggu pullback ke harga pembukaan untuk SELL.
+🔔 Gap pembukaan (tutup 26765.00)
+• Gap naik — Harga buka di atas 26865.46: Jangan kejar. Bila harga kembali turun di bawah 26865.46 di sesi Asia → peluang SELL menutup gap ke 26765. Bila bertahan di atas → tunggu pullback ke harga pembukaan untuk BUY.
+• Tanpa gap / gap kecil — Harga buka di 26664.54–26865.46: Ikuti rencana utama setelah 60 menit pertama.
+• Gap turun — Harga buka di bawah 26664.54: Jangan kejar. Bila harga kembali naik di atas 26664.54 di sesi Asia → peluang BUY menutup gap ke 26765. Bila bertahan di bawah → tunggu pullback ke harga pembukaan untuk SELL.
 
-🎯 Utama: BUY 26262.24–26337.76
-💪 Kekuatan sinyal: 62% (Sedang) · peluang 46% | RR 1:1.01
-SL 26092.33 | TP1 26509.75 | TP2 26949.50 | s/d 14.00 WIB
+🎯 Utama: BUY 26659.82–26740.18
+💪 Kekuatan sinyal: 74% (Kuat) · peluang 50% | RR 1:1.13
+SL 26479.00 | TP1 26949.50 | TP2 27363.00 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: SELL 26471.99–26547.51
-💪 Kekuatan sinyal: 14% (Lemah) · peluang 47% | RR 1:1.01
-SL 26717.42 | TP1 26300.00 | TP2 26126.25 | s/d 14.00 WIB
+🎯 Alternatif: SELL 26909.32–26989.68
+💪 Kekuatan sinyal: 16% (Lemah) · peluang 47% | RR 1:1.13
+SL 27170.50 | TP1 26700.00 | TP2 26558.33 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.15): 26379.35
-+1 jam (07.00): 26382.03
-+4 jam (10.00): 26394.57
-+24 jam (06.00): 26345.46
++15 mnt (06.15): 26768.06
++1 jam (07.00): 26770.93
++4 jam (10.00): 26784.35
++24 jam (06.00): 26731.76
 
 🕒 Jadwal
 06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
@@ -41,8 +41,8 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 00.00–05.00 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 42%
 05.00–06.00 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
 
-🧱 Level: R 27036.00 · R 26949.50 · R 26558.33 · R 26509.75 · R 26400.00 · S 26350.75 · S 26300.00 · S 26208.50 · S 26126.25 · S 25998.00 · P 25792.92 · S 25235.08 · S 25027.50
-❌ Invalidasi: Candle H1 close di bawah 26092.33
-⚠️ Harga spot & candle berbeda 388.50 — cek sumber data · Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Clara
+🧱 Level: R 27036.00 · R 26949.50 · R 26800.00 · S 26700.00 · S 26558.33 · S 26350.75 · S 26208.50 · S 26126.25 · S 25998.00 · P 25792.92 · S 25235.08 · S 25027.50
+❌ Invalidasi: Candle H1 close di bawah 26479
+⚠️ Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Clara
 
 — Kantor Pine · USA100 · Bukan nasihat keuangan, selalu pakai SL.
