@@ -5,15 +5,15 @@
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: BULLISH - Keyakinan 59%
-   Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 30 Nov, 06.00 WIB dari harga penutupan 3668.5. XAUUSD cenderung naik (4/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Utama di 3647.86-3657.5
-   Rencana 0: BUY 3647.86-3657.54 SL 3626.08 TP1 3700.00 TP2 3732.56 - Kekuatan sinyal 75% (Kuat)
+/* Bias: BULLISH - Keyakinan 64%
+   Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 30 Nov, 06.00 WIB dari harga penutupan 3668.5. XAUUSD cenderung naik (4/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Utama di 3653.51-3662.6
+   Rencana 0: BUY 3653.51-3662.69 SL 3632.85 TP1 3700.00 TP2 3733.85 - Kekuatan sinyal 80% (Kuat)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: SELL 3670.16-3679.84 SL 3701.62 TP1 3642.87 TP2 3613.10 - Kekuatan sinyal 18% (Lemah)
+   Rencana 1: SELL 3670.41-3679.59 SL 3700.25 TP1 3648.27 TP2 3610.50 - Kekuatan sinyal 11% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di bawah 3626.08
+   Invalidasi: Candle H1 close di bawah 3632.85
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
@@ -48,14 +48,14 @@ input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
 int      P_TYPE[] = {0, 1};   // 0=BUY 1=SELL
-double   P_ELO[]  = {3647.86, 3670.16};
-double   P_EHI[]  = {3657.54, 3679.84};
-double   P_SL[]   = {3626.08, 3701.62};
-double   P_TP1[]  = {3700.00, 3642.87};
-double   P_TP2[]  = {3732.56, 3613.10};
+double   P_ELO[]  = {3653.51, 3670.41};
+double   P_EHI[]  = {3662.69, 3679.59};
+double   P_SL[]   = {3632.85, 3700.25};
+double   P_TP1[]  = {3700.00, 3648.27};
+double   P_TP2[]  = {3733.85, 3610.50};
 datetime P_EXP[]  = {D'2026.11.30 07:00:00', D'2026.11.30 07:00:00'};
 string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
-int      P_STR[]  = {75, 18};   // kekuatan sinyal %
+int      P_STR[]  = {80, 11};   // kekuatan sinyal %
 int      P_PEL[]  = {53, 48};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.11.27 21:55:00';   // waktu harga acuan mapping (GMT)
 double   REF_PRICE  = 3650.00;
