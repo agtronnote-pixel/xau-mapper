@@ -1,30 +1,30 @@
 //+------------------------------------------------------------------+
-//| KPX_ADAUSD_202611291507.mq5                                      |
+//| KPX_ADAUSD_202611291537.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 29 Nov 2026, 15.07 WIB - ADAUSD 0.14350                 |
+//| Mapping: 29 Nov 2026, 15.37 WIB - ADAUSD 0.14180                 |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
 /* Bias: BEARISH - Keyakinan 61%
-   Ringkasan: ADAUSD cenderung turun (3/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 0.14382-0.14418 (kekuatan sinyal 79% - Kuat).
-   Rencana 0: SELL 0.14382-0.14418 SL 0.14497 TP1 0.14300 TP2 0.14200 - Kekuatan sinyal 79% (Kuat)
+   Ringkasan: ADAUSD cenderung turun (3/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 0.14182-0.14218 (kekuatan sinyal 79% - Kuat).
+   Rencana 0: SELL 0.14182-0.14218 SL 0.14297 TP1 0.14100 TP2 0.13909 - Kekuatan sinyal 79% (Kuat)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: BUY 0.14282-0.14318 SL 0.14203 TP1 0.14400 TP2 0.14470 - Kekuatan sinyal 20% (Lemah)
+   Rencana 1: BUY 0.14082-0.14118 SL 0.14003 TP1 0.14200 TP2 0.14300 - Kekuatan sinyal 19% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di atas 0.14497
+   Invalidasi: Candle H1 close di atas 0.14297
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping ADAUSD 202611291507"
+#property description "Eksekusi otomatis mapping ADAUSD 202611291537"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
 input double InpRiskPercent   = 0.5;   // Risiko per transaksi (% balance), 0 = lot tetap
 input double InpFixedLot      = 0.01;  // Lot tetap (dipakai bila risiko = 0)
 input double InpMaxRiskMult   = 2.0;   // Tolak entry bila lot minimum berisiko > N x risiko yang diatur (modal terlalu kecil)
-input double InpMaxSpread     = 0.00022;  // Spread maksimal (harga)
+input double InpMaxSpread     = 0.00021;  // Spread maksimal (harga)
 input bool   InpOnePosition   = true;  // Hanya 1 posisi terbuka sekaligus
 input group "Entry"
 input bool   InpConfirmCandle = false; // Tunggu candle konfirmasi di zona (false = entry saat harga menyentuh zona, sama dengan backtest)
@@ -48,22 +48,22 @@ input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
 int      P_TYPE[] = {1, 0};   // 0=BUY 1=SELL
-double   P_ELO[]  = {0.14382, 0.14282};
-double   P_EHI[]  = {0.14418, 0.14318};
-double   P_SL[]   = {0.14497, 0.14203};
-double   P_TP1[]  = {0.14300, 0.14400};
-double   P_TP2[]  = {0.14200, 0.14470};
-datetime P_EXP[]  = {D'2026.11.29 16:07:00', D'2026.11.29 16:07:00'};
+double   P_ELO[]  = {0.14182, 0.14082};
+double   P_EHI[]  = {0.14218, 0.14118};
+double   P_SL[]   = {0.14297, 0.14003};
+double   P_TP1[]  = {0.14100, 0.14200};
+double   P_TP2[]  = {0.13909, 0.14300};
+datetime P_EXP[]  = {D'2026.11.29 16:37:00', D'2026.11.29 16:37:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
-int      P_STR[]  = {79, 20};   // kekuatan sinyal %
+int      P_STR[]  = {79, 19};   // kekuatan sinyal %
 int      P_PEL[]  = {-1, 45};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.11.29 08:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 0.14320;
-double   OFFSET_MAX = 0.00143;
+datetime REF_TIME   = D'2026.11.29 08:37:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 0.14230;
+double   OFFSET_MAX = 0.00142;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.11.29 08:07:00';
-datetime MAP_END    = D'2026.11.30 08:07:00';
+datetime MAP_START  = D'2026.11.29 08:37:00';
+datetime MAP_END    = D'2026.11.30 08:37:00';
 
 CTrade   trade;
 string   GVP;
