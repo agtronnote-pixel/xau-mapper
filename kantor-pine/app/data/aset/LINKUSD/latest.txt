@@ -1,40 +1,40 @@
-📊 MAPPING LINKUSD — Min, 29 Nov 2026, 13.07 WIB
-Harga: 9.3070 | Bias: SIDEWAYS (41%)
+📊 MAPPING LINKUSD — Min, 29 Nov 2026, 14.07 WIB
+Harga: 9.2250 | Bias: SIDEWAYS (38%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (53%). Pantau zona BUY 9.2374–9.2626, jangan paksa entry.
-💪 Kekuatan 53% (Sedang)
-✓ momentum beli (RSI H1 66)
-✓ dolar & yield riil melemah
-✕ Penghambat: trend H1 & harian turun
-✕ Penghambat: berita cenderung negatif untuk emas
-❌ Batal bila candle H1 close di bawah 9.1805.
+Sinyal sedang (51%). Pantau zona BUY 9.1887–9.2153, jangan paksa entry.
+💪 Kekuatan 51% (Sedang)
+✓ trend H1 & harian turun
+✓ berita cenderung negatif untuk emas
+✕ Penghambat: momentum beli (RSI H1 58)
+✕ Penghambat: dolar & yield riil melemah
+❌ Batal bila candle H1 close di bawah 9.1288.
 
-🎯 Range: BUY 9.2374–9.2626
-💪 Kekuatan sinyal: 53% (Sedang) | RR 1:1.44
-SL 9.1805 | TP1 9.3500 | TP2 9.4200 | s/d 21.07 WIB
+🎯 Range: BUY 9.1887–9.2153
+💪 Kekuatan sinyal: 51% (Sedang) | RR 1:1.47
+SL 9.1288 | TP1 9.3097 | TP2 9.4200 | s/d 22.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: SELL 9.3374–9.3626
-💪 Kekuatan sinyal: 48% (Lemah) | RR 1:1.44
-SL 9.4195 | TP1 9.2500 | TP2 9.2020 | s/d 21.07 WIB
+🎯 Range: SELL 9.2367–9.2633
+💪 Kekuatan sinyal: 50% (Sedang) | RR 1:1.31
+SL 9.3232 | TP1 9.1543 | TP2 9.0930 | s/d 22.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (13.22): 9.3072
-+1 jam (14.07): 9.3071
-+4 jam (17.07): 9.3067
-+24 jam (13.07): 9.3053
++15 mnt (14.22): 9.2250
++1 jam (15.07): 9.2250
++4 jam (18.07): 9.2250
++24 jam (14.07): 9.2250
 
 🕒 Jadwal
-13.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 34%
+14.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 34%
 06.07–07.07 WAIT: Likuiditas rendah
-07.07–13.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
+07.07–14.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
 
-🧱 Level: R 9.4200 · R 9.3500 · R 9.3097 · S 9.2500 · S 9.2020 · S 9.1860 · P 9.1543 · S 9.0930 · S 9.0750 · S 8.9990 · S 8.8887
-❌ Invalidasi: Candle H1 close di bawah 9.1805
+🧱 Level: R 9.4200 · R 9.3097 · R 9.2500 · S 9.2020 · P 9.1543 · S 9.0930 · S 9.0750 · S 8.9990 · S 8.8887
+❌ Invalidasi: Candle H1 close di bawah 9.1288
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · LINKUSD · Bukan nasihat keuangan, selalu pakai SL.
