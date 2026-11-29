@@ -1,39 +1,39 @@
-📊 MAPPING DOTUSD — Min, 29 Nov 2026, 11.07 WIB
-Harga: 0.63800 | Bias: BEARISH (48%)
+📊 MAPPING DOTUSD — Min, 29 Nov 2026, 12.07 WIB
+Harga: 0.63900 | Bias: BEARISH (47%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 0.64001–0.64199 saat harga menyentuh zona.
-💪 Kekuatan 64% (Sedang)
+SELL di 0.64004–0.64196 saat harga menyentuh zona.
+💪 Kekuatan 59% (Sedang)
 ✓ trend H1 & harian turun
 ✓ berita cenderung negatif untuk emas
 ✕ Penghambat: dolar & yield riil melemah
-❌ Batal bila candle H1 close di atas 0.64643.
+❌ Batal bila candle H1 close di atas 0.64627.
 
-🎯 Utama: SELL 0.64001–0.64199
-💪 Kekuatan sinyal: 64% (Sedang) | RR 1:1.1
-SL 0.64643 | TP1 0.63500 | TP2 0.62633 | s/d 19.07 WIB
+🎯 Utama: SELL 0.64004–0.64196
+💪 Kekuatan sinyal: 59% (Sedang) | RR 1:1.14
+SL 0.64627 | TP1 0.63500 | TP2 0.62633 | s/d 20.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 0.63401–0.63599
-💪 Kekuatan sinyal: 35% (Lemah) · peluang 38% | RR 1:1.1
-SL 0.62957 | TP1 0.64100 | TP2 0.64500 | s/d 19.07 WIB
+🎯 Alternatif: BUY 0.63404–0.63596
+💪 Kekuatan sinyal: 40% (Lemah) | RR 1:1.14
+SL 0.62973 | TP1 0.64100 | TP2 0.64500 | s/d 20.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (11.22): 0.63791
-+1 jam (12.07): 0.63799
-+4 jam (15.07): 0.63798
-+24 jam (11.07): 0.63743
++15 mnt (12.22): 0.63892
++1 jam (13.07): 0.63899
++4 jam (16.07): 0.63898
++24 jam (12.07): 0.63849
 
 🕒 Jadwal
-11.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 49%
+12.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 49%
 06.07–07.07 WAIT: Likuiditas rendah
-07.07–11.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level
+07.07–12.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level
 
 🧱 Level: R 0.66900 · R 0.66233 · P 0.64767 · R 0.64500 · R 0.64100 · S 0.63500 · S 0.63300 · S 0.62633
-❌ Invalidasi: Candle H1 close di atas 0.64643
+❌ Invalidasi: Candle H1 close di atas 0.64627
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · DOTUSD · Bukan nasihat keuangan, selalu pakai SL.

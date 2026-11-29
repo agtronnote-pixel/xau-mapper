@@ -1,40 +1,41 @@
-📊 MAPPING BTCUSD — Min, 29 Nov 2026, 11.07 WIB
-Harga: 59310.89 | Bias: BEARISH (52%)
+📊 MAPPING BTCUSD — Min, 29 Nov 2026, 12.07 WIB
+Harga: 59398.18 | Bias: BEARISH (49%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 59412.44–59503.58 saat harga menyentuh zona.
-💪 Kekuatan 66% (Sedang) · Peluang TP1 duluan 50% (82 sampel backtest)
+SELL di 59416.14–59499.88 saat harga menyentuh zona.
+💪 Kekuatan 60% (Sedang) · Peluang TP1 duluan 50% (82 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ struktur lower high/lower low
 ✓ berita cenderung negatif untuk emas
+✕ Penghambat: momentum beli (RSI H1 45)
 ✕ Penghambat: dolar & yield riil melemah
-❌ Batal bila candle H1 close di atas 59708.66.
+❌ Batal bila candle H1 close di atas 59688.31.
 
-🎯 Utama: SELL 59412.44–59503.58
-💪 Kekuatan sinyal: 66% (Sedang) · peluang 50% | RR 1:1.18
-SL 59708.66 | TP1 59162.85 | TP2 58934.56 | s/d 19.07 WIB
+🎯 Utama: SELL 59416.14–59499.88
+💪 Kekuatan sinyal: 60% (Sedang) · peluang 50% | RR 1:1.28
+SL 59688.31 | TP1 59162.85 | TP2 58934.56 | s/d 20.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 59117.28–59208.42
-💪 Kekuatan sinyal: 34% (Lemah) · peluang 47% | RR 1:1.18
-SL 58912.20 | TP1 59458.01 | TP2 59711.08 | s/d 19.07 WIB
+🎯 Alternatif: BUY 59120.98–59204.72
+💪 Kekuatan sinyal: 40% (Lemah) · peluang 47% | RR 1:1.28
+SL 58932.55 | TP1 59458.01 | TP2 59711.08 | s/d 20.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (11.22): 59304.88
-+1 jam (12.07): 59309.18
-+4 jam (15.07): 59310.65
-+24 jam (11.07): 59291.47
++15 mnt (12.22): 59393.76
++1 jam (13.07): 59396.93
++4 jam (16.07): 59398.00
++24 jam (12.07): 59383.91
 
 🕒 Jadwal
-11.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 43%
+12.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 43%
 06.07–07.07 WAIT: Likuiditas rendah
-07.07–11.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 50%
+07.07–12.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 50%
 
-🧱 Level: R 62248.91 · R 60266.01 · R 60111.17 · R 60000.00 · R 59711.08 · P 59522.86 · R 59458.01 · S 59162.85 · S 59047.96 · S 58934.56 · S 58779.72
-❌ Invalidasi: Candle H1 close di atas 59708.66
+🧱 Level: R 60266.01 · R 60111.17 · R 60000.00 · R 59711.08 · P 59522.86 · R 59458.01 · S 59162.85 · S 59047.96 · S 58934.56 · S 58779.72
+❌ Invalidasi: Candle H1 close di atas 59688.31
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · BTCUSD · Bukan nasihat keuangan, selalu pakai SL.
