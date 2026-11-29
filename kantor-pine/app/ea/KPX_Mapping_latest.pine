@@ -24,7 +24,6 @@ if barstate.islast and not drawn
         drawLine(3605.10, color.green, "S Swing high H1", false)
         drawLine(3590.20, color.green, "S Swing high H1", false)
         drawLine(3577.47, color.green, "S S1 harian", false)
-        drawLine(3564.00, color.green, "S Swing low H1", false)
         drawLine(3557.90, color.green, "S Low kemarin (PDL)", false)
         drawLine(3549.20, color.green, "S Swing low H1", false)
     if showPlans
@@ -32,7 +31,7 @@ if barstate.islast and not drawn
         drawLine(3614.96, color.red, "SL BUY", true)
         drawLine(3653.63, color.blue, "TP1 BUY", true)
         drawLine(3675.00, color.blue, "TP2 BUY", true)
-        box.new(bar_index - 20, 3677.81 + offset, bar_index + 40, 3672.19 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 30%", text_color=color.red, text_size=size.small)
+        box.new(bar_index - 20, 3677.81 + offset, bar_index + 40, 3672.19 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 31%", text_color=color.red, text_size=size.small)
         drawLine(3690.47, color.red, "SL SELL", true)
         drawLine(3651.80, color.blue, "TP1 SELL", true)
         drawLine(3630.43, color.blue, "TP2 SELL", true)
