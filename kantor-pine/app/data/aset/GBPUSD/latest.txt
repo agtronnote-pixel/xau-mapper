@@ -1,4 +1,4 @@
-📊 MAPPING GBPUSD — Sen, 30 Nov 2026, 05.07 WIB
+📊 MAPPING GBPUSD — Sen, 30 Nov 2026, 06.07 WIB
 Harga: 1.31053 | Bias: SIDEWAYS (43%)
 
 ➡️ KEPUTUSAN: JANGAN TRADING
@@ -7,22 +7,22 @@ Data harga basi — tunggu sampai data kembali normal.
 ✕ Penghambat: dolar & yield riil melemah
 
 📈 Proyeksi
-+15 mnt (05.22): 1.31053
-+1 jam (06.07): 1.31053
-+4 jam (09.07): 1.31052
-+24 jam (05.07): 1.31052
++15 mnt (06.22): 1.31053
++1 jam (07.07): 1.31053
++4 jam (10.07): 1.31052
++24 jam (06.07): 1.31052
 
 🕒 Jadwal
-05.07–06.07 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
 06.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 52%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+05.07–06.07 WAIT: Likuiditas rendah
 
 🧱 Level: R 1.31500 · R 1.31351 · R 1.31306 · R 1.31250 · R 1.31172 · P 1.31085 · S 1.31000 · S 1.30964 · S 1.30921 · S 1.30820 · S 1.30500
 ❌ Invalidasi: Tidak ada skenario aktif
-⚠️ Data harga basi (2828 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Kabar, Clara
+⚠️ Data harga basi (2888 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Kabar, Clara
 
 — Kantor Pine · GBPUSD · Bukan nasihat keuangan, selalu pakai SL.
