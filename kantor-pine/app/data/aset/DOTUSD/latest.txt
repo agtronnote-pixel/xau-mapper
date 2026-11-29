@@ -1,42 +1,42 @@
-📊 MAPPING DOTUSD — Min, 29 Nov 2026, 21.07 WIB
-Harga: 0.63900 | Bias: BEARISH (42%)
+📊 MAPPING DOTUSD — Min, 29 Nov 2026, 22.07 WIB
+Harga: 0.64000 | Bias: BEARISH (41%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (53%). Pantau zona SELL 0.64084–0.64316, jangan paksa entry.
+Sinyal sedang (53%). Pantau zona SELL 0.64281–0.64519, jangan paksa entry.
 💪 Kekuatan 53% (Sedang)
 ✓ trend H1 & harian turun
 ✓ berita cenderung negatif untuk emas
-✕ Penghambat: momentum beli (RSI H1 50)
+✕ Penghambat: momentum beli (RSI H1 52)
 ✕ Penghambat: dolar & yield riil melemah
-❌ Batal bila candle H1 close di atas 0.64837.
+❌ Batal bila candle H1 close di atas 0.65053.
 
-🎯 Utama: SELL 0.64084–0.64316
-💪 Kekuatan sinyal: 53% (Sedang) | RR 1:1.1
-SL 0.64837 | TP1 0.63500 | TP2 0.62700 | s/d 05.07 WIB
+🎯 Utama: SELL 0.64281–0.64519
+💪 Kekuatan sinyal: 53% (Sedang) | RR 1:1.38
+SL 0.65053 | TP1 0.63500 | TP2 0.62700 | s/d 06.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 0.63384–0.63616
-💪 Kekuatan sinyal: 46% (Lemah) | RR 1:1.1
-SL 0.62863 | TP1 0.64200 | TP2 0.64800 | s/d 05.07 WIB
+🎯 Alternatif: BUY 0.63381–0.63619
+💪 Kekuatan sinyal: 48% (Lemah) | RR 1:1.38
+SL 0.62847 | TP1 0.64400 | TP2 0.64800 | s/d 06.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (21.22): 0.63894
-+1 jam (22.07): 0.63897
-+4 jam (01.07): 0.63891
-+24 jam (21.07): 0.63850
++15 mnt (22.22): 0.63995
++1 jam (23.07): 0.63997
++4 jam (02.07): 0.63993
++24 jam (22.07): 0.63956
 
 🕒 Jadwal
-21.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 48%
+22.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 48%
 06.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
-20.07–21.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
+20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 
-🧱 Level: R 0.66900 · R 0.66300 · P 0.64800 · R 0.64500 · R 0.64200 · R 0.64000 · S 0.63500 · S 0.63300 · S 0.62700 · S 0.62100
-❌ Invalidasi: Candle H1 close di atas 0.64837
+🧱 Level: R 0.66900 · R 0.66300 · P 0.64800 · R 0.64400 · R 0.64100 · S 0.63500 · S 0.63300 · S 0.62700 · S 0.62100
+❌ Invalidasi: Candle H1 close di atas 0.65053
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · DOTUSD · Bukan nasihat keuangan, selalu pakai SL.
