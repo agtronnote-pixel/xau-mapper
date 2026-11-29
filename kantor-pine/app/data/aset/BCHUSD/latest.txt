@@ -1,40 +1,40 @@
-📊 MAPPING BCHUSD — Min, 29 Nov 2026, 09.07 WIB
-Harga: 214.00 | Bias: BULLISH (61%)
+📊 MAPPING BCHUSD — Min, 29 Nov 2026, 10.07 WIB
+Harga: 212.30 | Bias: BULLISH (52%)
 
 ➡️ KEPUTUSAN: BUY
-BUY di 212.48–213.32 saat harga menyentuh zona.
-💪 Kekuatan 78% (Kuat) · Peluang TP1 duluan 52% (189 sampel backtest)
-✓ momentum beli (RSI H1 69)
-✓ struktur range
+BUY di 210.57–211.43 saat harga menyentuh zona.
+💪 Kekuatan 69% (Sedang) · Peluang TP1 duluan 52% (84 sampel backtest)
+✓ momentum beli (RSI H1 66)
 ✓ trend belum jelas
+✓ dolar & yield riil melemah
 ✕ Penghambat: berita cenderung negatif untuk emas
-❌ Batal bila candle H1 close di bawah 210.6.
+❌ Batal bila candle H1 close di bawah 208.65.
 
-🎯 Utama: BUY 212.48–213.32
-💪 Kekuatan sinyal: 78% (Kuat) · peluang 52% | RR 1:1.35
-SL 210.60 | TP1 216.00 | TP2 219.80 | s/d 17.07 WIB
+🎯 Utama: BUY 210.57–211.43
+💪 Kekuatan sinyal: 69% (Sedang) · peluang 52% | RR 1:1.28
+SL 208.65 | TP1 214.00 | TP2 218.05 | s/d 18.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: SELL 214.55–215.39
-💪 Kekuatan sinyal: 23% (Lemah) · peluang 42% | RR 1:1.29
-SL 217.27 | TP1 212.00 | TP2 210.20 | s/d 17.07 WIB
+🎯 Alternatif: SELL 212.47–213.33
+💪 Kekuatan sinyal: 32% (Lemah) · peluang 42% | RR 1:1.15
+SL 215.25 | TP1 210.20 | TP2 207.40 | s/d 18.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (09.22): 214.03
-+1 jam (10.07): 214.00
-+4 jam (13.07): 214.03
-+24 jam (09.07): 214.05
++15 mnt (10.22): 212.32
++1 jam (11.07): 212.30
++4 jam (14.07): 212.31
++24 jam (10.07): 212.33
 
 🕒 Jadwal
-09.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 44%
+10.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 44%
 06.07–07.07 WAIT: Likuiditas rendah
-07.07–09.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 44%
+07.07–10.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 44%
 
-🧱 Level: R 216.00 · R 214.97 · S 214.00 · S 212.90 · S 212.00 · S 211.00 · S 210.20 · P 209.43 · S 207.40 · S 205.97 · S 205.00 · S 203.90
-❌ Invalidasi: Candle H1 close di bawah 210.6
+🧱 Level: R 214.97 · R 214.00 · R 212.90 · S 212.00 · S 211.00 · S 210.20 · P 209.43 · S 207.40 · S 205.97 · S 205.00 · S 203.90
+❌ Invalidasi: Candle H1 close di bawah 208.65
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · BCHUSD · Bukan nasihat keuangan, selalu pakai SL.
