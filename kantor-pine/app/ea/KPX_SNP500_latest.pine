@@ -26,17 +26,17 @@ if barstate.islast and not drawn
         drawLine(7131.33, color.gray, "P Pivot harian", false)
         drawLine(7038.67, color.green, "S S1 harian", false)
     if showPlans
-        box.new(bar_index - 20, 7307.14 + offset, bar_index + 40, 7292.86 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 79%", text_color=color.green, text_size=size.small)
-        drawLine(7260.72, color.red, "SL BUY", true)
-        drawLine(7358.92, color.blue, "TP1 BUY", true)
-        drawLine(7417.84, color.blue, "TP2 BUY", true)
-        box.new(bar_index - 20, 7332.14 + offset, bar_index + 40, 7317.86 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 12%", text_color=color.red, text_size=size.small)
-        drawLine(7364.28, color.red, "SL SELL", true)
+        box.new(bar_index - 20, 7307.15 + offset, bar_index + 40, 7292.85 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 79%", text_color=color.green, text_size=size.small)
+        drawLine(7260.69, color.red, "SL BUY", true)
+        drawLine(7358.97, color.blue, "TP1 BUY", true)
+        drawLine(7417.93, color.blue, "TP2 BUY", true)
+        box.new(bar_index - 20, 7332.15 + offset, bar_index + 40, 7317.85 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 12%", text_color=color.red, text_size=size.small)
+        drawLine(7364.31, color.red, "SL SELL", true)
         drawLine(7280.17, color.blue, "TP1 SELL", true)
         drawLine(7250.25, color.blue, "TP2 SELL", true)
 
-inZone0 = close >= 7292.86 + offset and close <= 7307.14 + offset
+inZone0 = close >= 7292.85 + offset and close <= 7307.15 + offset
 alertcondition(inZone0 and not inZone0[1], "KPX BUY Utama: masuk zona", "SNP500 masuk zona BUY {{close}} - EA entry")
-inZone1 = close >= 7317.86 + offset and close <= 7332.14 + offset
+inZone1 = close >= 7317.85 + offset and close <= 7332.15 + offset
 alertcondition(inZone1 and not inZone1[1], "KPX SELL Alternatif: masuk zona", "SNP500 masuk zona SELL {{close}} - EA entry")
 plot(na, "KPX")

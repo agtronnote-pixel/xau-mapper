@@ -6,14 +6,14 @@
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
 /* Bias: BULLISH - Keyakinan 55%
-   Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 30 Nov, 06.00 WIB dari harga penutupan 7308.25. SNP500 cenderung naik (4/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Utama di 7292.86-7307.
-   Rencana 0: BUY 7292.86-7307.14 SL 7260.72 TP1 7358.92 TP2 7417.84 - Kekuatan sinyal 79% (Kuat)
+   Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 30 Nov, 06.00 WIB dari harga penutupan 7308.25. SNP500 cenderung naik (4/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Utama di 7292.85-7307.
+   Rencana 0: BUY 7292.85-7307.15 SL 7260.69 TP1 7358.97 TP2 7417.93 - Kekuatan sinyal 79% (Kuat)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: SELL 7317.86-7332.14 SL 7364.28 TP1 7280.17 TP2 7250.25 - Kekuatan sinyal 12% (Lemah)
+   Rencana 1: SELL 7317.85-7332.15 SL 7364.31 TP1 7280.17 TP2 7250.25 - Kekuatan sinyal 12% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di bawah 7260.72
+   Invalidasi: Candle H1 close di bawah 7260.69
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
@@ -48,11 +48,11 @@ input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
 int      P_TYPE[] = {0, 1};   // 0=BUY 1=SELL
-double   P_ELO[]  = {7292.86, 7317.86};
-double   P_EHI[]  = {7307.14, 7332.14};
-double   P_SL[]   = {7260.72, 7364.28};
-double   P_TP1[]  = {7358.92, 7280.17};
-double   P_TP2[]  = {7417.84, 7250.25};
+double   P_ELO[]  = {7292.85, 7317.85};
+double   P_EHI[]  = {7307.15, 7332.15};
+double   P_SL[]   = {7260.69, 7364.31};
+double   P_TP1[]  = {7358.97, 7280.17};
+double   P_TP2[]  = {7417.93, 7250.25};
 datetime P_EXP[]  = {D'2026.11.30 07:00:00', D'2026.11.30 07:00:00'};
 string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
 int      P_STR[]  = {79, 12};   // kekuatan sinyal %

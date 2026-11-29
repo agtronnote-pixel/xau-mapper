@@ -27,17 +27,17 @@ if barstate.islast and not drawn
         drawLine(25235.08, color.green, "S S1 harian", false)
         drawLine(25027.50, color.green, "S Low kemarin (PDL)", false)
     if showPlans
-        box.new(bar_index - 20, 26740.18 + offset, bar_index + 40, 26659.82 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 74%", text_color=color.green, text_size=size.small)
-        drawLine(26479.00, color.red, "SL BUY", true)
+        box.new(bar_index - 20, 26740.23 + offset, bar_index + 40, 26659.78 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 74%", text_color=color.green, text_size=size.small)
+        drawLine(26478.77, color.red, "SL BUY", true)
         drawLine(26949.50, color.blue, "TP1 BUY", true)
-        drawLine(27363.00, color.blue, "TP2 BUY", true)
-        box.new(bar_index - 20, 26989.68 + offset, bar_index + 40, 26909.32 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 16%", text_color=color.red, text_size=size.small)
-        drawLine(27170.50, color.red, "SL SELL", true)
+        drawLine(27363.71, color.blue, "TP2 BUY", true)
+        box.new(bar_index - 20, 26989.73 + offset, bar_index + 40, 26909.28 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 16%", text_color=color.red, text_size=size.small)
+        drawLine(27170.74, color.red, "SL SELL", true)
         drawLine(26700.00, color.blue, "TP1 SELL", true)
         drawLine(26558.33, color.blue, "TP2 SELL", true)
 
-inZone0 = close >= 26659.82 + offset and close <= 26740.18 + offset
+inZone0 = close >= 26659.78 + offset and close <= 26740.23 + offset
 alertcondition(inZone0 and not inZone0[1], "KPX BUY Utama: masuk zona", "USA100 masuk zona BUY {{close}} - EA entry")
-inZone1 = close >= 26909.32 + offset and close <= 26989.68 + offset
+inZone1 = close >= 26909.28 + offset and close <= 26989.73 + offset
 alertcondition(inZone1 and not inZone1[1], "KPX SELL Alternatif: masuk zona", "USA100 masuk zona SELL {{close}} - EA entry")
 plot(na, "KPX")
