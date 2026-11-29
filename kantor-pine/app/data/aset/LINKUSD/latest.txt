@@ -1,40 +1,40 @@
-📊 MAPPING LINKUSD — Min, 29 Nov 2026, 15.37 WIB
-Harga: 9.1920 | Bias: SIDEWAYS (38%)
+📊 MAPPING LINKUSD — Min, 29 Nov 2026, 16.07 WIB
+Harga: 9.1680 | Bias: BEARISH (39%)
 
-➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (51%). Pantau zona SELL 9.2361–9.2639, jangan paksa entry.
-💪 Kekuatan 51% (Sedang)
+➡️ KEPUTUSAN: SELL
+SELL di 9.1862–9.2178 saat harga menyentuh zona.
+💪 Kekuatan 56% (Sedang)
 ✓ trend H1 & harian turun
 ✓ berita cenderung negatif untuk emas
 ✕ Penghambat: dolar & yield riil melemah
-❌ Batal bila candle H1 close di atas 9.3263.
+❌ Batal bila candle H1 close di atas 9.2889.
 
-🎯 Range: SELL 9.2361–9.2639
-💪 Kekuatan sinyal: 51% (Sedang) | RR 1:1.25
-SL 9.3263 | TP1 9.1543 | TP2 9.0930 | s/d 23.37 WIB
+🎯 Utama: SELL 9.1862–9.2178
+💪 Kekuatan sinyal: 56% (Sedang) | RR 1:1.17
+SL 9.2889 | TP1 9.1000 | TP2 8.9990 | s/d 00.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: BUY 9.1404–9.1682
-💪 Kekuatan sinyal: 49% (Lemah) | RR 1:1.25
-SL 9.0780 | TP1 9.2500 | TP2 9.3097 | s/d 23.37 WIB
+🎯 Alternatif: BUY 9.0842–9.1158
+💪 Kekuatan sinyal: 44% (Lemah) | RR 1:1.17
+SL 9.0131 | TP1 9.2020 | TP2 9.3097 | s/d 00.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (15.52): 9.1916
-+1 jam (16.37): 9.1919
-+4 jam (19.37): 9.1926
-+24 jam (15.37): 9.1956
++15 mnt (16.22): 9.1674
++1 jam (17.07): 9.1678
++4 jam (20.07): 9.1689
++24 jam (16.07): 9.1732
 
 🕒 Jadwal
-15.37–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 34%
+16.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 34%
 06.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
-15.07–15.37 ENTRY: Sesi London: entry saat zona tersentuh
+15.07–16.07 ENTRY: Sesi London: entry saat zona tersentuh
 
-🧱 Level: R 9.4200 · R 9.3097 · R 9.2500 · R 9.2020 · P 9.1543 · S 9.0930 · S 9.0750 · S 8.9990 · S 8.8887
-❌ Invalidasi: Candle H1 close di atas 9.3263
+🧱 Level: R 9.4200 · R 9.3097 · R 9.2020 · P 9.1543 · S 9.1000 · S 9.0750 · S 8.9990 · S 8.8887
+❌ Invalidasi: Candle H1 close di atas 9.2889
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · LINKUSD · Bukan nasihat keuangan, selalu pakai SL.
