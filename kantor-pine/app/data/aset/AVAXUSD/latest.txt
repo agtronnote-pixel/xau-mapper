@@ -1,41 +1,41 @@
-📊 MAPPING AVAXUSD — Sen, 30 Nov 2026, 16.07 WIB
-Harga: 6.4030 | Bias: BEARISH (46%)
+📊 MAPPING AVAXUSD — Sen, 30 Nov 2026, 17.07 WIB
+Harga: 6.3900 | Bias: BEARISH (54%)
 
 ➡️ KEPUTUSAN: TUNGGU
 Sistem belum punya keunggulan teruji di AVAXUSD (uji backtest -0.05R per trade). Pakai sebagai peta level saja — zona SELL 6.436–6.466.
-💪 Kekuatan 65% (Sedang) · Peluang TP1 duluan 42% (21 sampel backtest)
+💪 Kekuatan 73% (Kuat) · Peluang TP1 duluan 49% (29 sampel backtest)
 ✓ trend H1 & harian turun
+✓ momentum jual (RSI H1 44)
 ✓ struktur lower high/lower low
-✓ berita cenderung negatif untuk emas
 ✕ Penghambat: dolar & yield riil melemah
 ❌ Batal bila candle H1 close di atas 6.5334.
 
 🎯 Utama: SELL 6.4360–6.4660
-💪 Kekuatan sinyal: 65% (Sedang) · peluang 42% | RR 1:1.23
-SL 6.5334 | TP1 6.3500 | TP2 6.2500 | s/d 00.07 WIB
+💪 Kekuatan sinyal: 73% (Kuat) · peluang 49% | RR 1:1.23
+SL 6.5334 | TP1 6.3500 | TP2 6.2500 | s/d 01.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: BUY 6.3350–6.3650
-💪 Kekuatan sinyal: 35% (Lemah) · peluang 42% | RR 1:1.23
-SL 6.2676 | TP1 6.4510 | TP2 6.5180 | s/d 00.07 WIB
+💪 Kekuatan sinyal: 27% (Lemah) · peluang 42% | RR 1:1.23
+SL 6.2676 | TP1 6.4510 | TP2 6.5180 | s/d 01.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (16.22): 6.4019
-+1 jam (17.07): 6.4037
-+4 jam (20.07): 6.4094
-+24 jam (16.07): 6.4422
++15 mnt (17.22): 6.3885
++1 jam (18.07): 6.3909
++4 jam (21.07): 6.3989
++24 jam (17.07): 6.4438
 
 🕒 Jadwal
-16.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
+17.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 36%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 36%
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 34%
-15.07–16.07 ENTRY: Sesi London: entry saat zona tersentuh
+15.07–17.07 ENTRY: Sesi London: entry saat zona tersentuh
 
 🧱 Level: R 6.5640 · R 6.5180 · R 6.4760 · R 6.4510 · P 6.3983 · S 6.3500 · S 6.2500
 ❌ Invalidasi: Candle H1 close di atas 6.5334

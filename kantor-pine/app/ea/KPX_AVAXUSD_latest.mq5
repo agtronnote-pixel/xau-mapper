@@ -1,23 +1,23 @@
 //+------------------------------------------------------------------+
-//| KPX_AVAXUSD_202611301607.mq5                                     |
+//| KPX_AVAXUSD_202611301707.mq5                                     |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 30 Nov 2026, 16.07 WIB - AVAXUSD 6.4030                 |
+//| Mapping: 30 Nov 2026, 17.07 WIB - AVAXUSD 6.3900                 |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: BEARISH - Keyakinan 46%
-   Ringkasan: AVAXUSD cenderung turun (2/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 6.436-6.466 (kekuatan sinyal 65% - Sedang).
-   Rencana 0: SELL 6.4360-6.4660 SL 6.5334 TP1 6.3500 TP2 6.2500 - Kekuatan sinyal 65% (Sedang)
+/* Bias: BEARISH - Keyakinan 54%
+   Ringkasan: AVAXUSD cenderung turun (3/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 6.436-6.466 (kekuatan sinyal 73% - Kuat).
+   Rencana 0: SELL 6.4360-6.4660 SL 6.5334 TP1 6.3500 TP2 6.2500 - Kekuatan sinyal 73% (Kuat)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: BUY 6.3350-6.3650 SL 6.2676 TP1 6.4510 TP2 6.5180 - Kekuatan sinyal 35% (Lemah)
+   Rencana 1: BUY 6.3350-6.3650 SL 6.2676 TP1 6.4510 TP2 6.5180 - Kekuatan sinyal 27% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
    Invalidasi: Candle H1 close di atas 6.5334
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping AVAXUSD 202611301607"
+#property description "Eksekusi otomatis mapping AVAXUSD 202611301707"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {6.4660, 6.3650};
 double   P_SL[]   = {6.5334, 6.2676};
 double   P_TP1[]  = {6.3500, 6.4510};
 double   P_TP2[]  = {6.2500, 6.5180};
-datetime P_EXP[]  = {D'2026.11.30 17:07:00', D'2026.11.30 17:07:00'};
+datetime P_EXP[]  = {D'2026.11.30 18:07:00', D'2026.11.30 18:07:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
-int      P_STR[]  = {65, 35};   // kekuatan sinyal %
+int      P_STR[]  = {73, 27};   // kekuatan sinyal %
 int      P_PEL[]  = {-1, 42};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.11.30 09:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 6.4080;
-double   OFFSET_MAX = 0.0640;
+datetime REF_TIME   = D'2026.11.30 10:07:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 6.3830;
+double   OFFSET_MAX = 0.0639;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.11.30 09:07:00';
-datetime MAP_END    = D'2026.12.01 09:07:00';
+datetime MAP_START  = D'2026.11.30 10:07:00';
+datetime MAP_END    = D'2026.12.01 10:07:00';
 
 CTrade   trade;
 string   GVP;
