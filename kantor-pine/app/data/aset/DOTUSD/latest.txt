@@ -1,4 +1,4 @@
-📊 MAPPING DOTUSD — Sel, 1 Des 2026, 04.07 WIB
+📊 MAPPING DOTUSD — Sel, 1 Des 2026, 04.14 WIB
 Harga: 0.64400 | Bias: SIDEWAYS (39%)
 
 ➡️ KEPUTUSAN: TUNGGU
@@ -12,30 +12,30 @@ Sinyal sedang (50%). Pantau zona BUY 0.6362–0.6398, jangan paksa entry.
 
 🎯 Range: BUY 0.63620–0.63980
 💪 Kekuatan sinyal: 50% (Sedang) | RR 1:1.11
-SL 0.62810 | TP1 0.64900 | TP2 0.66770 | s/d 12.07 WIB
+SL 0.62810 | TP1 0.64900 | TP2 0.66770 | s/d 12.14 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Range: SELL 0.64720–0.65080
 💪 Kekuatan sinyal: 50% (Sedang) | RR 1:1.11
-SL 0.65890 | TP1 0.63800 | TP2 0.63167 | s/d 12.07 WIB
+SL 0.65890 | TP1 0.63800 | TP2 0.63167 | s/d 12.14 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (04.22): 0.64395
-+1 jam (05.07): 0.64397
-+4 jam (08.07): 0.64394
-+24 jam (04.07): 0.64346
++15 mnt (04.29): 0.64395
++1 jam (05.14): 0.64397
++4 jam (08.14): 0.64394
++24 jam (04.14): 0.64346
 
 🕒 Jadwal
-04.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.07–07.07 WAIT: Likuiditas rendah
-07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level
-15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
-20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
-00.07–04.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+04.14–05.14 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+05.14–07.14 WAIT: Likuiditas rendah
+07.14–15.14 WAIT: Sesi Asia: gerakan relatif kecil, pantau level
+15.14–20.14 ENTRY: Sesi London: entry saat zona tersentuh
+20.14–22.14 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
+22.14–00.14 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
+00.14–04.14 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 
 🧱 Level: R 0.64900 · R 0.64500 · S 0.63800 · S 0.63500 · P 0.63167 · S 0.61400
 ❌ Invalidasi: Candle H1 close di bawah 0.6281
