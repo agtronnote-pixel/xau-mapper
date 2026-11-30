@@ -1,40 +1,41 @@
-📊 MAPPING GBPUSD — Sel, 1 Des 2026, 05.07 WIB
+📊 MAPPING GBPUSD — Sel, 1 Des 2026, 06.07 WIB
 Harga: 1.30931 | Bias: BEARISH (41%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 1.30934–1.30984 saat harga menyentuh zona.
+SELL di 1.30935–1.30983 saat harga menyentuh zona.
 💪 Kekuatan 56% (Sedang) · Peluang TP1 duluan 48% (15 sampel backtest)
 ✓ trend H1 & harian turun
-❌ Batal bila candle H1 close di atas 1.31098.
+❌ Batal bila candle H1 close di atas 1.31092.
 
-🎯 Utama: SELL 1.30934–1.30984
-💪 Kekuatan sinyal: 56% (Sedang) · peluang 48% | RR 1:1.58
-SL 1.31098 | TP1 1.30739 | TP2 1.30514 | s/d 13.07 WIB
+🎯 Utama: SELL 1.30935–1.30983
+💪 Kekuatan sinyal: 56% (Sedang) · peluang 48% | RR 1:1.65
+SL 1.31092 | TP1 1.30739 | TP2 1.30514 | s/d 14.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 1.30840–1.30890
-💪 Kekuatan sinyal: 31% (Lemah) · peluang 54% | RR 1:1.5
-SL 1.30726 | TP1 1.31074 | TP2 1.31172 | s/d 13.07 WIB
+🎯 Alternatif: BUY 1.30841–1.30889
+💪 Kekuatan sinyal: 32% (Lemah) · peluang 54% | RR 1:1.5
+SL 1.30732 | TP1 1.31065 | TP2 1.31172 | s/d 14.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (05.22): 1.30932
-+1 jam (06.07): 1.30930
-+4 jam (09.07): 1.30923
-+24 jam (05.07): 1.30928
++15 mnt (06.22): 1.30932
++1 jam (07.07): 1.30930
++4 jam (10.07): 1.30924
++24 jam (06.07): 1.30929
 
 🕒 Jadwal
-05.07–07.07 WAIT: Likuiditas rendah
+06.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 54%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+05.07–06.07 WAIT: Likuiditas rendah
 
-🧱 Level: R 1.31500 · R 1.31172 · R 1.31000 · R 1.30959 · S 1.30912 · S 1.30865 · S 1.30739 · P 1.30514 · S 1.30448 · S 1.30163 · S 1.30069
-❌ Invalidasi: Candle H1 close di atas 1.31098
-⚠️ Harga spot & candle berbeda 0.00516 — cek sumber data · Agent tanpa data cukup: Clara
+🧱 Level: R 1.31500 · R 1.31172 · R 1.30989 · R 1.30959 · S 1.30912 · S 1.30865 · S 1.30739 · P 1.30514 · S 1.30448 · S 1.30163 · S 1.30069
+❌ Invalidasi: Candle H1 close di atas 1.31092
+⚠️ Harga spot & candle berbeda 0.00509 — cek sumber data · Agent tanpa data cukup: Clara
 
 — Kantor Pine · GBPUSD · Bukan nasihat keuangan, selalu pakai SL.
