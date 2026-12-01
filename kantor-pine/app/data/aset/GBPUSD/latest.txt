@@ -1,39 +1,39 @@
-📊 MAPPING GBPUSD — Rab, 2 Des 2026, 02.07 WIB
-Harga: 1.30412 | Bias: BEARISH (55%)
+📊 MAPPING GBPUSD — Rab, 2 Des 2026, 03.07 WIB
+Harga: 1.30412 | Bias: BEARISH (54%)
 
 ➡️ KEPUTUSAN: SELL
 SELL di 1.3042–1.30476 saat harga menyentuh zona.
 💪 Kekuatan 74% (Kuat) · Peluang TP1 duluan 58% (16 sampel backtest)
-✓ momentum jual (RSI H1 30)
 ✓ trend H1 & harian turun
+✓ momentum jual (RSI H1 32)
 ❌ Batal bila candle H1 close di atas 1.30603.
 
 🎯 Utama: SELL 1.30420–1.30476
 💪 Kekuatan sinyal: 74% (Kuat) · peluang 58% | RR 1:1.84
-SL 1.30603 | TP1 1.30163 | TP2 1.30069 | s/d 10.07 WIB
+SL 1.30603 | TP1 1.30163 | TP2 1.30069 | s/d 11.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: BUY 1.30352–1.30408
-💪 Kekuatan sinyal: 28% (Lemah) · peluang 53% | RR 1:1.36
-SL 1.30225 | TP1 1.30591 | TP2 1.30865 | s/d 10.07 WIB
+💪 Kekuatan sinyal: 29% (Lemah) · peluang 53% | RR 1:1.36
+SL 1.30225 | TP1 1.30591 | TP2 1.30865 | s/d 11.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (02.22): 1.30413
-+1 jam (03.07): 1.30409
-+4 jam (06.07): 1.30398
-+24 jam (02.07): 1.30406
++15 mnt (03.22): 1.30413
++1 jam (04.07): 1.30409
++4 jam (07.07): 1.30399
++24 jam (03.07): 1.30406
 
 🕒 Jadwal
-02.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 55%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
-00.07–02.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+00.07–03.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 
 🧱 Level: R 1.31000 · R 1.30959 · R 1.30921 · R 1.30865 · R 1.30591 · P 1.30514 · R 1.30448 · S 1.30380 · S 1.30163 · S 1.30115 · S 1.30069 · S 1.30000
 ❌ Invalidasi: Candle H1 close di atas 1.30603
