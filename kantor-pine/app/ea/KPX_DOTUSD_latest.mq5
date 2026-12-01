@@ -1,23 +1,23 @@
 //+------------------------------------------------------------------+
-//| KPX_DOTUSD_202612011307.mq5                                      |
+//| KPX_DOTUSD_202612011407.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 1 Des 2026, 13.07 WIB - DOTUSD 0.67200                  |
+//| Mapping: 1 Des 2026, 14.07 WIB - DOTUSD 0.67000                  |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: BULLISH - Keyakinan 45%
-   Ringkasan: DOTUSD cenderung naik (2/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Utama di 0.664-0.668 (kekuatan sinyal 65% - Sedang).
-   Rencana 0: BUY 0.66400-0.66800 SL 0.65500 TP1 0.68200 TP2 0.69900 - Kekuatan sinyal 65% (Sedang)
+/* Bias: BULLISH - Keyakinan 44%
+   Ringkasan: DOTUSD cenderung naik (2/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Utama di 0.66409-0.66791 (kekuatan sinyal 65% - Sedang).
+   Rencana 0: BUY 0.66409-0.66791 SL 0.65548 TP1 0.68200 TP2 0.69756 - Kekuatan sinyal 65% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: SELL 0.67333-0.67733 SL 0.68633 TP1 0.65883 TP2 0.65067 - Kekuatan sinyal 37% (Lemah)
+   Rencana 1: SELL 0.67342-0.67724 SL 0.68585 TP1 0.65955 TP2 0.65067 - Kekuatan sinyal 38% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di bawah 0.655
+   Invalidasi: Candle H1 close di bawah 0.65548
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping DOTUSD 202612011307"
+#property description "Eksekusi otomatis mapping DOTUSD 202612011407"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -29,7 +29,7 @@ input bool   InpOnePosition   = true;  // Hanya 1 posisi terbuka sekaligus
 input group "Entry"
 input bool   InpConfirmCandle = false; // Tunggu candle konfirmasi di zona (false = entry saat harga menyentuh zona, sama dengan backtest)
 input ENUM_TIMEFRAMES InpConfirmTF = PERIOD_M15; // Timeframe candle konfirmasi
-input double InpZoneTolerance = 0.00100;  // Toleransi di luar zona entry (harga)
+input double InpZoneTolerance = 0.00096;  // Toleransi di luar zona entry (harga)
 input bool   InpAutoOffset    = true;  // Hitung selisih harga broker vs mapping otomatis
 input double InpPriceOffset   = 0.00;  // Selisih manual (dipakai bila otomatis mati/gagal)
 input bool   InpSemuaSinyal   = false; // true = jalankan SEMUA rencana: abaikan filter kekuatan, peluang, keunggulan aset & batas risiko lot (untuk akun demo)
@@ -38,7 +38,7 @@ input int    InpMinStrength   = 55;    // Kekuatan sinyal minimal (%) untuk entr
 input group "Manajemen posisi"
 input double InpPartialPct    = 50;    // % lot ditutup saat TP1
 input bool   InpMoveToBE      = true;  // Geser SL ke entry setelah TP1
-input double InpBEBuffer      = 0.00020;  // Buffer break-even (harga)
+input double InpBEBuffer      = 0.00019;  // Buffer break-even (harga)
 input bool   InpCloseAtEnd    = false; // Tutup semua posisi saat mapping berakhir
 input group "Keamanan"
 input bool   InpAllowReal     = false; // Izinkan trading di akun RIIL (default: hanya akun demo)
@@ -48,22 +48,22 @@ input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
 int      P_TYPE[] = {0, 1};   // 0=BUY 1=SELL
-double   P_ELO[]  = {0.66400, 0.67333};
-double   P_EHI[]  = {0.66800, 0.67733};
-double   P_SL[]   = {0.65500, 0.68633};
-double   P_TP1[]  = {0.68200, 0.65883};
-double   P_TP2[]  = {0.69900, 0.65067};
-datetime P_EXP[]  = {D'2026.12.01 14:07:00', D'2026.12.01 14:07:00'};
+double   P_ELO[]  = {0.66409, 0.67342};
+double   P_EHI[]  = {0.66791, 0.67724};
+double   P_SL[]   = {0.65548, 0.68585};
+double   P_TP1[]  = {0.68200, 0.65955};
+double   P_TP2[]  = {0.69756, 0.65067};
+datetime P_EXP[]  = {D'2026.12.01 15:07:00', D'2026.12.01 15:07:00'};
 string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
-int      P_STR[]  = {65, 37};   // kekuatan sinyal %
+int      P_STR[]  = {65, 38};   // kekuatan sinyal %
 int      P_PEL[]  = {-1, 41};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.01 06:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 0.67200;
-double   OFFSET_MAX = 0.00672;
+datetime REF_TIME   = D'2026.12.01 07:07:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 0.67100;
+double   OFFSET_MAX = 0.00670;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.01 06:07:00';
-datetime MAP_END    = D'2026.12.02 06:07:00';
+datetime MAP_START  = D'2026.12.01 07:07:00';
+datetime MAP_END    = D'2026.12.02 07:07:00';
 
 CTrade   trade;
 string   GVP;
