@@ -1,42 +1,42 @@
-📊 MAPPING SNP500 — Sel, 1 Des 2026, 12.07 WIB
-Harga: 7365.25 | Bias: BULLISH (39%)
+📊 MAPPING SNP500 — Sel, 1 Des 2026, 13.07 WIB
+Harga: 7360.75 | Bias: BULLISH (39%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (60%). Pantau zona BUY 7345.17–7356.33, jangan paksa entry.
+Sinyal sedang (60%). Pantau zona BUY 7345.76–7355.74, jangan paksa entry.
 💪 Kekuatan 60% (Sedang) · Peluang TP1 duluan 44% (72 sampel backtest)
 ✓ struktur higher high/higher low
-❌ Batal bila candle H1 close di bawah 7320.07.
+❌ Batal bila candle H1 close di bawah 7323.32.
 
-🎯 Utama: BUY 7345.17–7356.33
-💪 Kekuatan sinyal: 60% (Sedang) · peluang 44% | RR 1:1.08
-SL 7320.07 | TP1 7383.75 | TP2 7400.00 | s/d 20.07 WIB
+🎯 Utama: BUY 7345.76–7355.74
+💪 Kekuatan sinyal: 60% (Sedang) · peluang 44% | RR 1:1.2
+SL 7323.32 | TP1 7383.75 | TP2 7433.04 | s/d 21.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: SELL 7368.92–7380.08
-💪 Kekuatan sinyal: 40% (Lemah) · peluang 47% | RR 1:1.25
-SL 7405.18 | TP1 7336.00 | TP2 7317.75 | s/d 20.07 WIB
+🎯 Alternatif: SELL 7369.51–7379.49
+💪 Kekuatan sinyal: 41% (Lemah) · peluang 47% | RR 1:1.4
+SL 7401.93 | TP1 7336.00 | TP2 7317.75 | s/d 21.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (12.22): 7365.54
-+1 jam (13.07): 7365.32
-+4 jam (16.07): 7364.81
-+24 jam (12.07): 7360.37
++15 mnt (13.22): 7360.99
++1 jam (14.07): 7360.81
++4 jam (17.07): 7360.38
++24 jam (13.07): 7356.63
 
 🕒 Jadwal
-12.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
+13.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 39%
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 50%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 50%
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 40%
 05.07–06.07 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
 06.07–07.07 WAIT: Likuiditas rendah
-07.07–12.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
+07.07–13.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
 
-🧱 Level: R 7400.00 · R 7391.00 · R 7383.75 · R 7374.50 · S 7362.00 · P 7350.75 · S 7336.00 · S 7317.75 · S 7310.50 · S 7250.25 · S 7222.75
-❌ Invalidasi: Candle H1 close di bawah 7320.07
+🧱 Level: R 7391.00 · R 7383.75 · R 7374.50 · R 7362.00 · P 7350.75 · S 7336.00 · S 7325.00 · S 7317.75 · S 7310.50 · S 7222.75
+❌ Invalidasi: Candle H1 close di bawah 7323.32
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · SNP500 · Bukan nasihat keuangan, selalu pakai SL.
