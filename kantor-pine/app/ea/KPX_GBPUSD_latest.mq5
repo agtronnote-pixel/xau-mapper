@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//| KPX_GBPUSD_202612011707.mq5                                      |
+//| KPX_GBPUSD_202612011742.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 1 Des 2026, 17.07 WIB - GBPUSD 1.30412                  |
+//| Mapping: 1 Des 2026, 17.42 WIB - GBPUSD 1.30412                  |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping GBPUSD 202612011707"
+#property description "Eksekusi otomatis mapping GBPUSD 202612011742"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {1.30396, 1.30464};
 double   P_SL[]   = {1.30290, 1.30538};
 double   P_TP1[]  = {1.30514, 1.30313};
 double   P_TP2[]  = {1.30591, 1.30163};
-datetime P_EXP[]  = {D'2026.12.01 18:07:00', D'2026.12.01 18:07:00'};
+datetime P_EXP[]  = {D'2026.12.01 18:42:00', D'2026.12.01 18:42:00'};
 string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
 int      P_STR[]  = {54, 33};   // kekuatan sinyal %
 int      P_PEL[]  = {-1, -1};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.01 10:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 1.30881;
+datetime REF_TIME   = D'2026.12.01 10:42:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 1.30856;
 double   OFFSET_MAX = 0.01304;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.01 10:07:00';
-datetime MAP_END    = D'2026.12.02 10:07:00';
+datetime MAP_START  = D'2026.12.01 10:42:00';
+datetime MAP_END    = D'2026.12.02 10:42:00';
 
 CTrade   trade;
 string   GVP;

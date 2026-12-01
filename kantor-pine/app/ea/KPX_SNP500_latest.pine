@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping SNP500 202612011707", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (SNP500) dari mapping 2026-12-01T10:07:31.888Z (harga 7360.75).
+indicator("KPX Mapping SNP500 202612011742", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (SNP500) dari mapping 2026-12-01T10:42:47.151Z (harga 7360.75).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -24,11 +24,11 @@ if barstate.islast and not drawn
         drawLine(7317.75, color.green, "S S1 harian", false)
         drawLine(7310.50, color.green, "S Low kemarin (PDL)", false)
     if showPlans
-        box.new(bar_index - 20, 7354.63 + offset, bar_index + 40, 7346.87 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 60%", text_color=color.green, text_size=size.small)
+        box.new(bar_index - 20, 7354.63 + offset, bar_index + 40, 7346.87 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 70%", text_color=color.green, text_size=size.small)
         drawLine(7329.40, color.red, "SL BUY", true)
         drawLine(7374.50, color.blue, "TP1 BUY", true)
         drawLine(7391.00, color.blue, "TP2 BUY", true)
-        box.new(bar_index - 20, 7378.38 + offset, bar_index + 40, 7370.62 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 40%", text_color=color.red, text_size=size.small)
+        box.new(bar_index - 20, 7378.38 + offset, bar_index + 40, 7370.62 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 29%", text_color=color.red, text_size=size.small)
         drawLine(7395.85, color.red, "SL SELL", true)
         drawLine(7350.75, color.blue, "TP1 SELL", true)
         drawLine(7336.00, color.blue, "TP2 SELL", true)

@@ -1,30 +1,30 @@
 //+------------------------------------------------------------------+
-//| KPX_BTCUSD_202612011707.mq5                                      |
+//| KPX_BTCUSD_202612011742.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 1 Des 2026, 17.07 WIB - BTCUSD 61037.06                 |
+//| Mapping: 1 Des 2026, 17.42 WIB - BTCUSD 61274.58                 |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: BULLISH - Keyakinan 59%
-   Ringkasan: BTCUSD cenderung naik (3/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Utama di 60811.61-61015.73 (kekuatan sinyal 77% - Kuat).
-   Rencana 0: BUY 60811.61-61015.73 SL 60352.33 TP1 61500.00 TP2 62597.69 - Kekuatan sinyal 77% (Kuat)
+/* Bias: BULLISH - Keyakinan 60%
+   Ringkasan: BTCUSD cenderung naik (3/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Utama di 60811.61-61015.73 (kekuatan sinyal 78% - Kuat).
+   Rencana 0: BUY 60811.61-61015.73 SL 60352.33 TP1 61500.00 TP2 62000.00 - Kekuatan sinyal 78% (Kuat)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: SELL 61397.94-61602.06 SL 62061.34 TP1 60913.67 TP2 60500.00 - Kekuatan sinyal 22% (Lemah)
+   Rencana 1: SELL 61397.94-61602.06 SL 62061.34 TP1 60913.67 TP2 60243.50 - Kekuatan sinyal 21% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
    Invalidasi: Candle H1 close di bawah 60352.33
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping BTCUSD 202612011707"
+#property description "Eksekusi otomatis mapping BTCUSD 202612011742"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
 input double InpRiskPercent   = 0.5;   // Risiko per transaksi (% balance), 0 = lot tetap
 input double InpFixedLot      = 0.01;  // Lot tetap (dipakai bila risiko = 0)
 input double InpMaxRiskMult   = 2.0;   // Tolak entry bila lot minimum berisiko > N x risiko yang diatur (modal terlalu kecil)
-input double InpMaxSpread     = 91.56;  // Spread maksimal (harga)
+input double InpMaxSpread     = 91.91;  // Spread maksimal (harga)
 input bool   InpOnePosition   = true;  // Hanya 1 posisi terbuka sekaligus
 input group "Entry"
 input bool   InpConfirmCandle = false; // Tunggu candle konfirmasi di zona (false = entry saat harga menyentuh zona, sama dengan backtest)
@@ -52,18 +52,18 @@ double   P_ELO[]  = {60811.61, 61397.94};
 double   P_EHI[]  = {61015.73, 61602.06};
 double   P_SL[]   = {60352.33, 62061.34};
 double   P_TP1[]  = {61500.00, 60913.67};
-double   P_TP2[]  = {62597.69, 60500.00};
-datetime P_EXP[]  = {D'2026.12.01 18:07:00', D'2026.12.01 18:07:00'};
+double   P_TP2[]  = {62000.00, 60243.50};
+datetime P_EXP[]  = {D'2026.12.01 18:42:00', D'2026.12.01 18:42:00'};
 string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
-int      P_STR[]  = {77, 22};   // kekuatan sinyal %
+int      P_STR[]  = {78, 21};   // kekuatan sinyal %
 int      P_PEL[]  = {52, 49};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.01 10:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 60984.92;
-double   OFFSET_MAX = 610.37;
+datetime REF_TIME   = D'2026.12.01 10:42:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 61193.48;
+double   OFFSET_MAX = 612.75;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.01 10:07:00';
-datetime MAP_END    = D'2026.12.02 10:07:00';
+datetime MAP_START  = D'2026.12.01 10:42:00';
+datetime MAP_END    = D'2026.12.02 10:42:00';
 
 CTrade   trade;
 string   GVP;
