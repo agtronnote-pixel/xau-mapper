@@ -1,34 +1,34 @@
-📊 MAPPING USA100 — Jum, 4 Des 2026, 00.07 WIB
+📊 MAPPING USA100 — Jum, 4 Des 2026, 01.07 WIB
 Harga: 27577.00 | Bias: BULLISH (35%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (52%). Pantau zona BUY 27467.05–27532.95, jangan paksa entry.
+Sinyal sedang (52%). Pantau zona BUY 27466.99–27533.01, jangan paksa entry.
 💪 Kekuatan 52% (Sedang) · Peluang TP1 duluan 56% (84 sampel backtest)
 ✓ momentum beli (RSI H1 63)
 ✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di bawah 27318.79.
+❌ Batal bila candle H1 close di bawah 27318.43.
 ⚠️ Hindari entry ±45 menit di sekitar Average Hourly Earnings m/m (20.30 WIB) dan Non-Farm Employment Change (20.30 WIB).
 
-🎯 Utama: BUY 27467.05–27532.95
+🎯 Utama: BUY 27466.99–27533.01
 💪 Kekuatan sinyal: 52% (Sedang) · peluang 56% | RR 1:1.1
-SL 27318.79 | TP1 27700.00 | TP2 28043.63 | s/d 08.07 WIB
+SL 27318.43 | TP1 27700.00 | TP2 28044.71 | s/d 09.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: SELL 27577.80–27643.70
+🎯 Alternatif: SELL 27577.74–27643.76
 💪 Kekuatan sinyal: 39% (Lemah) · peluang 44% | RR 1:1.23
-SL 27791.96 | TP1 27387.92 | TP2 27233.75 | s/d 08.07 WIB
+SL 27792.32 | TP1 27387.92 | TP2 27233.75 | s/d 09.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (00.22): 27577.67
-+1 jam (01.07): 27579.35
-+4 jam (04.07): 27584.79
-+24 jam (00.07): 27568.65
++15 mnt (01.22): 27577.68
++1 jam (02.07): 27579.41
++4 jam (05.07): 27584.99
++24 jam (01.07): 27568.44
 
 🕒 Jadwal
-00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 43%
+01.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 43%
 05.07–06.07 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
 06.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 51%
@@ -36,9 +36,10 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 20.07–21.37 NO TRADE: Sekitar rilis Average Hourly Earnings m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 53%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 53%
+00.07–01.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 43%
 
 🧱 Level: R 27700.00 · R 27610.75 · S 27553.00 · S 27500.00 · P 27387.92 · S 27233.75 · S 27012.00
-❌ Invalidasi: Candle H1 close di bawah 27318.79
+❌ Invalidasi: Candle H1 close di bawah 27318.43
 ⚠️ Rilis berdampak tinggi: Average Hourly Earnings m/m 20.30 WIB, Non-Farm Employment Change 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · USA100 · Bukan nasihat keuangan, selalu pakai SL.
