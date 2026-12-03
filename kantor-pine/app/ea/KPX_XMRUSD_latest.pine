@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping XMRUSD 202612031907", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (XMRUSD) dari mapping 2026-12-03T12:07:26.774Z (harga 345.47).
+indicator("KPX Mapping XMRUSD 202612032007", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (XMRUSD) dari mapping 2026-12-03T13:07:27.880Z (harga 338.40).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -21,21 +21,21 @@ if barstate.islast and not drawn
         drawLine(384.91, color.red, "R Swing low H1", false)
         drawLine(381.97, color.red, "R Low kemarin (PDL)", false)
         drawLine(379.65, color.red, "R S1 harian", false)
-        drawLine(347.50, color.red, "R Angka bulat", false)
-        drawLine(345.00, color.green, "S Angka bulat", false)
-        drawLine(342.50, color.green, "S Angka bulat", false)
+        drawLine(340.00, color.red, "R Angka bulat", false)
+        drawLine(337.50, color.green, "S Angka bulat", false)
+        drawLine(335.00, color.green, "S Angka bulat", false)
     if showPlans
-        box.new(bar_index - 20, 349.29 + offset, bar_index + 40, 345.71 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 89%", text_color=color.red, text_size=size.small)
-        drawLine(357.36, color.red, "SL SELL", true)
-        drawLine(332.71, color.blue, "TP1 SELL", true)
-        drawLine(317.92, color.blue, "TP2 SELL", true)
-        box.new(bar_index - 20, 344.29 + offset, bar_index + 40, 340.71 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 13%", text_color=color.green, text_size=size.small)
-        drawLine(332.64, color.red, "SL BUY", true)
-        drawLine(357.29, color.blue, "TP1 BUY", true)
+        box.new(bar_index - 20, 381.49 + offset, bar_index + 40, 377.81 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 90%", text_color=color.red, text_size=size.small)
+        drawLine(389.78, color.red, "SL SELL", true)
+        drawLine(364.46, color.blue, "TP1 SELL", true)
+        drawLine(335.00, color.blue, "TP2 SELL", true)
+        box.new(bar_index - 20, 336.84 + offset, bar_index + 40, 333.16 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 12%", text_color=color.green, text_size=size.small)
+        drawLine(324.87, color.red, "SL BUY", true)
+        drawLine(350.20, color.blue, "TP1 BUY", true)
         drawLine(379.65, color.blue, "TP2 BUY", true)
 
-inZone0 = close >= 345.71 + offset and close <= 349.29 + offset
+inZone0 = close >= 377.81 + offset and close <= 381.49 + offset
 alertcondition(inZone0 and not inZone0[1], "KPX SELL Utama: masuk zona", "XMRUSD masuk zona SELL {{close}} - EA entry")
-inZone1 = close >= 340.71 + offset and close <= 344.29 + offset
+inZone1 = close >= 333.16 + offset and close <= 336.84 + offset
 alertcondition(inZone1 and not inZone1[1], "KPX BUY Alternatif: masuk zona", "XMRUSD masuk zona BUY {{close}} - EA entry")
 plot(na, "KPX")
