@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping LINKUSD 202612030908", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (LINKUSD) dari mapping 2026-12-03T02:08:16.342Z (harga 8.9370).
+indicator("KPX Mapping LINKUSD 202612031007", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (LINKUSD) dari mapping 2026-12-03T03:07:26.926Z (harga 8.8850).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -18,20 +18,21 @@ if barstate.islast and not drawn
         drawLine(8.9937, color.red, "R R1 harian", false)
         drawLine(8.9500, color.red, "R Angka bulat", false)
         drawLine(8.8873, color.gray, "P Pivot harian", false)
+        drawLine(8.8500, color.green, "S Angka bulat", false)
         drawLine(8.7810, color.green, "S Low kemarin (PDL)", false)
         drawLine(8.7357, color.green, "S S1 harian", false)
     if showPlans
-        box.new(bar_index - 20, 9.0102 + offset, bar_index + 40, 8.9772 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 62%", text_color=color.red, text_size=size.small)
-        drawLine(9.0845, color.red, "SL SELL", true)
-        drawLine(8.8873, color.blue, "TP1 SELL", true)
+        box.new(bar_index - 20, 8.9670 + offset, bar_index + 40, 8.9330 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 76%", text_color=color.red, text_size=size.small)
+        drawLine(9.0436, color.red, "SL SELL", true)
+        drawLine(8.8500, color.blue, "TP1 SELL", true)
         drawLine(8.7810, color.blue, "TP2 SELL", true)
-        box.new(bar_index - 20, 8.9038 + offset, bar_index + 40, 8.8708 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 38%", text_color=color.green, text_size=size.small)
-        drawLine(8.7965, color.red, "SL BUY", true)
-        drawLine(8.9937, color.blue, "TP1 BUY", true)
-        drawLine(9.1597, color.blue, "TP2 BUY", true)
+        box.new(bar_index - 20, 8.8670 + offset, bar_index + 40, 8.8330 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 23%", text_color=color.green, text_size=size.small)
+        drawLine(8.7564, color.red, "SL BUY", true)
+        drawLine(8.9500, color.blue, "TP1 BUY", true)
+        drawLine(9.0390, color.blue, "TP2 BUY", true)
 
-inZone0 = close >= 8.9772 + offset and close <= 9.0102 + offset
+inZone0 = close >= 8.9330 + offset and close <= 8.9670 + offset
 alertcondition(inZone0 and not inZone0[1], "KPX SELL Utama: masuk zona", "LINKUSD masuk zona SELL {{close}} - EA entry")
-inZone1 = close >= 8.8708 + offset and close <= 8.9038 + offset
+inZone1 = close >= 8.8330 + offset and close <= 8.8670 + offset
 alertcondition(inZone1 and not inZone1[1], "KPX BUY Alternatif: masuk zona", "LINKUSD masuk zona BUY {{close}} - EA entry")
 plot(na, "KPX")
