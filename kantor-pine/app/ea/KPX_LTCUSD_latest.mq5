@@ -1,23 +1,23 @@
 //+------------------------------------------------------------------+
-//| KPX_LTCUSD_202612031307.mq5                                      |
+//| KPX_LTCUSD_202612031407.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 3 Des 2026, 13.07 WIB - LTCUSD 40.140                   |
+//| Mapping: 3 Des 2026, 14.07 WIB - LTCUSD 40.240                   |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
 /* Bias: BEARISH - Keyakinan 72%
-   Ringkasan: LTCUSD cenderung turun (4/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 40.173-40.327 (kekuatan sinyal 95% - Kuat).
-   Rencana 0: SELL 40.173-40.327 SL 40.675 TP1 39.613 TP2 38.975 - Kekuatan sinyal 95% (Kuat)
+   Ringkasan: LTCUSD cenderung turun (4/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 40.417-40.583 (kekuatan sinyal 93% - Kuat).
+   Rencana 0: SELL 40.417-40.583 SL 40.957 TP1 40.000 TP2 39.129 - Kekuatan sinyal 93% (Kuat)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: BUY 39.923-40.077 SL 39.575 TP1 40.500 TP2 41.033 - Kekuatan sinyal 6% (Lemah)
+   Rencana 1: BUY 39.917-40.083 SL 39.543 TP1 40.500 TP2 41.033 - Kekuatan sinyal 6% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di atas 40.675
+   Invalidasi: Candle H1 close di atas 40.957
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping LTCUSD 202612031307"
+#property description "Eksekusi otomatis mapping LTCUSD 202612031407"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -29,7 +29,7 @@ input bool   InpOnePosition   = true;  // Hanya 1 posisi terbuka sekaligus
 input group "Entry"
 input bool   InpConfirmCandle = false; // Tunggu candle konfirmasi di zona (false = entry saat harga menyentuh zona, sama dengan backtest)
 input ENUM_TIMEFRAMES InpConfirmTF = PERIOD_M15; // Timeframe candle konfirmasi
-input double InpZoneTolerance = 0.039;  // Toleransi di luar zona entry (harga)
+input double InpZoneTolerance = 0.042;  // Toleransi di luar zona entry (harga)
 input bool   InpAutoOffset    = true;  // Hitung selisih harga broker vs mapping otomatis
 input double InpPriceOffset   = 0.00;  // Selisih manual (dipakai bila otomatis mati/gagal)
 input bool   InpSemuaSinyal   = false; // true = jalankan SEMUA rencana: abaikan filter kekuatan, peluang, keunggulan aset & batas risiko lot (untuk akun demo)
@@ -48,22 +48,22 @@ input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
 int      P_TYPE[] = {1, 0};   // 0=BUY 1=SELL
-double   P_ELO[]  = {40.173, 39.923};
-double   P_EHI[]  = {40.327, 40.077};
-double   P_SL[]   = {40.675, 39.575};
-double   P_TP1[]  = {39.613, 40.500};
-double   P_TP2[]  = {38.975, 41.033};
-datetime P_EXP[]  = {D'2026.12.03 14:07:00', D'2026.12.03 14:07:00'};
+double   P_ELO[]  = {40.417, 39.917};
+double   P_EHI[]  = {40.583, 40.083};
+double   P_SL[]   = {40.957, 39.543};
+double   P_TP1[]  = {40.000, 40.500};
+double   P_TP2[]  = {39.129, 41.033};
+datetime P_EXP[]  = {D'2026.12.03 15:07:00', D'2026.12.03 15:07:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
-int      P_STR[]  = {95, 6};   // kekuatan sinyal %
+int      P_STR[]  = {93, 6};   // kekuatan sinyal %
 int      P_PEL[]  = {53, 42};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.03 06:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 40.230;
-double   OFFSET_MAX = 0.401;
+datetime REF_TIME   = D'2026.12.03 07:07:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 40.290;
+double   OFFSET_MAX = 0.402;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.03 06:07:00';
-datetime MAP_END    = D'2026.12.04 06:07:00';
+datetime MAP_START  = D'2026.12.03 07:07:00';
+datetime MAP_END    = D'2026.12.04 07:07:00';
 
 CTrade   trade;
 string   GVP;
