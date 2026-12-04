@@ -1,43 +1,43 @@
-📊 MAPPING GBPUSD — Jum, 4 Des 2026, 20.07 WIB
-Harga: 1.29665 | Bias: BEARISH (52%)
+📊 MAPPING GBPUSD — Jum, 4 Des 2026, 21.07 WIB
+Harga: 1.29665 | Bias: BEARISH (46%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 1.29738–1.29786 saat harga menyentuh zona.
-💪 Kekuatan 68% (Sedang)
-✓ trend H1 & harian turun
+SELL di 1.2973–1.29794 saat harga menyentuh zona.
+💪 Kekuatan 60% (Sedang)
 ✓ struktur lower high/lower low
+✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
-✕ Penghambat: momentum beli (RSI H1 44)
-❌ Batal bila candle H1 close di atas 1.29896.
+✕ Penghambat: momentum beli (RSI H1 63)
+❌ Batal bila candle H1 close di atas 1.29937.
 ⚠️ Hindari entry ±45 menit di sekitar Average Hourly Earnings m/m (20.30 WIB) dan Non-Farm Employment Change (20.30 WIB).
 
-🎯 Utama: SELL 1.29738–1.29786
-💪 Kekuatan sinyal: 68% (Sedang) | RR 1:1.63
-SL 1.29896 | TP1 1.29544 | TP2 1.29443 | s/d 04.07 WIB
+🎯 Utama: SELL 1.29730–1.29794
+💪 Kekuatan sinyal: 60% (Sedang) | RR 1:1.25
+SL 1.29937 | TP1 1.29544 | TP2 1.29443 | s/d 05.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 1.29520–1.29568
-💪 Kekuatan sinyal: 25% (Lemah) · peluang 50% | RR 1:1.63
-SL 1.29410 | TP1 1.29762 | TP2 1.29912 | s/d 04.07 WIB
+🎯 Alternatif: BUY 1.29512–1.29576
+💪 Kekuatan sinyal: 31% (Lemah) · peluang 50% | RR 1:1.25
+SL 1.29369 | TP1 1.29762 | TP2 1.29912 | s/d 05.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (20.22): 1.29665
-+1 jam (21.07): 1.29662
-+4 jam (00.07): 1.29654
-+24 jam (20.07): 1.29669
++15 mnt (21.22): 1.29665
++1 jam (22.07): 1.29663
++4 jam (01.07): 1.29658
++24 jam (21.07): 1.29668
 
 🕒 Jadwal
-20.07–21.37 NO TRADE: Sekitar rilis Average Hourly Earnings m/m (20.30 WIB)
+21.07–21.37 NO TRADE: Sekitar rilis Average Hourly Earnings m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.07–20.07 NO TRADE: Pasar tutup
+05.07–21.07 NO TRADE: Pasar tutup
 
 🧱 Level: R 1.30183 · R 1.30082 · R 1.30000 · R 1.29912 · P 1.29813 · R 1.29762 · S 1.29650 · S 1.29544 · S 1.29500 · S 1.29443 · S 1.29192 · S 1.29000
-❌ Invalidasi: Candle H1 close di atas 1.29896
+❌ Invalidasi: Candle H1 close di atas 1.29937
 ⚠️ Rilis berdampak tinggi: Average Hourly Earnings m/m 20.30 WIB, Non-Farm Employment Change 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · GBPUSD · Bukan nasihat keuangan, selalu pakai SL.

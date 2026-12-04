@@ -1,43 +1,43 @@
-📊 MAPPING ADAUSD — Jum, 4 Des 2026, 20.07 WIB
-Harga: 0.13960 | Bias: BEARISH (44%)
+📊 MAPPING ADAUSD — Jum, 4 Des 2026, 21.07 WIB
+Harga: 0.14030 | Bias: BEARISH (44%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 0.14053–0.14147 saat harga menyentuh zona.
-💪 Kekuatan 64% (Sedang)
+SELL di 0.14052–0.14148 saat harga menyentuh zona.
+💪 Kekuatan 63% (Sedang)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
 ✓ berita cenderung negatif untuk emas
-✕ Penghambat: momentum beli (RSI H1 48)
-❌ Batal bila candle H1 close di atas 0.14358.
+✕ Penghambat: momentum beli (RSI H1 50)
+❌ Batal bila candle H1 close di atas 0.14362.
 ⚠️ Hindari entry ±45 menit di sekitar Average Hourly Earnings m/m (20.30 WIB) dan Non-Farm Employment Change (20.30 WIB).
 
-🎯 Utama: SELL 0.14053–0.14147
-💪 Kekuatan sinyal: 64% (Sedang) | RR 1:1.67
-SL 0.14358 | TP1 0.13670 | TP2 0.13520 | s/d 04.07 WIB
+🎯 Utama: SELL 0.14052–0.14148
+💪 Kekuatan sinyal: 63% (Sedang) | RR 1:1.64
+SL 0.14362 | TP1 0.13670 | TP2 0.13520 | s/d 05.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 0.13853–0.13947
-💪 Kekuatan sinyal: 27% (Lemah) · peluang 47% | RR 1:1.05
-SL 0.13642 | TP1 0.14170 | TP2 0.14310 | s/d 04.07 WIB
+🎯 Alternatif: BUY 0.13919–0.14015
+💪 Kekuatan sinyal: 29% (Lemah) · peluang 47% | RR 1:1.31
+SL 0.13705 | TP1 0.14310 | TP2 0.14600 | s/d 05.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (20.22): 0.13953
-+1 jam (21.07): 0.13958
-+4 jam (00.07): 0.13963
-+24 jam (20.07): 0.13984
++15 mnt (21.22): 0.14023
++1 jam (22.07): 0.14028
++4 jam (01.07): 0.14033
++24 jam (21.07): 0.14053
 
 🕒 Jadwal
-20.07–21.37 NO TRADE: Sekitar rilis Average Hourly Earnings m/m (20.30 WIB)
+21.07–21.37 NO TRADE: Sekitar rilis Average Hourly Earnings m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.07–20.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 50%
+05.07–21.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 50%
 
-🧱 Level: R 0.14750 · R 0.14600 · R 0.14410 · R 0.14310 · R 0.14170 · R 0.14100 · P 0.13990 · S 0.13900 · S 0.13670 · S 0.13520 · S 0.13380 · S 0.13230
-❌ Invalidasi: Candle H1 close di atas 0.14358
+🧱 Level: R 0.14703 · R 0.14600 · R 0.14410 · R 0.14310 · R 0.14170 · R 0.14100 · P 0.13967 · S 0.13900 · S 0.13670 · S 0.13520 · S 0.13420 · S 0.13333 · S 0.13230
+❌ Invalidasi: Candle H1 close di atas 0.14362
 ⚠️ Rilis berdampak tinggi: Average Hourly Earnings m/m 20.30 WIB, Non-Farm Employment Change 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · ADAUSD · Bukan nasihat keuangan, selalu pakai SL.
