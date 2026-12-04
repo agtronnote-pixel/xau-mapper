@@ -1,44 +1,43 @@
-📊 MAPPING LINKUSD — Jum, 4 Des 2026, 14.47 WIB
-Harga: 8.5080 | Bias: BEARISH (47%)
+📊 MAPPING LINKUSD — Jum, 4 Des 2026, 15.07 WIB
+Harga: 8.4510 | Bias: BEARISH (49%)
 
-➡️ KEPUTUSAN: SELL
-SELL di 8.5414–8.6 saat harga menyentuh zona.
-💪 Kekuatan 68% (Sedang) · Peluang TP1 duluan 44% (15 sampel backtest)
+➡️ KEPUTUSAN: TUNGGU
+Sinyal kuat (73%). Pantau zona SELL 8.4701–8.5299, jangan paksa entry.
+💪 Kekuatan 73% (Kuat) · Peluang TP1 duluan 44% (36 sampel backtest)
 ✓ trend H1 & harian turun
+✓ momentum jual (RSI H1 41)
 ✓ dolar & yield riil menguat
-✓ momentum jual (RSI H1 43)
-❌ Batal bila candle H1 close di atas 8.7318.
+❌ Batal bila candle H1 close di atas 8.6645.
 ⚠️ Hindari entry ±45 menit di sekitar Average Hourly Earnings m/m (20.30 WIB) dan Non-Farm Employment Change (20.30 WIB).
 
-🎯 Utama: SELL 8.5414–8.6000
-💪 Kekuatan sinyal: 68% (Sedang) · peluang 44% | RR 1:1.31
-SL 8.7318 | TP1 8.3590 | TP2 8.1983 | s/d 22.47 WIB
+🎯 Utama: SELL 8.4701–8.5299
+💪 Kekuatan sinyal: 73% (Kuat) · peluang 44% | RR 1:1.83
+SL 8.6645 | TP1 8.1983 | TP2 8.0065 | s/d 23.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 8.4037–8.4623
-💪 Kekuatan sinyal: 25% (Lemah) · peluang 39% | RR 1:1.92
-SL 8.2719 | TP1 8.7430 | TP2 8.8250 | s/d 22.47 WIB
+🎯 Alternatif: BUY 8.3701–8.4299
+💪 Kekuatan sinyal: 19% (Lemah) · peluang 39% | RR 1:1.04
+SL 8.2356 | TP1 8.5707 | TP2 8.7430 | s/d 23.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (15.02): 8.5047
-+1 jam (15.47): 8.5081
-+4 jam (18.47): 8.5149
-+24 jam (14.47): 8.5362
++15 mnt (15.22): 8.4467
++1 jam (16.07): 8.4511
++4 jam (19.07): 8.4600
++24 jam (15.07): 8.4878
 
 🕒 Jadwal
-14.47–15.17 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 46%
-15.17–19.47 ENTRY: Sesi London: entry saat zona tersentuh
-19.47–21.17 NO TRADE: Sekitar rilis Average Hourly Earnings m/m (20.30 WIB)
-21.17–22.17 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 40%
-22.17–00.17 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 40%
-00.17–05.17 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.17–14.47 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 35%
+15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
+20.07–21.37 NO TRADE: Sekitar rilis Average Hourly Earnings m/m (20.30 WIB)
+21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 40%
+22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 40%
+00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+05.07–15.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 35%
 
-🧱 Level: R 8.9893 · R 8.9430 · R 8.8250 · R 8.7430 · P 8.5707 · S 8.5000 · S 8.4330 · S 8.3590 · S 8.1983 · S 8.1520
-❌ Invalidasi: Candle H1 close di atas 8.7318
+🧱 Level: R 8.9893 · R 8.9430 · R 8.8250 · R 8.7810 · R 8.7430 · R 8.6200 · P 8.5707 · R 8.5000 · S 8.4500 · S 8.4000 · S 8.3590 · S 8.1983 · S 8.1520
+❌ Invalidasi: Candle H1 close di atas 8.6645
 ⚠️ Rilis berdampak tinggi: Average Hourly Earnings m/m 20.30 WIB, Non-Farm Employment Change 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · LINKUSD · Bukan nasihat keuangan, selalu pakai SL.
