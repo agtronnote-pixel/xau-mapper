@@ -1,160 +1,160 @@
 {
  "versi": 3,
  "aset": "XAUUSD",
- "dibuat": "2026-12-03T23:07:34.949Z",
- "periode": "2026-10-01 – 2026-12-02",
- "sampel_jam": 1050,
+ "dibuat": "2026-12-04T20:07:20.749Z",
+ "periode": "2026-10-02 – 2026-12-03",
+ "sampel_jam": 1048,
  "bobot": {
-  "trend": 0.236,
-  "momentum": 0.202,
-  "structure": 0.358,
-  "macro": 0.112,
+  "trend": 0.243,
+  "momentum": 0.194,
+  "structure": 0.355,
+  "macro": 0.115,
   "news": 0.046,
   "claude": 0.046
  },
  "ic": {
   "trend": {
-   "ic": -0.02,
-   "n": 630
+   "ic": -0.015,
+   "n": 628
   },
   "momentum": {
-   "ic": 0.025,
-   "n": 630
+   "ic": 0.012,
+   "n": 628
   },
   "structure": {
-   "ic": 0.075,
-   "n": 630
+   "ic": 0.071,
+   "n": 628
   },
   "macro": {
-   "ic": 0.004,
-   "n": 630
+   "ic": 0.009,
+   "n": 628
   }
  },
  "kekuatan": [
   {
    "dari": 5,
    "sampai": 40,
-   "n": 177,
-   "peluang": 0.492,
-   "ekspektasi_R": 0.165
+   "n": 179,
+   "peluang": 0.471,
+   "ekspektasi_R": 0.119
   },
   {
    "dari": 40,
    "sampai": 50,
-   "n": 55,
-   "peluang": 0.462,
-   "ekspektasi_R": 0.053
+   "n": 54,
+   "peluang": 0.516,
+   "ekspektasi_R": 0.143
   },
   {
    "dari": 50,
    "sampai": 60,
-   "n": 67,
-   "peluang": 0.494,
-   "ekspektasi_R": 0.121
+   "n": 60,
+   "peluang": 0.5,
+   "ekspektasi_R": 0.164
   },
   {
    "dari": 60,
    "sampai": 70,
-   "n": 52,
-   "peluang": 0.435,
-   "ekspektasi_R": -0.042
+   "n": 49,
+   "peluang": 0.407,
+   "ekspektasi_R": -0.147
   },
   {
    "dari": 70,
    "sampai": 96,
-   "n": 131,
-   "peluang": 0.546,
-   "ekspektasi_R": 0.325
+   "n": 129,
+   "peluang": 0.525,
+   "ekspektasi_R": 0.263
   }
  ],
  "sesi": {
   "asia": {
-   "n": 215,
-   "peluang": 0.493,
-   "ekspektasi_R": 0.139
+   "n": 209,
+   "peluang": 0.479,
+   "ekspektasi_R": 0.105
   },
   "london": {
    "n": 75,
    "peluang": 0.494,
-   "ekspektasi_R": 0.229
+   "ekspektasi_R": 0.222
   },
   "overlap": {
    "n": 79,
-   "peluang": 0.506,
-   "ekspektasi_R": 0.242
+   "peluang": 0.472,
+   "ekspektasi_R": 0.143
   },
   "ny": {
-   "n": 52,
-   "peluang": 0.484,
-   "ekspektasi_R": 0.142
+   "n": 51,
+   "peluang": 0.508,
+   "ekspektasi_R": 0.205
   },
   "sepi": {
-   "n": 61,
+   "n": 57,
    "peluang": 0.507,
-   "ekspektasi_R": 0.118
+   "ekspektasi_R": 0.093
   }
  },
  "proyeksi": {
   "15": {
-   "k": 0.031,
-   "q80": 0.257,
-   "n": 1050
+   "k": 0.034,
+   "q80": 0.25,
+   "n": 1048
   },
   "30": {
-   "k": 0.04,
-   "q80": 0.334,
-   "n": 1050
+   "k": 0.043,
+   "q80": 0.347,
+   "n": 1048
   },
   "60": {
-   "k": 0.092,
-   "q80": 0.716,
-   "n": 1050
+   "k": 0.1,
+   "q80": 0.72,
+   "n": 1048
   },
   "120": {
-   "k": 0.199,
-   "q80": 1.051,
-   "n": 1050
+   "k": 0.208,
+   "q80": 1.071,
+   "n": 1048
   },
   "240": {
-   "k": 0.4,
-   "q80": 1.585,
-   "n": 1050
+   "k": 0.431,
+   "q80": 1.599,
+   "n": 1048
   },
   "480": {
-   "k": 0.799,
-   "q80": 2.318,
-   "n": 1050
+   "k": 0.842,
+   "q80": 2.351,
+   "n": 1048
   },
   "720": {
-   "k": 1.088,
-   "q80": 3.13,
-   "n": 1050
+   "k": 1.081,
+   "q80": 3.171,
+   "n": 1048
   },
   "1440": {
-   "k": 1.994,
-   "q80": 4.669,
-   "n": 1050
+   "k": 1.883,
+   "q80": 4.692,
+   "n": 1048
   }
  },
  "arah": {
-  "h1": 0.497,
-  "h4": 0.537,
-  "n": 793
+  "h1": 0.495,
+  "h4": 0.544,
+  "n": 794
  },
  "rencana": {
-  "rencana": 629,
-  "tersentuh": 482,
-  "tp1": 239,
-  "sl": 243,
-  "winrate": 0.496,
-  "ekspektasi_R": 0.167,
+  "rencana": 623,
+  "tersentuh": 471,
+  "tp1": 229,
+  "sl": 242,
+  "winrate": 0.486,
+  "ekspektasi_R": 0.139,
   "oos": {
-   "rencana": 245,
+   "rencana": 248,
    "tersentuh": 190,
-   "tp1": 96,
-   "sl": 94,
-   "winrate": 0.505,
-   "ekspektasi_R": 0.227
+   "tp1": 92,
+   "sl": 98,
+   "winrate": 0.484,
+   "ekspektasi_R": 0.154
   }
  },
  "catatan": "Bobot dipelajari dari 60% data awal; angka \"oos\" diuji pada 40% data terakhir yang tidak dipakai kalibrasi. Entry dihitung saat harga menyentuh zona (tanpa syarat candle konfirmasi); bila SL & TP tersentuh di candle yang sama dianggap SL."

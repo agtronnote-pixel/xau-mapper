@@ -1,38 +1,38 @@
-📊 MAPPING AVAXUSD — Sab, 5 Des 2026, 02.07 WIB
-Harga: 5.9480 | Bias: BEARISH (64%)
+📊 MAPPING AVAXUSD — Sab, 5 Des 2026, 03.07 WIB
+Harga: 5.8870 | Bias: BEARISH (66%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 5.9584–6.0016 saat harga menyentuh zona.
-💪 Kekuatan 90% (Kuat) · Peluang TP1 duluan 62% (24 sampel backtest)
+SELL di 5.9279–5.9721 saat harga menyentuh zona.
+💪 Kekuatan 91% (Kuat) · Peluang TP1 duluan 63% (22 sampel backtest)
+✓ momentum jual (RSI H1 35)
 ✓ trend H1 & harian turun
-✓ struktur lower high/lower low
-✓ momentum jual (RSI H1 38)
-❌ Batal bila candle H1 close di atas 6.0986.
+✓ dolar & yield riil menguat
+❌ Batal bila candle H1 close di atas 6.0714.
 
-🎯 Utama: SELL 5.9584–6.0016
-💪 Kekuatan sinyal: 90% (Kuat) · peluang 62% | RR 1:1.5
-SL 6.0986 | TP1 5.8020 | TP2 5.6242 | s/d 10.07 WIB
+🎯 Utama: SELL 5.9279–5.9721
+💪 Kekuatan sinyal: 91% (Kuat) · peluang 63% | RR 1:1.22
+SL 6.0714 | TP1 5.8020 | TP2 5.5858 | s/d 11.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 5.8521–5.8953
-💪 Kekuatan sinyal: 11% (Lemah) · peluang 40% | RR 1:1.49
-SL 5.7551 | TP1 6.0500 | TP2 6.1673 | s/d 10.07 WIB
+🎯 Alternatif: BUY 5.7799–5.8241
+💪 Kekuatan sinyal: 9% (Lemah) · peluang 38% | RR 1:1.22
+SL 5.6806 | TP1 5.9500 | TP2 6.0500 | s/d 11.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (02.22): 5.9439
-+1 jam (03.07): 5.9507
-+4 jam (06.07): 5.9687
-+24 jam (02.07): 6.0457
++15 mnt (03.22): 5.8833
++1 jam (04.07): 5.8886
++4 jam (07.07): 5.9036
++24 jam (03.07): 5.9750
 
 🕒 Jadwal
-02.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.07–02.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 41%
+03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+05.07–03.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 43%
 
 🧱 Level: R 6.5327 · R 6.4610 · R 6.3850 · R 6.3400 · R 6.1970 · P 6.1673 · R 6.0500 · R 5.9800 · R 5.9500 · S 5.8737 · S 5.8020
-❌ Invalidasi: Candle H1 close di atas 6.0986
+❌ Invalidasi: Candle H1 close di atas 6.0714
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · AVAXUSD · Bukan nasihat keuangan, selalu pakai SL.

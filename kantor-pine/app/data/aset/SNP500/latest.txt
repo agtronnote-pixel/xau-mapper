@@ -1,38 +1,38 @@
-📊 MAPPING SNP500 — Sab, 5 Des 2026, 02.07 WIB
+📊 MAPPING SNP500 — Sab, 5 Des 2026, 03.08 WIB
 Harga: 7341.50 | Bias: BEARISH (68%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sistem belum punya keunggulan teruji di SNP500 (uji backtest -0.03R per trade). Pakai sebagai peta level saja — zona SELL 7344.73–7355.27.
-💪 Kekuatan 88% (Kuat) · Peluang TP1 duluan 43% (112 sampel backtest)
+Sinyal kuat (87%). Pantau zona SELL 7344.82–7355.18, jangan paksa entry.
+💪 Kekuatan 87% (Kuat) · Peluang TP1 duluan 44% (122 sampel backtest)
 ✓ trend H1 & harian turun
-✓ momentum jual (RSI H1 39)
+✓ momentum jual (RSI H1 40)
 ✓ struktur lower high/lower low
-❌ Batal bila candle H1 close di atas 7378.99.
+❌ Batal bila candle H1 close di atas 7378.48.
 
-🎯 Utama: SELL 7344.73–7355.27
-💪 Kekuatan sinyal: 88% (Kuat) · peluang 43% | RR 1:1.19
-SL 7378.99 | TP1 7315.50 | TP2 7263.03 | s/d 10.07 WIB
+🎯 Utama: SELL 7344.82–7355.18
+💪 Kekuatan sinyal: 87% (Kuat) · peluang 44% | RR 1:1.21
+SL 7378.48 | TP1 7315.50 | TP2 7264.56 | s/d 11.08 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 7319.73–7330.27
-💪 Kekuatan sinyal: 14% (Lemah) · peluang 44% | RR 1:1.74
-SL 7296.01 | TP1 7375.50 | TP2 7396.25 | s/d 10.07 WIB
+🎯 Alternatif: BUY 7319.82–7330.18
+💪 Kekuatan sinyal: 15% (Lemah) · peluang 44% | RR 1:1.77
+SL 7296.52 | TP1 7375.50 | TP2 7396.25 | s/d 11.08 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (02.22): 7340.68
-+1 jam (03.07): 7340.87
-+4 jam (06.07): 7341.94
-+24 jam (02.07): 7354.38
++15 mnt (03.23): 7340.82
++1 jam (04.08): 7340.75
++4 jam (07.08): 7341.61
++24 jam (03.08): 7349.39
 
 🕒 Jadwal
-02.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 40%
-05.07–02.07 NO TRADE: Pasar tutup
+03.08–05.08 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 40%
+05.08–03.08 NO TRADE: Pasar tutup
 
 🧱 Level: R 7457.00 · R 7432.25 · R 7424.75 · R 7396.25 · P 7386.25 · R 7375.50 · R 7350.00 · S 7340.25 · S 7325.00 · S 7315.50
-❌ Invalidasi: Candle H1 close di atas 7378.99
+❌ Invalidasi: Candle H1 close di atas 7378.48
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · SNP500 · Bukan nasihat keuangan, selalu pakai SL.
