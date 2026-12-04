@@ -1,37 +1,24 @@
-📊 MAPPING DOTUSD — Sab, 5 Des 2026, 05.07 WIB
-Harga: 0.56600 | Bias: BEARISH (65%)
+📊 MAPPING DOTUSD — Sab, 5 Des 2026, 06.07 WIB
+Harga: 0.48600 | Bias: BEARISH (65%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sistem belum punya keunggulan teruji di DOTUSD (uji backtest -0.01R per trade). Pakai sebagai peta level saja — zona SELL 0.56703–0.57297.
-💪 Kekuatan 87% (Kuat) · Peluang TP1 duluan 59% (19 sampel backtest)
+Belum ada zona entry yang layak. Biarkan harga mendekati level kunci.
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
-✓ momentum jual (RSI H1 33)
-❌ Batal bila candle H1 close di atas 0.58634.
-
-🎯 Utama: SELL 0.56703–0.57297
-💪 Kekuatan sinyal: 87% (Kuat) · peluang 59% | RR 1:1.5
-SL 0.58634 | TP1 0.54549 | TP2 0.52098 | s/d 13.07 WIB
-Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
-Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-
-🎯 Alternatif: BUY 0.55903–0.56497
-💪 Kekuatan sinyal: 6% (Lemah) · peluang 39% | RR 1:1.29
-SL 0.54566 | TP1 0.58300 | TP2 0.59600 | s/d 13.07 WIB
-Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
-Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
+✓ momentum jual (RSI H1 19)
+✕ Penghambat: RSI H1 19 jenuh jual — rawan pantulan
 
 📈 Proyeksi
-+15 mnt (05.22): 0.56541
-+1 jam (06.07): 0.56565
-+4 jam (09.07): 0.56464
-+24 jam (05.07): 0.55781
++15 mnt (06.22): 0.48519
++1 jam (07.07): 0.48552
++4 jam (10.07): 0.48415
++24 jam (06.07): 0.47484
 
 🕒 Jadwal
-05.07–05.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 51%
+06.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 51%
 
-🧱 Level: P 0.63233 · R 0.62500 · R 0.61100 · R 0.59600 · R 0.59067 · R 0.58300 · R 0.57000 · S 0.56200
-❌ Invalidasi: Candle H1 close di atas 0.58634
+🧱 Level: S 0.48250
+❌ Invalidasi: Tidak ada skenario aktif
 ⚠️ Volatilitas tinggi · Agent tanpa data cukup: Clara
 
 — Kantor Pine · DOTUSD · Bukan nasihat keuangan, selalu pakai SL.

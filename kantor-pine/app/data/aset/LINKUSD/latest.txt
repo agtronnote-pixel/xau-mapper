@@ -1,37 +1,32 @@
-📊 MAPPING LINKUSD — Sab, 5 Des 2026, 05.07 WIB
-Harga: 8.0630 | Bias: BEARISH (64%)
+📊 MAPPING LINKUSD — Sab, 5 Des 2026, 06.07 WIB
+Harga: 7.1640 | Bias: BEARISH (57%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal kuat (83%). Pantau zona SELL 8.0714–8.1286, jangan paksa entry.
-💪 Kekuatan 83% (Kuat) · Peluang TP1 duluan 44% (36 sampel backtest)
+Sinyal lemah (19%). Pantau zona BUY 7.0602–7.1398, jangan paksa entry.
+💪 Kekuatan 19% (Lemah) · Peluang TP1 duluan 40% (47 sampel backtest)
 ✓ trend H1 & harian turun
-✓ momentum jual (RSI H1 31)
+✓ momentum jual (RSI H1 17)
 ✓ dolar & yield riil menguat
-❌ Batal bila candle H1 close di atas 8.2575.
+✕ Penghambat: RSI H1 17 jenuh jual — rawan pantulan
+❌ Batal bila candle H1 close di bawah 6.8813.
 
-🎯 Utama: SELL 8.0714–8.1286
-💪 Kekuatan sinyal: 83% (Kuat) · peluang 44% | RR 1:1.5
-SL 8.2575 | TP1 7.8638 | TP2 7.6275 | s/d 13.07 WIB
-Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
-Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-
-🎯 Alternatif: BUY 7.9714–8.0286
-💪 Kekuatan sinyal: 20% (Lemah) · peluang 40% | RR 1:1.5
-SL 7.8425 | TP1 8.2363 | TP2 8.3590 | s/d 13.07 WIB
+🎯 Alternatif: BUY 7.0602–7.1398
+💪 Kekuatan sinyal: 19% (Lemah) · peluang 40% | RR 1:1.5
+SL 6.8813 | TP1 7.4280 | TP2 7.7561 | s/d 14.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (05.22): 8.0577
-+1 jam (06.07): 8.0618
-+4 jam (09.07): 8.0696
-+24 jam (05.07): 8.0975
++15 mnt (06.22): 7.1570
++1 jam (07.07): 7.1624
++4 jam (10.07): 7.1727
++24 jam (06.07): 7.2097
 
 🕒 Jadwal
-05.07–05.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 38%
+06.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 38%
 
-🧱 Level: R 8.9430 · R 8.8000 · R 8.7430 · R 8.6200 · P 8.5643 · R 8.3590 · R 8.1520 · R 8.1000 · S 8.0500 · S 8.0000
-❌ Invalidasi: Candle H1 close di atas 8.2575
-⚠️ Agent tanpa data cukup: Clara
+🧱 Level: R 7.2000 · S 7.1500 · S 7.1000
+❌ Invalidasi: Candle H1 close di bawah 6.8813
+⚠️ Volatilitas tinggi · Agent tanpa data cukup: Clara
 
 — Kantor Pine · LINKUSD · Bukan nasihat keuangan, selalu pakai SL.
