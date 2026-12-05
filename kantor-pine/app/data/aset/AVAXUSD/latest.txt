@@ -1,38 +1,38 @@
-📊 MAPPING AVAXUSD — Sab, 5 Des 2026, 06.49 WIB
-Harga: 5.4380 | Bias: BEARISH (61%)
+📊 MAPPING AVAXUSD — Sab, 5 Des 2026, 07.07 WIB
+Harga: 5.3890 | Bias: BEARISH (61%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 5.469–5.531 saat harga menyentuh zona.
+SELL di 5.4128–5.4872 saat harga menyentuh zona.
 💪 Kekuatan 86% (Kuat) · Peluang TP1 duluan 63% (22 sampel backtest)
-✓ momentum jual (RSI H1 24)
+✓ momentum jual (RSI H1 23)
 ✓ trend H1 & harian turun
 ✓ struktur lower high/lower low
-✕ Penghambat: RSI H1 24 jenuh jual — rawan pantulan
-❌ Batal bila candle H1 close di atas 5.6704.
+✕ Penghambat: RSI H1 23 jenuh jual — rawan pantulan
+❌ Batal bila candle H1 close di atas 5.6547.
 
-🎯 Utama: SELL 5.4690–5.5310
+🎯 Utama: SELL 5.4128–5.4872
 💪 Kekuatan sinyal: 86% (Kuat) · peluang 63% | RR 1:1.5
-SL 5.6704 | TP1 5.2444 | TP2 4.9888 | s/d 14.49 WIB
+SL 5.6547 | TP1 5.1429 | TP2 5.0000 | s/d 15.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 5.3690–5.4310
-💪 Kekuatan sinyal: 7% (Lemah) · peluang 38% | RR 1:1.5
-SL 5.2296 | TP1 5.6556 | TP2 5.8020 | s/d 14.49 WIB
+🎯 Alternatif: BUY 5.3128–5.3872
+💪 Kekuatan sinyal: 6% (Lemah) · peluang 38% | RR 1:1.17
+SL 5.1453 | TP1 5.5897 | TP2 5.8020 | s/d 15.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (07.04): 5.4324
-+1 jam (07.49): 5.4404
-+4 jam (10.49): 5.4632
-+24 jam (06.49): 5.5718
++15 mnt (07.22): 5.3823
++1 jam (08.07): 5.3918
++4 jam (11.07): 5.4189
++24 jam (07.07): 5.5474
 
 🕒 Jadwal
-06.49–06.49 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 43%
+07.07–07.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 43%
 
-🧱 Level: R 6.0290 · R 5.9800 · R 5.8737 · R 5.8020 · R 5.5000 · R 5.4500 · S 5.4000
-❌ Invalidasi: Candle H1 close di atas 5.6704
+🧱 Level: R 6.0290 · R 5.9800 · R 5.9000 · R 5.8020 · P 5.5897 · R 5.4500 · R 5.4000 · S 5.3500 · S 5.0000 · S 4.8393
+❌ Invalidasi: Candle H1 close di atas 5.6547
 ⚠️ Volatilitas tinggi · Agent tanpa data cukup: Clara
 
 — Kantor Pine · AVAXUSD · Bukan nasihat keuangan, selalu pakai SL.

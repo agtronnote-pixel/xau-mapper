@@ -1,38 +1,38 @@
-📊 MAPPING ADAUSD — Sab, 5 Des 2026, 06.49 WIB
-Harga: 0.12100 | Bias: BEARISH (57%)
+📊 MAPPING ADAUSD — Sab, 5 Des 2026, 07.07 WIB
+Harga: 0.11940 | Bias: BEARISH (57%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 0.12125–0.12275 saat harga menyentuh zona.
-💪 Kekuatan 76% (Kuat) · Peluang TP1 duluan 50% (20 sampel backtest)
+SELL di 0.12381–0.12565 saat harga menyentuh zona.
+💪 Kekuatan 75% (Kuat) · Peluang TP1 duluan 50% (20 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
-✓ momentum jual (RSI H1 17)
-✕ Penghambat: RSI H1 17 jenuh jual — rawan pantulan
-❌ Batal bila candle H1 close di atas 0.12612.
+✓ momentum jual (RSI H1 16)
+✕ Penghambat: RSI H1 16 jenuh jual — rawan pantulan
+❌ Batal bila candle H1 close di atas 0.12978.
 
-🎯 Utama: SELL 0.12125–0.12275
-💪 Kekuatan sinyal: 76% (Kuat) · peluang 50% | RR 1:1.5
-SL 0.12612 | TP1 0.11582 | TP2 0.10964 | s/d 14.49 WIB
+🎯 Utama: SELL 0.12381–0.12565
+💪 Kekuatan sinyal: 75% (Kuat) · peluang 50% | RR 1:1.33
+SL 0.12978 | TP1 0.11800 | TP2 0.11040 | s/d 15.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 0.11925–0.12075
-💪 Kekuatan sinyal: 17% (Lemah) · peluang 46% | RR 1:1.5
-SL 0.11588 | TP1 0.12618 | TP2 0.13230 | s/d 14.49 WIB
+🎯 Alternatif: BUY 0.11708–0.11892
+💪 Kekuatan sinyal: 17% (Lemah) · peluang 46% | RR 1:1.33
+SL 0.11295 | TP1 0.12473 | TP2 0.13230 | s/d 15.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (07.04): 0.12084
-+1 jam (07.49): 0.12094
-+4 jam (10.49): 0.12089
-+24 jam (06.49): 0.12105
++15 mnt (07.22): 0.11921
++1 jam (08.07): 0.11933
++4 jam (11.07): 0.11927
++24 jam (07.07): 0.11946
 
 🕒 Jadwal
-06.49–06.49 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 47%
+07.07–07.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 47%
 
-🧱 Level: R 0.13520 · R 0.13333 · R 0.13230 · R 0.12200 · S 0.12100 · S 0.12000
-❌ Invalidasi: Candle H1 close di atas 0.12612
+🧱 Level: R 0.13420 · R 0.13230 · P 0.12473 · R 0.12000 · S 0.11800 · S 0.11040 · S 0.10637
+❌ Invalidasi: Candle H1 close di atas 0.12978
 ⚠️ Volatilitas tinggi · Agent tanpa data cukup: Clara
 
 — Kantor Pine · ADAUSD · Bukan nasihat keuangan, selalu pakai SL.
