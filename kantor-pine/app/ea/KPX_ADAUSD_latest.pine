@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping ADAUSD 202612060004", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (ADAUSD) dari mapping 2026-12-05T17:04:42.170Z (harga 0.12070).
+indicator("KPX Mapping ADAUSD 202612060007", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (ADAUSD) dari mapping 2026-12-05T17:07:28.630Z (harga 0.12070).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -28,7 +28,7 @@ if barstate.islast and not drawn
         drawLine(0.12762, color.red, "SL SELL", true)
         drawLine(0.11782, color.blue, "TP1 SELL", true)
         drawLine(0.11280, color.blue, "TP2 SELL", true)
-        box.new(bar_index - 20, 0.11351 + offset, bar_index + 40, 0.11209 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 26%", text_color=color.green, text_size=size.small)
+        box.new(bar_index - 20, 0.11351 + offset, bar_index + 40, 0.11209 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 25%", text_color=color.green, text_size=size.small)
         drawLine(0.10888, color.red, "SL BUY", true)
         drawLine(0.11868, color.blue, "TP1 BUY", true)
         drawLine(0.12370, color.blue, "TP2 BUY", true)

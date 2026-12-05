@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//| KPX_LTCUSD_202612060004.mq5                                      |
+//| KPX_LTCUSD_202612060007.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 6 Des 2026, 00.04 WIB - LTCUSD 32.430                   |
+//| Mapping: 6 Des 2026, 00.07 WIB - LTCUSD 32.410                   |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping LTCUSD 202612060004"
+#property description "Eksekusi otomatis mapping LTCUSD 202612060007"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {32.933, 31.333};
 double   P_SL[]   = {33.757, 30.144};
 double   P_TP1[]  = {31.150, 32.750};
 double   P_TP2[]  = {29.680, 34.690};
-datetime P_EXP[]  = {D'2026.12.06 01:04:00', D'2026.12.06 01:04:00'};
+datetime P_EXP[]  = {D'2026.12.06 01:07:00', D'2026.12.06 01:07:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
 int      P_STR[]  = {82, 13};   // kekuatan sinyal %
 int      P_PEL[]  = {56, 40};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.05 17:04:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 32.430;
+datetime REF_TIME   = D'2026.12.05 17:07:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 32.380;
 double   OFFSET_MAX = 0.324;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.05 17:04:00';
-datetime MAP_END    = D'2026.12.06 17:04:00';
+datetime MAP_START  = D'2026.12.05 17:07:00';
+datetime MAP_END    = D'2026.12.06 17:07:00';
 
 CTrade   trade;
 string   GVP;
