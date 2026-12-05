@@ -1,0 +1,38 @@
+📊 MAPPING DOGEUSD — Sab, 5 Des 2026, 18.07 WIB
+Harga: 0.044890 | Bias: BEARISH (64%)
+
+➡️ KEPUTUSAN: TUNGGU
+Sistem belum punya keunggulan teruji di DOGEUSD (uji backtest -0.32R per trade). Pakai sebagai peta level saja — zona SELL 0.046638–0.047482.
+💪 Kekuatan 85% (Kuat) · Peluang TP1 duluan 39% (16 sampel backtest)
+✓ trend H1 & harian turun
+✓ dolar & yield riil menguat
+✓ momentum jual (RSI H1 23)
+✕ Penghambat: RSI H1 23 jenuh jual — rawan pantulan
+❌ Batal bila candle H1 close di atas 0.04938.
+
+🎯 Utama: SELL 0.046638–0.047482
+💪 Kekuatan sinyal: 85% (Kuat) · peluang 39% | RR 1:1.74
+SL 0.049380 | TP1 0.043020 | TP2 0.040660 | s/d 02.07 WIB
+Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
+Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
+
+🎯 Alternatif: BUY 0.042598–0.043442
+💪 Kekuatan sinyal: 11% (Lemah) · peluang 32% | RR 1:1.74
+SL 0.040700 | TP1 0.047060 | TP2 0.049130 | s/d 02.07 WIB
+Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
+Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
+
+📈 Proyeksi
++15 mnt (18.22): 0.044794
++1 jam (19.07): 0.044869
++4 jam (22.07): 0.044882
++24 jam (18.07): 0.044073
+
+🕒 Jadwal
+18.07–18.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 49%
+
+🧱 Level: P 0.049130 · R 0.047060 · S 0.044750 · S 0.043020 · S 0.040660
+❌ Invalidasi: Candle H1 close di atas 0.04938
+⚠️ Volatilitas tinggi · Agent tanpa data cukup: Clara
+
+— Kantor Pine · DOGEUSD · Bukan nasihat keuangan, selalu pakai SL.
