@@ -1,38 +1,38 @@
-📊 MAPPING BTCUSD — Sab, 5 Des 2026, 10.07 WIB
-Harga: 43769.76 | Bias: BEARISH (59%)
+📊 MAPPING BTCUSD — Sab, 5 Des 2026, 11.07 WIB
+Harga: 44312.68 | Bias: BEARISH (59%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 46627.18–47308.58 saat harga menyentuh zona.
+SELL di 46628.65–47307.11 saat harga menyentuh zona.
 💪 Kekuatan 79% (Kuat) · Peluang TP1 duluan 54% (216 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
 ✓ momentum jual (RSI H1 23)
 ✕ Penghambat: RSI H1 23 jenuh jual — rawan pantulan
-❌ Batal bila candle H1 close di atas 48841.71.
+❌ Batal bila candle H1 close di atas 48833.63.
 
-🎯 Utama: SELL 46627.18–47308.58
+🎯 Utama: SELL 46628.65–47307.11
 💪 Kekuatan sinyal: 79% (Kuat) · peluang 54% | RR 1:1.5
-SL 48841.71 | TP1 44157.14 | TP2 42000.00 | s/d 18.07 WIB
+SL 48833.63 | TP1 44169.26 | TP2 42000.00 | s/d 19.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 41659.30–42340.70
+🎯 Alternatif: BUY 41660.77–42339.23
 💪 Kekuatan sinyal: 15% (Lemah) · peluang 46% | RR 1:1.5
-SL 40126.17 | TP1 44810.75 | TP2 46967.88 | s/d 18.07 WIB
+SL 40134.25 | TP1 44798.63 | TP2 46967.88 | s/d 19.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (10.22): 43699.08
-+1 jam (11.07): 43707.19
-+4 jam (14.07): 43612.17
-+24 jam (10.07): 42701.39
++15 mnt (11.22): 44242.34
++1 jam (12.07): 44250.41
++4 jam (15.07): 44155.86
++24 jam (11.07): 43249.55
 
 🕒 Jadwal
-10.07–10.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 48%
+11.07–11.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 48%
 
-🧱 Level: P 46967.88 · R 44000.00 · S 43500.00 · S 42000.00 · S 40298.21
-❌ Invalidasi: Candle H1 close di atas 48841.71
+🧱 Level: R 50100.00 · P 46967.88 · R 44500.00 · S 44000.00 · S 42000.00 · S 40298.21
+❌ Invalidasi: Candle H1 close di atas 48833.63
 ⚠️ Volatilitas tinggi · Agent tanpa data cukup: Clara
 
 — Kantor Pine · BTCUSD · Bukan nasihat keuangan, selalu pakai SL.
