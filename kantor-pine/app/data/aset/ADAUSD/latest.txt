@@ -1,5 +1,5 @@
-📊 MAPPING ADAUSD — Sab, 5 Des 2026, 14.07 WIB
-Harga: 0.12220 | Bias: BEARISH (62%)
+📊 MAPPING ADAUSD — Sab, 5 Des 2026, 14.28 WIB
+Harga: 0.12300 | Bias: BEARISH (62%)
 
 ➡️ KEPUTUSAN: SELL
 SELL di 0.12372–0.12574 saat harga menyentuh zona.
@@ -11,26 +11,26 @@ SELL di 0.12372–0.12574 saat harga menyentuh zona.
 
 🎯 Utama: SELL 0.12372–0.12574
 💪 Kekuatan sinyal: 84% (Kuat) · peluang 50% | RR 1:1.5
-SL 0.13028 | TP1 0.11640 | TP2 0.11040 | s/d 22.07 WIB
+SL 0.13028 | TP1 0.11640 | TP2 0.11040 | s/d 22.28 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 0.11999–0.12201
-💪 Kekuatan sinyal: 9% (Lemah) · peluang 46% | RR 1:1.5
-SL 0.11545 | TP1 0.12933 | TP2 0.13230 | s/d 22.07 WIB
+🎯 Alternatif: BUY 0.10939–0.11141
+💪 Kekuatan sinyal: 10% (Lemah) · peluang 46% | RR 1:1.5
+SL 0.10485 | TP1 0.11873 | TP2 0.12473 | s/d 22.28 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (14.22): 0.12198
-+1 jam (15.07): 0.12212
-+4 jam (18.07): 0.12205
-+24 jam (14.07): 0.12227
++15 mnt (14.43): 0.12278
++1 jam (15.28): 0.12292
++4 jam (18.28): 0.12285
++24 jam (14.28): 0.12307
 
 🕒 Jadwal
-14.07–14.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 47%
+14.28–14.28 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 47%
 
-🧱 Level: R 0.13907 · R 0.13670 · R 0.13520 · R 0.13230 · P 0.12473 · R 0.12300 · S 0.12100 · S 0.11040 · S 0.10637
+🧱 Level: R 0.13907 · R 0.13670 · R 0.13520 · R 0.13230 · P 0.12473 · S 0.12200 · S 0.11040 · S 0.10637
 ❌ Invalidasi: Candle H1 close di atas 0.13028
 ⚠️ Volatilitas tinggi · Agent tanpa data cukup: Clara
 
