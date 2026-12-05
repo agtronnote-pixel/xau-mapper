@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping XMRUSD 202612052107", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (XMRUSD) dari mapping 2026-12-05T14:07:29.281Z (harga 249.74).
+indicator("KPX Mapping XMRUSD 202612052207", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (XMRUSD) dari mapping 2026-12-05T15:07:25.313Z (harga 245.01).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -20,14 +20,14 @@ if barstate.islast and not drawn
         drawLine(289.98, color.red, "R Swing high H1", false)
         drawLine(274.57, color.red, "R Swing low H1", false)
         drawLine(269.00, color.red, "R Low kemarin (PDL)", false)
-        drawLine(252.00, color.red, "R Angka bulat", false)
-        drawLine(247.82, color.green, "S S1 harian", false)
+        drawLine(247.82, color.red, "R S1 harian", false)
+        drawLine(244.00, color.green, "S Angka bulat", false)
     if showPlans
-        box.new(bar_index - 20, 271.67 + offset, bar_index + 40, 266.33 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 80%", text_color=color.red, text_size=size.small)
-        drawLine(283.71, color.red, "SL SELL", true)
-        drawLine(246.94, color.blue, "TP1 SELL", true)
-        drawLine(224.87, color.blue, "TP2 SELL", true)
+        box.new(bar_index - 20, 250.54 + offset, bar_index + 40, 245.11 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 79%", text_color=color.red, text_size=size.small)
+        drawLine(262.76, color.red, "SL SELL", true)
+        drawLine(225.42, color.blue, "TP1 SELL", true)
+        drawLine(203.02, color.blue, "TP2 SELL", true)
 
-inZone0 = close >= 266.33 + offset and close <= 271.67 + offset
+inZone0 = close >= 245.11 + offset and close <= 250.54 + offset
 alertcondition(inZone0 and not inZone0[1], "KPX SELL Utama: masuk zona", "XMRUSD masuk zona SELL {{close}} - EA entry")
 plot(na, "KPX")
