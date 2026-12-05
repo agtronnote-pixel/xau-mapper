@@ -1,37 +1,38 @@
-📊 MAPPING XMRUSD — Sab, 5 Des 2026, 19.07 WIB
-Harga: 278.04 | Bias: BEARISH (51%)
+📊 MAPPING XMRUSD — Sab, 5 Des 2026, 20.07 WIB
+Harga: 250.29 | Bias: BEARISH (60%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal kuat (74%). Pantau zona SELL 287.33–292.63, jangan paksa entry.
-💪 Kekuatan 74% (Kuat) · Peluang TP1 duluan 40% (203 sampel backtest)
+Sinyal kuat (81%). Pantau zona SELL 266.28–271.72, jangan paksa entry.
+💪 Kekuatan 81% (Kuat) · Peluang TP1 duluan 40% (203 sampel backtest)
+✓ momentum jual (RSI H1 24)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
-✓ berita cenderung negatif untuk emas
-❌ Batal bila candle H1 close di atas 304.54.
+✕ Penghambat: RSI H1 24 jenuh jual — rawan pantulan
+❌ Batal bila candle H1 close di atas 283.94.
 
-🎯 Utama: SELL 287.33–292.63
-💪 Kekuatan sinyal: 74% (Kuat) · peluang 40% | RR 1:1.06
-SL 304.54 | TP1 274.57 | TP2 246.95 | s/d 03.07 WIB
+🎯 Utama: SELL 266.28–271.72
+💪 Kekuatan sinyal: 81% (Kuat) · peluang 40% | RR 1:1.48
+SL 283.94 | TP1 246.95 | TP2 224.18 | s/d 04.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 271.92–277.22
-💪 Kekuatan sinyal: 25% (Lemah) · peluang 52% | RR 1:1.06
-SL 260.01 | TP1 289.98 | TP2 306.08 | s/d 03.07 WIB
+🎯 Alternatif: BUY 244.23–249.67
+💪 Kekuatan sinyal: 21% (Lemah) · peluang 52% | RR 1:1.48
+SL 232.01 | TP1 269.00 | TP2 289.98 | s/d 04.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (19.22): 277.95
-+1 jam (20.07): 278.23
-+4 jam (23.07): 279.42
-+24 jam (19.07): 277.57
++15 mnt (20.22): 250.17
++1 jam (21.07): 250.54
++4 jam (00.07): 252.17
++24 jam (20.07): 249.65
 
 🕒 Jadwal
-19.07–19.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 43%
+20.07–20.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 43%
 
-🧱 Level: R 350.88 · R 343.16 · R 332.54 · R 324.97 · R 315.93 · P 306.08 · R 289.98 · R 280.00 · S 274.57 · S 269.00 · S 246.95
-❌ Invalidasi: Candle H1 close di atas 304.54
+🧱 Level: R 324.97 · R 315.93 · P 306.08 · R 289.98 · R 274.57 · R 269.00 · R 252.50 · S 246.95
+❌ Invalidasi: Candle H1 close di atas 283.94
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · XMRUSD · Bukan nasihat keuangan, selalu pakai SL.
