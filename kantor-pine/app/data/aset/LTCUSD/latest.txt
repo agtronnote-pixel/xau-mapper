@@ -1,37 +1,37 @@
-📊 MAPPING LTCUSD — Min, 6 Des 2026, 01.07 WIB
-Harga: 32.770 | Bias: BEARISH (58%)
+📊 MAPPING LTCUSD — Min, 6 Des 2026, 02.07 WIB
+Harga: 31.740 | Bias: BEARISH (63%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 32.808–33.192 saat harga menyentuh zona.
-💪 Kekuatan 78% (Kuat) · Peluang TP1 duluan 56% (69 sampel backtest)
+SELL di 31.8–32.2 saat harga menyentuh zona.
+💪 Kekuatan 81% (Kuat) · Peluang TP1 duluan 56% (69 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ struktur lower high/lower low
 ✓ dolar & yield riil menguat
-❌ Batal bila candle H1 close di atas 34.057.
+❌ Batal bila candle H1 close di atas 33.101.
 
-🎯 Utama: SELL 32.808–33.192
-💪 Kekuatan sinyal: 78% (Kuat) · peluang 56% | RR 1:1.75
-SL 34.057 | TP1 31.150 | TP2 29.680 | s/d 09.07 WIB
+🎯 Utama: SELL 31.800–32.200
+💪 Kekuatan sinyal: 81% (Kuat) · peluang 56% | RR 1:1.5
+SL 33.101 | TP1 30.349 | TP2 29.680 | s/d 10.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 32.308–32.692
-💪 Kekuatan sinyal: 17% (Lemah) · peluang 40% | RR 1:1.5
-SL 31.443 | TP1 34.085 | TP2 34.690 | s/d 09.07 WIB
+🎯 Alternatif: BUY 31.300–31.700
+💪 Kekuatan sinyal: 13% (Lemah) · peluang 40% | RR 1:1.62
+SL 30.399 | TP1 33.280 | TP2 34.690 | s/d 10.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (01.22): 32.728
-+1 jam (02.07): 32.754
-+4 jam (05.07): 32.720
-+24 jam (01.07): 32.503
++15 mnt (02.22): 31.695
++1 jam (03.07): 31.723
++4 jam (06.07): 31.686
++24 jam (02.07): 31.453
 
 🕒 Jadwal
-01.07–01.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 48%
+02.07–02.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 48%
 
-🧱 Level: P 35.140 · R 34.690 · R 33.000 · S 32.750 · S 32.500 · S 31.150 · S 29.680
-❌ Invalidasi: Candle H1 close di atas 34.057
+🧱 Level: P 35.140 · R 34.690 · R 33.280 · R 32.000 · S 31.500 · S 31.150 · S 29.680
+❌ Invalidasi: Candle H1 close di atas 33.101
 ⚠️ Volatilitas tinggi · Agent tanpa data cukup: Clara
 
 — Kantor Pine · LTCUSD · Bukan nasihat keuangan, selalu pakai SL.

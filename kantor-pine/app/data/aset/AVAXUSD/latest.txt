@@ -1,39 +1,37 @@
-📊 MAPPING AVAXUSD — Min, 6 Des 2026, 01.07 WIB
-Harga: 5.4180 | Bias: BEARISH (43%)
+📊 MAPPING AVAXUSD — Min, 6 Des 2026, 02.07 WIB
+Harga: 5.2720 | Bias: BEARISH (47%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 5.4183–5.4817 saat harga menyentuh zona.
-💪 Kekuatan 60% (Sedang) · Peluang TP1 duluan 39% (16 sampel backtest)
+SELL di 5.4256–5.4904 saat harga menyentuh zona.
+💪 Kekuatan 71% (Kuat) · Peluang TP1 duluan 63% (22 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
 ✓ berita cenderung negatif untuk emas
-✕ Penghambat: struktur higher high/higher low
-✕ Penghambat: momentum beli (RSI H1 45)
-❌ Batal bila candle H1 close di atas 5.6245.
+❌ Batal bila candle H1 close di atas 5.6361.
 
-🎯 Utama: SELL 5.4183–5.4817
-💪 Kekuatan sinyal: 60% (Sedang) · peluang 39% | RR 1:1.98
-SL 5.6245 | TP1 5.1050 | TP2 5.0000 | s/d 09.07 WIB
+🎯 Utama: SELL 5.4256–5.4904
+💪 Kekuatan sinyal: 71% (Kuat) · peluang 63% | RR 1:1.45
+SL 5.6361 | TP1 5.2000 | TP2 5.1050 | s/d 10.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 5.3183–5.3817
-💪 Kekuatan sinyal: 33% (Lemah) · peluang 38% | RR 1:1.04
-SL 5.1755 | TP1 5.5320 | TP2 5.9800 | s/d 09.07 WIB
+🎯 Alternatif: BUY 5.1676–5.2324
+💪 Kekuatan sinyal: 23% (Lemah) · peluang 38% | RR 1:1.45
+SL 5.0219 | TP1 5.4580 | TP2 5.5940 | s/d 10.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (01.22): 5.4152
-+1 jam (02.07): 5.4183
-+4 jam (05.07): 5.4245
-+24 jam (01.07): 5.4291
++15 mnt (02.22): 5.2679
++1 jam (03.07): 5.2724
++4 jam (06.07): 5.2814
++24 jam (02.07): 5.2882
 
 🕒 Jadwal
-01.07–01.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 42%
+02.07–02.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 42%
 
-🧱 Level: R 6.0290 · R 5.9800 · P 5.5940 · R 5.5320 · R 5.4500 · S 5.4000 · S 5.3500 · S 5.1050 · S 5.0000 · S 4.8480
-❌ Invalidasi: Candle H1 close di atas 5.6245
+🧱 Level: R 5.9800 · P 5.5940 · R 5.5320 · R 5.4580 · R 5.3000 · S 5.2500 · S 5.2000 · S 5.1050 · S 5.0000 · S 4.8480
+❌ Invalidasi: Candle H1 close di atas 5.6361
 ⚠️ Volatilitas tinggi · Agent tanpa data cukup: Clara
 
 — Kantor Pine · AVAXUSD · Bukan nasihat keuangan, selalu pakai SL.
