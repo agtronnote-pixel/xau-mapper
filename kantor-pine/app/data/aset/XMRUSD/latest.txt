@@ -1,37 +1,31 @@
-📊 MAPPING XMRUSD — Min, 6 Des 2026, 05.07 WIB
-Harga: 250.20 | Bias: BEARISH (57%)
+📊 MAPPING XMRUSD — Min, 6 Des 2026, 06.07 WIB
+Harga: 242.40 | Bias: BEARISH (68%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal kuat (81%). Pantau zona SELL 262.3–267.7, jangan paksa entry.
-💪 Kekuatan 81% (Kuat) · Peluang TP1 duluan 41% (216 sampel backtest)
+Sinyal kuat (93%). Pantau zona SELL 245.08–250.56, jangan paksa entry.
+💪 Kekuatan 93% (Kuat) · Peluang TP1 duluan 41% (216 sampel backtest)
+✓ struktur lower high/lower low
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
-✓ momentum jual (RSI H1 35)
-❌ Batal bila candle H1 close di atas 279.85.
+❌ Batal bila candle H1 close di atas 262.87.
 
-🎯 Utama: SELL 262.30–267.70
-💪 Kekuatan sinyal: 81% (Kuat) · peluang 41% | RR 1:1.48
-SL 279.85 | TP1 242.98 | TP2 220.45 | s/d 13.07 WIB
-Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
-Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-
-🎯 Alternatif: BUY 240.28–245.68
-💪 Kekuatan sinyal: 21% (Lemah) · peluang 49% | RR 1:1.48
-SL 228.13 | TP1 265.00 | TP2 274.57 | s/d 13.07 WIB
+🎯 Utama: SELL 245.08–250.56
+💪 Kekuatan sinyal: 93% (Kuat) · peluang 41% | RR 1:1.5
+SL 262.87 | TP1 225.24 | TP2 202.67 | s/d 14.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (05.22): 250.14
-+1 jam (06.07): 250.30
-+4 jam (09.07): 251.10
-+24 jam (05.07): 243.70
++15 mnt (06.22): 242.32
++1 jam (07.07): 242.55
++4 jam (10.07): 243.75
++24 jam (06.07): 232.71
 
 🕒 Jadwal
-05.07–05.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 43%
+06.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 43%
 
-🧱 Level: R 324.97 · P 306.52 · R 289.98 · R 274.57 · R 269.00 · R 265.00 · R 252.50 · S 247.82 · S 242.98
-❌ Invalidasi: Candle H1 close di atas 279.85
+🧱 Level: R 315.93 · P 306.52 · R 289.98 · R 274.57 · R 269.00 · R 265.00 · R 247.82 · R 242.98
+❌ Invalidasi: Candle H1 close di atas 262.87
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · XMRUSD · Bukan nasihat keuangan, selalu pakai SL.
