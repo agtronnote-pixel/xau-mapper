@@ -1,38 +1,38 @@
-📊 MAPPING LINKUSD — Sab, 5 Des 2026, 07.07 WIB
-Harga: 7.4540 | Bias: BEARISH (56%)
+📊 MAPPING LINKUSD — Sab, 5 Des 2026, 08.07 WIB
+Harga: 7.3820 | Bias: BEARISH (58%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal kuat (73%). Pantau zona SELL 7.684–7.78, jangan paksa entry.
-💪 Kekuatan 73% (Kuat) · Peluang TP1 duluan 44% (36 sampel backtest)
+Sinyal kuat (81%). Pantau zona SELL 7.4011–7.4989, jangan paksa entry.
+💪 Kekuatan 81% (Kuat) · Peluang TP1 duluan 44% (36 sampel backtest)
 ✓ trend H1 & harian turun
-✓ momentum jual (RSI H1 22)
+✓ momentum jual (RSI H1 20)
 ✓ dolar & yield riil menguat
-✕ Penghambat: RSI H1 22 jenuh jual — rawan pantulan
-❌ Batal bila candle H1 close di atas 7.9962.
+✕ Penghambat: RSI H1 20 jenuh jual — rawan pantulan
+❌ Batal bila candle H1 close di atas 7.7189.
 
-🎯 Utama: SELL 7.6840–7.7800
-💪 Kekuatan sinyal: 73% (Kuat) · peluang 44% | RR 1:1.26
-SL 7.9962 | TP1 7.4000 | TP2 6.9260 | s/d 15.07 WIB
+🎯 Utama: SELL 7.4011–7.4989
+💪 Kekuatan sinyal: 81% (Kuat) · peluang 44% | RR 1:1.95
+SL 7.7189 | TP1 6.9260 | TP2 6.7210 | s/d 16.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 7.3520–7.4480
-💪 Kekuatan sinyal: 19% (Lemah) · peluang 40% | RR 1:1.26
-SL 7.1358 | TP1 7.7320 | TP2 8.1870 | s/d 15.07 WIB
+🎯 Alternatif: BUY 6.8771–6.9749
+💪 Kekuatan sinyal: 16% (Lemah) · peluang 40% | RR 1:1.95
+SL 6.6571 | TP1 7.4500 | TP2 7.7320 | s/d 16.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (07.22): 7.4458
-+1 jam (08.07): 7.4522
-+4 jam (11.07): 7.4641
-+24 jam (07.07): 7.5073
++15 mnt (08.22): 7.3731
++1 jam (09.07): 7.3800
++4 jam (12.07): 7.3930
++24 jam (08.07): 7.4401
 
 🕒 Jadwal
-07.07–07.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 38%
+08.07–08.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 38%
 
-🧱 Level: R 8.3590 · R 8.1870 · P 7.7320 · R 7.5000 · S 7.4000 · S 6.9260 · S 6.7210
-❌ Invalidasi: Candle H1 close di atas 7.9962
+🧱 Level: R 8.3590 · R 8.1520 · P 7.7320 · R 7.4500 · S 7.3500 · S 6.9260 · S 6.7210
+❌ Invalidasi: Candle H1 close di atas 7.7189
 ⚠️ Volatilitas tinggi · Agent tanpa data cukup: Clara
 
 — Kantor Pine · LINKUSD · Bukan nasihat keuangan, selalu pakai SL.
