@@ -5,9 +5,9 @@
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: BEARISH - Keyakinan 49%
+/* Bias: BEARISH - Keyakinan 48%
    Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 7 Des, 05.00 WIB dari harga penutupan 1.29665. GBPUSD cenderung turun (3/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 1.29697-1.29
-   Rencana 0: SELL 1.29697-1.29755 SL 1.29884 TP1 1.29500 TP2 1.29339 - Kekuatan sinyal 63% (Sedang)
+   Rencana 0: SELL 1.29697-1.29755 SL 1.29884 TP1 1.29500 TP2 1.29339 - Kekuatan sinyal 62% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
    Rencana 1: BUY 1.29543-1.29601 SL 1.29414 TP1 1.29762 TP2 1.29894 - Kekuatan sinyal 28% (Lemah)
@@ -55,7 +55,7 @@ double   P_TP1[]  = {1.29500, 1.29762};
 double   P_TP2[]  = {1.29339, 1.29894};
 datetime P_EXP[]  = {D'2026.12.07 06:00:00', D'2026.12.07 06:00:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
-int      P_STR[]  = {63, 28};   // kekuatan sinyal %
+int      P_STR[]  = {62, 28};   // kekuatan sinyal %
 int      P_PEL[]  = {-1, -1};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.12.04 23:00:00';   // waktu harga acuan mapping (GMT)
 double   REF_PRICE  = 1.29884;

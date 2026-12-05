@@ -1,9 +1,9 @@
 📊 MAPPING USA100 — Sen, 7 Des 2026, 06.00 WIB
-Harga: 27096.00 | Bias: BEARISH (57%)
+Harga: 27096.00 | Bias: BEARISH (56%)
 
 ➡️ KEPUTUSAN: SELL
 Pasar buka Senin, 7 Des, 06.00 WIB. SELL di 27131.11–27197.89 saat harga menyentuh zona.
-💪 Kekuatan 78% (Kuat) · Peluang TP1 duluan 50% (143 sampel backtest)
+💪 Kekuatan 78% (Kuat) · Peluang TP1 duluan 51% (144 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ struktur lower high/lower low
 ✓ momentum jual (RSI H1 42)
@@ -15,29 +15,29 @@ Pasar buka Senin, 7 Des, 06.00 WIB. SELL di 27131.11–27197.89 saat harga menye
 • Gap turun — Harga buka di bawah 27012.53: Jangan kejar. Bila harga kembali naik di atas 27012.53 di sesi Asia → peluang BUY menutup gap ke 27096. Bila bertahan di bawah → tunggu pullback ke harga pembukaan untuk SELL.
 
 🎯 Utama: SELL 27131.11–27197.89
-💪 Kekuatan sinyal: 78% (Kuat) · peluang 50% | RR 1:1.27
+💪 Kekuatan sinyal: 78% (Kuat) · peluang 51% | RR 1:1.27
 SL 27348.14 | TP1 26931.25 | TP2 26818.75 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: BUY 26966.61–27033.39
-💪 Kekuatan sinyal: 15% (Lemah) · peluang 46% | RR 1:1.81
+💪 Kekuatan sinyal: 15% (Lemah) · peluang 45% | RR 1:1.81
 SL 26816.36 | TP1 27333.00 | TP2 27510.25 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.15): 27094.42
-+1 jam (07.00): 27089.50
-+4 jam (10.00): 27074.62
-+24 jam (06.00): 27130.68
++15 mnt (06.15): 27094.35
++1 jam (07.00): 27089.41
++4 jam (10.00): 27072.95
++24 jam (06.00): 27123.60
 
 🕒 Jadwal
 06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
 07.00–15.00 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 52%
-15.00–20.00 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
-20.00–22.00 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 53%
-22.00–00.00 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 53%
+15.00–20.00 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 43%
+20.00–22.00 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 52%
+22.00–00.00 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 52%
 00.00–05.00 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 45%
 05.00–06.00 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
 

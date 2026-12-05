@@ -5,12 +5,12 @@
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: BEARISH - Keyakinan 56%
+/* Bias: BEARISH - Keyakinan 55%
    Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 7 Des, 06.00 WIB dari harga penutupan 7341.5. SNP500 cenderung turun (4/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 7344.51-7355.
    Rencana 0: SELL 7344.51-7355.49 SL 7380.19 TP1 7315.50 TP2 7278.25 - Kekuatan sinyal 76% (Kuat)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: BUY 7329.01-7339.99 SL 7304.31 TP1 7375.50 TP2 7390.75 - Kekuatan sinyal 15% (Lemah)
+   Rencana 1: BUY 7329.01-7339.99 SL 7304.31 TP1 7375.50 TP2 7390.75 - Kekuatan sinyal 14% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
    Invalidasi: Candle H1 close di atas 7380.19
@@ -55,7 +55,7 @@ double   P_TP1[]  = {7315.50, 7375.50};
 double   P_TP2[]  = {7278.25, 7390.75};
 datetime P_EXP[]  = {D'2026.12.07 07:00:00', D'2026.12.07 07:00:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
-int      P_STR[]  = {76, 15};   // kekuatan sinyal %
+int      P_STR[]  = {76, 14};   // kekuatan sinyal %
 int      P_PEL[]  = {44, 44};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.12.04 22:00:00';   // waktu harga acuan mapping (GMT)
 double   REF_PRICE  = 7305.00;

@@ -26,7 +26,7 @@ if barstate.islast and not drawn
         drawLine(1.29192, color.green, "S Low kemarin (PDL)", false)
         drawLine(1.29000, color.green, "S Angka bulat", false)
     if showPlans
-        box.new(bar_index - 20, 1.29755 + offset, bar_index + 40, 1.29697 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 63%", text_color=color.red, text_size=size.small)
+        box.new(bar_index - 20, 1.29755 + offset, bar_index + 40, 1.29697 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 62%", text_color=color.red, text_size=size.small)
         drawLine(1.29884, color.red, "SL SELL", true)
         drawLine(1.29500, color.blue, "TP1 SELL", true)
         drawLine(1.29339, color.blue, "TP2 SELL", true)

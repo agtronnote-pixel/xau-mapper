@@ -2,48 +2,48 @@
 Harga: 3795.15 | Bias: BULLISH (49%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Pasar buka Senin, 7 Des, 06.00 WIB. Sinyal sedang (62%). Pantau zona BUY 3774.52–3784.98, jangan paksa entry.
-💪 Kekuatan 62% (Sedang) · Peluang TP1 duluan 41% (49 sampel backtest)
+Pasar buka Senin, 7 Des, 06.00 WIB. Sinyal sedang (62%). Pantau zona BUY 3774.87–3785.33, jangan paksa entry.
+💪 Kekuatan 62% (Sedang) · Peluang TP1 duluan 40% (50 sampel backtest)
 ✓ momentum beli (RSI H1 71)
 ✓ struktur range
 ✓ trend belum jelas
 ✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di bawah 3751.
+❌ Batal bila candle H1 close di bawah 3751.33.
 
 🔔 Gap pembukaan (tutup 3795.15)
-• Gap naik — Harga buka di atas 3808.22: Jangan kejar. Bila harga kembali turun di bawah 3808.22 di sesi Asia → peluang SELL menutup gap ke 3795.15. Bila bertahan di atas → tunggu pullback ke harga pembukaan untuk BUY.
-• Tanpa gap / gap kecil — Harga buka di 3782.08–3808.22: Ikuti rencana utama setelah 60 menit pertama.
-• Gap turun — Harga buka di bawah 3782.08: Jangan kejar. Bila harga kembali naik di atas 3782.08 di sesi Asia → peluang BUY menutup gap ke 3795.15. Bila bertahan di bawah → tunggu pullback ke harga pembukaan untuk SELL.
+• Gap naik — Harga buka di atas 3808.23: Jangan kejar. Bila harga kembali turun di bawah 3808.23 di sesi Asia → peluang SELL menutup gap ke 3795.15. Bila bertahan di atas → tunggu pullback ke harga pembukaan untuk BUY.
+• Tanpa gap / gap kecil — Harga buka di 3782.07–3808.23: Ikuti rencana utama setelah 60 menit pertama.
+• Gap turun — Harga buka di bawah 3782.07: Jangan kejar. Bila harga kembali naik di atas 3782.07 di sesi Asia → peluang BUY menutup gap ke 3795.15. Bila bertahan di bawah → tunggu pullback ke harga pembukaan untuk SELL.
 
-🎯 Utama: BUY 3774.52–3784.98
-💪 Kekuatan sinyal: 62% (Sedang) · peluang 41% | RR 1:1.57
-SL 3751.00 | TP1 3825.00 | TP2 3850.28 | s/d 14.00 WIB
+🎯 Utama: BUY 3774.87–3785.33
+💪 Kekuatan sinyal: 62% (Sedang) · peluang 40% | RR 1:1.56
+SL 3751.33 | TP1 3825.00 | TP2 3850.39 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: SELL 3819.77–3830.23
-💪 Kekuatan sinyal: 31% (Lemah) · peluang 47% | RR 1:1.57
-SL 3853.75 | TP1 3779.75 | TP2 3754.85 | s/d 14.00 WIB
+💪 Kekuatan sinyal: 31% (Lemah) · peluang 50% | RR 1:1.56
+SL 3853.77 | TP1 3780.10 | TP2 3755.20 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
 +15 mnt (06.15): 3795.38
 +1 jam (07.00): 3795.82
-+4 jam (10.00): 3798.03
-+24 jam (06.00): 3807.75
++4 jam (10.00): 3798.04
++24 jam (06.00): 3807.86
 
 🕒 Jadwal
 06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
 07.00–15.00 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
-15.00–20.00 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 49%
+15.00–20.00 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 51%
 20.00–22.00 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 47%
 22.00–00.00 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 47%
 00.00–05.00 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 51%
 05.00–06.00 WAIT: Likuiditas rendah
 
-🧱 Level: R 3850.28 · R 3825.00 · R 3797.95 · S 3779.75 · S 3767.15 · S 3754.85 · P 3740.16 · S 3727.05 · S 3692.35 · S 3682.38 · S 3646.35 · S 3630.05
-❌ Invalidasi: Candle H1 close di bawah 3751
+🧱 Level: R 3850.39 · R 3825.00 · R 3798.30 · S 3780.10 · S 3767.50 · S 3755.20 · P 3740.40 · S 3727.26 · S 3692.70 · S 3682.49 · S 3646.70 · S 3630.40
+❌ Invalidasi: Candle H1 close di bawah 3751.33
 ⚠️ Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Clara
 
 — Kantor Pine · XAUUSD · Bukan nasihat keuangan, selalu pakai SL.
