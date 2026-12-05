@@ -1,37 +1,37 @@
-📊 MAPPING LINKUSD — Sab, 5 Des 2026, 12.07 WIB
-Harga: 7.5230 | Bias: BEARISH (56%)
+📊 MAPPING LINKUSD — Sab, 5 Des 2026, 13.07 WIB
+Harga: 7.5090 | Bias: BEARISH (57%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal kuat (78%). Pantau zona SELL 7.6784–7.7856, jangan paksa entry.
+Sinyal kuat (78%). Pantau zona SELL 7.6781–7.7859, jangan paksa entry.
 💪 Kekuatan 78% (Kuat) · Peluang TP1 duluan 44% (36 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
-✓ momentum jual (RSI H1 33)
-❌ Batal bila candle H1 close di atas 8.027.
+✓ momentum jual (RSI H1 32)
+❌ Batal bila candle H1 close di atas 8.0285.
 
-🎯 Utama: SELL 7.6784–7.7856
+🎯 Utama: SELL 7.6781–7.7859
 💪 Kekuatan sinyal: 78% (Kuat) · peluang 44% | RR 1:1.5
-SL 8.0270 | TP1 7.2895 | TP2 6.9260 | s/d 20.07 WIB
+SL 8.0285 | TP1 7.2873 | TP2 6.9260 | s/d 21.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 7.3964–7.5036
+🎯 Alternatif: BUY 7.3961–7.5039
 💪 Kekuatan sinyal: 16% (Lemah) · peluang 40% | RR 1:1.5
-SL 7.1550 | TP1 7.8925 | TP2 8.1520 | s/d 20.07 WIB
+SL 7.1535 | TP1 7.8947 | TP2 8.1520 | s/d 21.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (12.22): 7.5139
-+1 jam (13.07): 7.5210
-+4 jam (16.07): 7.5342
-+24 jam (12.07): 7.5822
++15 mnt (13.22): 7.4998
++1 jam (14.07): 7.5069
++4 jam (17.07): 7.5205
++24 jam (13.07): 7.5693
 
 🕒 Jadwal
-12.07–12.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 38%
+13.07–13.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 38%
 
 🧱 Level: R 8.3590 · R 8.1520 · P 7.7320 · R 7.5500 · S 7.4500 · S 6.9260 · S 6.7210
-❌ Invalidasi: Candle H1 close di atas 8.027
+❌ Invalidasi: Candle H1 close di atas 8.0285
 ⚠️ Volatilitas tinggi · Agent tanpa data cukup: Clara
 
 — Kantor Pine · LINKUSD · Bukan nasihat keuangan, selalu pakai SL.

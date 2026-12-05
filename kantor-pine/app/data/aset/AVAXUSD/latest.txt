@@ -1,37 +1,37 @@
-📊 MAPPING AVAXUSD — Sab, 5 Des 2026, 12.07 WIB
-Harga: 5.4660 | Bias: BEARISH (57%)
+📊 MAPPING AVAXUSD — Sab, 5 Des 2026, 13.07 WIB
+Harga: 5.4510 | Bias: BEARISH (58%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 5.5491–5.6303 saat harga menyentuh zona.
+SELL di 5.4591–5.5409 saat harga menyentuh zona.
 💪 Kekuatan 82% (Kuat) · Peluang TP1 duluan 63% (22 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
 ✓ momentum jual (RSI H1 34)
-❌ Batal bila candle H1 close di atas 5.8131.
+❌ Batal bila candle H1 close di atas 5.7248.
 
-🎯 Utama: SELL 5.5491–5.6303
+🎯 Utama: SELL 5.4591–5.5409
 💪 Kekuatan sinyal: 82% (Kuat) · peluang 63% | RR 1:1.5
-SL 5.8131 | TP1 5.2546 | TP2 5.0000 | s/d 20.07 WIB
+SL 5.7248 | TP1 5.1628 | TP2 5.0000 | s/d 21.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 5.3594–5.4406
-💪 Kekuatan sinyal: 12% (Lemah) · peluang 38% | RR 1:1.8
-SL 5.1766 | TP1 5.8020 | TP2 6.0290 | s/d 20.07 WIB
+🎯 Alternatif: BUY 5.3591–5.4409
+💪 Kekuatan sinyal: 12% (Lemah) · peluang 38% | RR 1:1.79
+SL 5.1752 | TP1 5.8020 | TP2 6.0290 | s/d 21.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (12.22): 5.4599
-+1 jam (13.07): 5.4686
-+4 jam (16.07): 5.4934
-+24 jam (12.07): 5.6110
++15 mnt (13.22): 5.4447
++1 jam (14.07): 5.4536
++4 jam (17.07): 5.4791
++24 jam (13.07): 5.5999
 
 🕒 Jadwal
-12.07–12.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 43%
+13.07–13.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 43%
 
 🧱 Level: R 6.1793 · R 6.0290 · R 5.8020 · P 5.5897 · R 5.5000 · S 5.4000 · S 5.0000 · S 4.8393
-❌ Invalidasi: Candle H1 close di atas 5.8131
+❌ Invalidasi: Candle H1 close di atas 5.7248
 ⚠️ Volatilitas tinggi · Agent tanpa data cukup: Clara
 
 — Kantor Pine · AVAXUSD · Bukan nasihat keuangan, selalu pakai SL.
