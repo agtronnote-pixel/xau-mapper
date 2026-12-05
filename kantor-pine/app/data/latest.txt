@@ -2,37 +2,37 @@
 Harga: 3795.15 | Bias: BULLISH (48%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Pasar buka Senin, 7 Des, 06.00 WIB. Sinyal sedang (61%). Pantau zona BUY 3774.66–3784.48, jangan paksa entry.
+Pasar buka Senin, 7 Des, 06.00 WIB. Sinyal sedang (61%). Pantau zona BUY 3774.37–3784.83, jangan paksa entry.
 💪 Kekuatan 61% (Sedang) · Peluang TP1 duluan 41% (49 sampel backtest)
 ✓ momentum beli (RSI H1 71)
 ✓ struktur range
-✓ trend H1 & harian naik
+✓ trend belum jelas
 ✕ Penghambat: dolar & yield riil menguat
 ✕ Penghambat: berita cenderung negatif untuk emas
-❌ Batal bila candle H1 close di bawah 3752.57.
+❌ Batal bila candle H1 close di bawah 3750.85.
 
 🔔 Gap pembukaan (tutup 3795.15)
-• Gap naik — Harga buka di atas 3807.42: Jangan kejar. Bila harga kembali turun di bawah 3807.42 di sesi Asia → peluang SELL menutup gap ke 3795.15. Bila bertahan di atas → tunggu pullback ke harga pembukaan untuk BUY.
-• Tanpa gap / gap kecil — Harga buka di 3782.88–3807.42: Ikuti rencana utama setelah 60 menit pertama.
-• Gap turun — Harga buka di bawah 3782.88: Jangan kejar. Bila harga kembali naik di atas 3782.88 di sesi Asia → peluang BUY menutup gap ke 3795.15. Bila bertahan di bawah → tunggu pullback ke harga pembukaan untuk SELL.
+• Gap naik — Harga buka di atas 3808.22: Jangan kejar. Bila harga kembali turun di bawah 3808.22 di sesi Asia → peluang SELL menutup gap ke 3795.15. Bila bertahan di atas → tunggu pullback ke harga pembukaan untuk BUY.
+• Tanpa gap / gap kecil — Harga buka di 3782.08–3808.22: Ikuti rencana utama setelah 60 menit pertama.
+• Gap turun — Harga buka di bawah 3782.08: Jangan kejar. Bila harga kembali naik di atas 3782.08 di sesi Asia → peluang BUY menutup gap ke 3795.15. Bila bertahan di bawah → tunggu pullback ke harga pembukaan untuk SELL.
 
-🎯 Utama: BUY 3774.66–3784.48
-💪 Kekuatan sinyal: 61% (Sedang) · peluang 41% | RR 1:1.68
-SL 3752.57 | TP1 3825.00 | TP2 3850.22 | s/d 14.00 WIB
+🎯 Utama: BUY 3774.37–3784.83
+💪 Kekuatan sinyal: 61% (Sedang) · peluang 41% | RR 1:1.58
+SL 3750.85 | TP1 3825.00 | TP2 3850.23 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: SELL 3820.09–3829.91
-💪 Kekuatan sinyal: 33% (Lemah) · peluang 47% | RR 1:1.68
-SL 3852.00 | TP1 3779.57 | TP2 3754.67 | s/d 14.00 WIB
+🎯 Alternatif: SELL 3819.77–3830.23
+💪 Kekuatan sinyal: 32% (Lemah) · peluang 47% | RR 1:1.58
+SL 3853.75 | TP1 3779.60 | TP2 3754.70 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.15): 3795.34
-+1 jam (07.00): 3795.71
-+4 jam (10.00): 3797.55
-+24 jam (06.00): 3805.64
++15 mnt (06.15): 3795.37
++1 jam (07.00): 3795.80
++4 jam (10.00): 3797.96
++24 jam (06.00): 3807.44
 
 🕒 Jadwal
 06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
@@ -43,8 +43,8 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 00.00–05.00 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 51%
 05.00–06.00 WAIT: Likuiditas rendah
 
-🧱 Level: R 3850.22 · R 3825.00 · R 3797.77 · S 3779.57 · S 3766.97 · S 3754.67 · P 3740.04 · S 3726.87 · S 3692.17 · S 3682.32 · S 3646.17 · S 3629.87
-❌ Invalidasi: Candle H1 close di bawah 3752.57
+🧱 Level: R 3850.23 · R 3825.00 · R 3797.80 · S 3779.60 · S 3767.00 · S 3754.70 · P 3740.06 · S 3726.90 · S 3692.20 · S 3682.33 · S 3646.20 · S 3629.90
+❌ Invalidasi: Candle H1 close di bawah 3750.85
 ⚠️ Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Clara
 
 — Kantor Pine · XAUUSD · Bukan nasihat keuangan, selalu pakai SL.

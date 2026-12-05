@@ -3,7 +3,7 @@ Harga: 1.29665 | Bias: BEARISH (49%)
 
 ➡️ KEPUTUSAN: SELL
 Pasar buka Senin, 7 Des, 05.00 WIB. SELL di 1.29697–1.29755 saat harga menyentuh zona.
-💪 Kekuatan 64% (Sedang)
+💪 Kekuatan 63% (Sedang)
 ✓ struktur range
 ✓ dolar & yield riil menguat
 ✓ trend H1 & harian turun
@@ -16,7 +16,7 @@ Pasar buka Senin, 7 Des, 05.00 WIB. SELL di 1.29697–1.29755 saat harga menyent
 • Gap turun — Harga buka di bawah 1.29593: Jangan kejar. Bila harga kembali naik di atas 1.29593 di sesi Asia → peluang BUY menutup gap ke 1.29665. Bila bertahan di bawah → tunggu pullback ke harga pembukaan untuk SELL.
 
 🎯 Utama: SELL 1.29697–1.29755
-💪 Kekuatan sinyal: 64% (Sedang) | RR 1:1.43
+💪 Kekuatan sinyal: 63% (Sedang) | RR 1:1.43
 SL 1.29884 | TP1 1.29500 | TP2 1.29339 | s/d 13.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
@@ -30,7 +30,7 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 📈 Proyeksi
 +15 mnt (05.15): 1.29665
 +1 jam (06.00): 1.29662
-+4 jam (09.00): 1.29654
++4 jam (09.00): 1.29655
 +24 jam (05.00): 1.29662
 
 🕒 Jadwal
