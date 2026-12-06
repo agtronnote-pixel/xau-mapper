@@ -1,49 +1,44 @@
-📊 MAPPING XAUUSD — Sen, 7 Des 2026, 06.00 WIB
-Harga: 3795.15 | Bias: BULLISH (50%)
+📊 MAPPING XAUUSD — Sen, 7 Des 2026, 06.07 WIB
+Harga: 3789.71 | Bias: BULLISH (59%)
 
-➡️ KEPUTUSAN: TUNGGU
-Pasar buka Senin, 7 Des, 06.00 WIB. Sinyal sedang (64%). Pantau zona BUY 3774.27–3784.87, jangan paksa entry.
-💪 Kekuatan 64% (Sedang) · Peluang TP1 duluan 44% (51 sampel backtest)
+➡️ KEPUTUSAN: BUY
+BUY di 3774.27–3784.87 saat harga menyentuh zona.
+💪 Kekuatan 71% (Kuat) · Peluang TP1 duluan 52% (126 sampel backtest)
+✓ struktur higher high/higher low
 ✓ momentum beli (RSI H1 67)
-✓ struktur range
 ✓ trend H1 & harian naik
 ✕ Penghambat: dolar & yield riil menguat
 ❌ Batal bila candle H1 close di bawah 3750.44.
 
-🔔 Gap pembukaan (tutup 3795.15)
-• Gap naik — Harga buka di atas 3808.39: Jangan kejar. Bila harga kembali turun di bawah 3808.39 di sesi Asia → peluang SELL menutup gap ke 3795.15. Bila bertahan di atas → tunggu pullback ke harga pembukaan untuk BUY.
-• Tanpa gap / gap kecil — Harga buka di 3781.91–3808.39: Ikuti rencana utama setelah 60 menit pertama.
-• Gap turun — Harga buka di bawah 3781.91: Jangan kejar. Bila harga kembali naik di atas 3781.91 di sesi Asia → peluang BUY menutup gap ke 3795.15. Bila bertahan di bawah → tunggu pullback ke harga pembukaan untuk SELL.
-
 🎯 Utama: BUY 3774.27–3784.87
-💪 Kekuatan sinyal: 64% (Sedang) · peluang 44% | RR 1:1.66
-SL 3750.44 | TP1 3828.07 | TP2 3866.96 | s/d 14.00 WIB
+💪 Kekuatan sinyal: 71% (Kuat) · peluang 52% | RR 1:1.66
+SL 3750.44 | TP1 3828.07 | TP2 3866.96 | s/d 14.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: SELL 3822.77–3833.37
-💪 Kekuatan sinyal: 29% (Lemah) · peluang 48% | RR 1:1.66
-SL 3857.20 | TP1 3779.57 | TP2 3754.67 | s/d 14.00 WIB
+🎯 Alternatif: SELL 3792.47–3803.07
+💪 Kekuatan sinyal: 30% (Lemah) · peluang 48% | RR 1:1.06
+SL 3826.90 | TP1 3766.97 | TP2 3728.97 | s/d 14.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.15): 3795.33
-+1 jam (07.00): 3796.08
-+4 jam (10.00): 3799.06
-+24 jam (06.00): 3811.94
++15 mnt (06.22): 3789.89
++1 jam (07.07): 3790.63
++4 jam (10.07): 3793.58
++24 jam (06.07): 3806.32
 
 🕒 Jadwal
-06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
-07.00–15.00 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
-15.00–20.00 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 51%
-20.00–22.00 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 49%
-22.00–00.00 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 49%
-00.00–05.00 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 52%
-05.00–06.00 WAIT: Likuiditas rendah
+06.07–07.07 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
+07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
+15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 51%
+20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 49%
+22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 49%
+00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 52%
+05.07–06.07 WAIT: Likuiditas rendah
 
-🧱 Level: R 3828.07 · R 3797.77 · S 3779.57 · S 3766.97 · S 3754.67 · P 3728.97 · S 3692.17 · S 3660.17 · S 3646.17 · S 3629.87
+🧱 Level: R 3828.07 · R 3797.77 · S 3779.57 · S 3766.97 · S 3754.67 · P 3728.97 · S 3660.17 · S 3629.87
 ❌ Invalidasi: Candle H1 close di bawah 3750.44
-⚠️ Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Clara
+⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · XAUUSD · Bukan nasihat keuangan, selalu pakai SL.
