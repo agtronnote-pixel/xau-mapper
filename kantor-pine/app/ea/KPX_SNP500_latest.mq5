@@ -5,7 +5,7 @@
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: BEARISH - Keyakinan 55%
+/* Bias: BEARISH - Keyakinan 56%
    Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 7 Des, 06.00 WIB dari harga penutupan 7341.5. SNP500 cenderung turun (4/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 7344.51-7355.
    Rencana 0: SELL 7344.51-7355.49 SL 7380.19 TP1 7315.50 TP2 7278.25 - Kekuatan sinyal 76% (Kuat)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)

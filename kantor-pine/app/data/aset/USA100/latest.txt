@@ -27,10 +27,10 @@ Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.15): 27094.35
-+1 jam (07.00): 27089.41
-+4 jam (10.00): 27072.95
-+24 jam (06.00): 27123.60
++15 mnt (06.15): 27094.36
++1 jam (07.00): 27089.45
++4 jam (10.00): 27073.07
++24 jam (06.00): 27123.45
 
 🕒 Jadwal
 06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil

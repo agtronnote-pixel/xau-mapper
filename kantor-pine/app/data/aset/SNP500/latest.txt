@@ -1,5 +1,5 @@
 📊 MAPPING SNP500 — Sen, 7 Des 2026, 06.00 WIB
-Harga: 7341.50 | Bias: BEARISH (55%)
+Harga: 7341.50 | Bias: BEARISH (56%)
 
 ➡️ KEPUTUSAN: TUNGGU
 Pasar buka Senin, 7 Des, 06.00 WIB. Sinyal kuat (76%). Pantau zona SELL 7344.51–7355.49, jangan paksa entry.
@@ -27,10 +27,10 @@ Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.15): 7340.84
-+1 jam (07.00): 7340.79
++15 mnt (06.15): 7340.83
++1 jam (07.00): 7340.78
 +4 jam (10.00): 7341.65
-+24 jam (06.00): 7349.24
++24 jam (06.00): 7349.35
 
 🕒 Jadwal
 06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
