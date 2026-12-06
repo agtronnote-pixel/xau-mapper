@@ -1,40 +1,40 @@
-📊 MAPPING AVAXUSD — Min, 6 Des 2026, 13.07 WIB
-Harga: 5.4200 | Bias: BEARISH (48%)
+📊 MAPPING AVAXUSD — Min, 6 Des 2026, 14.07 WIB
+Harga: 5.4130 | Bias: BEARISH (47%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 5.4372–5.4788 saat harga menyentuh zona.
-💪 Kekuatan 67% (Sedang) · Peluang TP1 duluan 39% (16 sampel backtest)
+SELL di 5.4391–5.4769 saat harga menyentuh zona.
+💪 Kekuatan 65% (Sedang) · Peluang TP1 duluan 39% (16 sampel backtest)
 ✓ dolar & yield riil menguat
 ✓ trend H1 & harian turun
 ✓ berita cenderung negatif untuk emas
 ✕ Penghambat: struktur higher high/higher low
-❌ Batal bila candle H1 close di atas 5.5726.
+❌ Batal bila candle H1 close di atas 5.5618.
 
-🎯 Utama: SELL 5.4372–5.4788
-💪 Kekuatan sinyal: 67% (Sedang) · peluang 39% | RR 1:1.38
-SL 5.5726 | TP1 5.3000 | TP2 5.1050 | s/d 21.07 WIB
+🎯 Utama: SELL 5.4391–5.4769
+💪 Kekuatan sinyal: 65% (Sedang) · peluang 39% | RR 1:1.04
+SL 5.5618 | TP1 5.3500 | TP2 5.1050 | s/d 22.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 5.3292–5.3708
-💪 Kekuatan sinyal: 35% (Lemah) · peluang 38% | RR 1:1.66
-SL 5.2354 | TP1 5.5400 | TP2 5.6938 | s/d 21.07 WIB
+🎯 Alternatif: BUY 5.3311–5.3689
+💪 Kekuatan sinyal: 33% (Lemah) · peluang 38% | RR 1:1.04
+SL 5.2462 | TP1 5.4580 | TP2 5.5400 | s/d 22.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (13.22): 5.4182
-+1 jam (14.07): 5.4202
-+4 jam (17.07): 5.4242
-+24 jam (13.07): 5.4272
++15 mnt (14.22): 5.4114
++1 jam (15.07): 5.4132
++4 jam (18.07): 5.4166
++24 jam (14.07): 5.4192
 
 🕒 Jadwal
-13.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 42%
+14.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 42%
 06.07–07.07 WAIT: Likuiditas rendah
-07.07–13.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 42%
+07.07–14.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 42%
 
 🧱 Level: R 5.5910 · R 5.5400 · R 5.4580 · S 5.4000 · S 5.3500 · P 5.3000 · S 5.1050 · S 5.0600 · S 5.0090
-❌ Invalidasi: Candle H1 close di atas 5.5726
+❌ Invalidasi: Candle H1 close di atas 5.5618
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · AVAXUSD · Bukan nasihat keuangan, selalu pakai SL.
