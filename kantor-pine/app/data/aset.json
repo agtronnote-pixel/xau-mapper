@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-06T12:07:23.101Z",
+ "dibuat": "2026-12-06T13:07:36.247Z",
  "diperingkat": "2026-12-06T07:15:32.144Z",
  "metode": "5 teratas menurut volatilitas terealisasi 30 hari (tahunan) dari 12 koin likuid yang umum tersedia di broker MT5, diperbarui sekali sehari (aset lama bertahan selama volatilitasnya ≥ 90% aset ke-5). Ditambah aset yang selalu dipantau: BTCUSD, XMRUSD, GBPUSD, USA100, SNP500.",
  "daftar": [
@@ -14,7 +14,7 @@
     "provider": "binance",
     "symbol": "DOTUSDT"
    },
-   "harga": 0.519,
+   "harga": 0.534,
    "digit": 5
   },
   {
@@ -28,7 +28,7 @@
     "provider": "binance",
     "symbol": "DOGEUSDT"
    },
-   "harga": 0.04689,
+   "harga": 0.04886,
    "digit": 6
   },
   {
@@ -42,7 +42,7 @@
     "provider": "binance",
     "symbol": "AVAXUSDT"
    },
-   "harga": 5.521,
+   "harga": 5.659,
    "digit": 4
   },
   {
@@ -56,7 +56,7 @@
     "provider": "binance",
     "symbol": "LTCUSDT"
    },
-   "harga": 32.97,
+   "harga": 33.78,
    "digit": 3
   },
   {
@@ -70,7 +70,7 @@
     "provider": "binance",
     "symbol": "ADAUSDT"
    },
-   "harga": 0.1247,
+   "harga": 0.1279,
    "digit": 5
   },
   {
@@ -84,7 +84,7 @@
     "provider": "htx",
     "symbol": "xmrusdt"
    },
-   "harga": 289.64,
+   "harga": 297.96,
    "digit": 2
   },
   {
@@ -98,7 +98,7 @@
     "provider": "binance",
     "symbol": "BTCUSDT"
    },
-   "harga": 45024.25,
+   "harga": 46720.13,
    "digit": 2
   },
   {

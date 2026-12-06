@@ -1,160 +1,160 @@
 {
  "versi": 3,
  "aset": "XAUUSD",
- "dibuat": "2026-12-05T17:03:53.704Z",
- "periode": "2026-10-02 – 2026-12-03",
- "sampel_jam": 1050,
+ "dibuat": "2026-12-06T13:07:27.334Z",
+ "periode": "2026-10-05 – 2026-12-03",
+ "sampel_jam": 1034,
  "bobot": {
-  "trend": 0.245,
-  "momentum": 0.193,
-  "structure": 0.355,
-  "macro": 0.115,
-  "news": 0.046,
-  "claude": 0.046
+  "trend": 0.236,
+  "momentum": 0.201,
+  "structure": 0.367,
+  "macro": 0.105,
+  "news": 0.045,
+  "claude": 0.045
  },
  "ic": {
   "trend": {
-   "ic": -0.012,
-   "n": 630
+   "ic": -0.017,
+   "n": 620
   },
   "momentum": {
-   "ic": 0.012,
-   "n": 630
+   "ic": 0.027,
+   "n": 620
   },
   "structure": {
-   "ic": 0.071,
-   "n": 630
+   "ic": 0.088,
+   "n": 620
   },
   "macro": {
-   "ic": 0.011,
-   "n": 630
+   "ic": -0.009,
+   "n": 620
   }
  },
  "kekuatan": [
   {
    "dari": 5,
    "sampai": 40,
-   "n": 176,
-   "peluang": 0.495,
-   "ekspektasi_R": 0.17
+   "n": 180,
+   "peluang": 0.484,
+   "ekspektasi_R": 0.142
   },
   {
    "dari": 40,
    "sampai": 50,
-   "n": 56,
-   "peluang": 0.515,
-   "ekspektasi_R": 0.154
+   "n": 52,
+   "peluang": 0.548,
+   "ekspektasi_R": 0.25
   },
   {
    "dari": 50,
    "sampai": 60,
-   "n": 60,
-   "peluang": 0.5,
-   "ekspektasi_R": 0.127
+   "n": 57,
+   "peluang": 0.493,
+   "ekspektasi_R": 0.128
   },
   {
    "dari": 60,
    "sampai": 70,
-   "n": 50,
-   "peluang": 0.4,
-   "ekspektasi_R": -0.2
+   "n": 51,
+   "peluang": 0.443,
+   "ekspektasi_R": -0.067
   },
   {
    "dari": 70,
    "sampai": 96,
-   "n": 127,
-   "peluang": 0.511,
-   "ekspektasi_R": 0.238
+   "n": 126,
+   "peluang": 0.515,
+   "ekspektasi_R": 0.252
   }
  ],
  "sesi": {
   "asia": {
-   "n": 208,
+   "n": 206,
    "peluang": 0.477,
-   "ekspektasi_R": 0.089
+   "ekspektasi_R": 0.101
   },
   "london": {
-   "n": 77,
-   "peluang": 0.506,
-   "ekspektasi_R": 0.239
+   "n": 78,
+   "peluang": 0.511,
+   "ekspektasi_R": 0.271
   },
   "overlap": {
-   "n": 76,
-   "peluang": 0.465,
-   "ekspektasi_R": 0.114
+   "n": 74,
+   "peluang": 0.488,
+   "ekspektasi_R": 0.156
   },
   "ny": {
-   "n": 51,
-   "peluang": 0.508,
-   "ekspektasi_R": 0.179
+   "n": 52,
+   "peluang": 0.516,
+   "ekspektasi_R": 0.189
   },
   "sepi": {
-   "n": 57,
-   "peluang": 0.537,
-   "ekspektasi_R": 0.207
+   "n": 56,
+   "peluang": 0.53,
+   "ekspektasi_R": 0.195
   }
  },
  "proyeksi": {
   "15": {
-   "k": 0.034,
-   "q80": 0.255,
-   "n": 1050
+   "k": 0.021,
+   "q80": 0.245,
+   "n": 1034
   },
   "30": {
-   "k": 0.044,
-   "q80": 0.347,
-   "n": 1050
+   "k": 0.033,
+   "q80": 0.344,
+   "n": 1034
   },
   "60": {
-   "k": 0.101,
-   "q80": 0.72,
-   "n": 1050
+   "k": 0.106,
+   "q80": 0.719,
+   "n": 1034
   },
   "120": {
-   "k": 0.209,
-   "q80": 1.079,
-   "n": 1050
+   "k": 0.22,
+   "q80": 1.08,
+   "n": 1034
   },
   "240": {
-   "k": 0.433,
-   "q80": 1.595,
-   "n": 1050
+   "k": 0.444,
+   "q80": 1.589,
+   "n": 1034
   },
   "480": {
-   "k": 0.847,
-   "q80": 2.368,
-   "n": 1050
+   "k": 0.869,
+   "q80": 2.355,
+   "n": 1034
   },
   "720": {
-   "k": 1.091,
-   "q80": 3.2,
-   "n": 1050
+   "k": 1.106,
+   "q80": 3.221,
+   "n": 1034
   },
   "1440": {
    "k": 1.906,
-   "q80": 4.71,
-   "n": 1050
+   "q80": 4.732,
+   "n": 1034
   }
  },
  "arah": {
-  "h1": 0.497,
-  "h4": 0.543,
-  "n": 796
+  "h1": 0.501,
+  "h4": 0.539,
+  "n": 790
  },
  "rencana": {
-  "rencana": 620,
-  "tersentuh": 469,
-  "tp1": 230,
-  "sl": 239,
-  "winrate": 0.49,
-  "ekspektasi_R": 0.142,
+  "rencana": 608,
+  "tersentuh": 466,
+  "tp1": 231,
+  "sl": 235,
+  "winrate": 0.496,
+  "ekspektasi_R": 0.159,
   "oos": {
-   "rencana": 244,
-   "tersentuh": 188,
-   "tp1": 94,
-   "sl": 94,
-   "winrate": 0.5,
-   "ekspektasi_R": 0.175
+   "rencana": 240,
+   "tersentuh": 185,
+   "tp1": 93,
+   "sl": 92,
+   "winrate": 0.503,
+   "ekspektasi_R": 0.181
   }
  },
  "catatan": "Bobot dipelajari dari 60% data awal; angka \"oos\" diuji pada 40% data terakhir yang tidak dipakai kalibrasi. Entry dihitung saat harga menyentuh zona (tanpa syarat candle konfirmasi); bila SL & TP tersentuh di candle yang sama dianggap SL."
