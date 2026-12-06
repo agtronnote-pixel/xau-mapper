@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping GBPUSD 202612070500", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (GBPUSD) dari mapping 2026-12-06T22:00:00.000Z (harga 1.29665).
+indicator("KPX Mapping GBPUSD 202612070507", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (GBPUSD) dari mapping 2026-12-06T22:07:33.059Z (harga 1.29665).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -25,18 +25,5 @@ if barstate.islast and not drawn
         drawLine(1.29339, color.green, "S S1 harian", false)
         drawLine(1.29192, color.green, "S Low kemarin (PDL)", false)
         drawLine(1.29000, color.green, "S Angka bulat", false)
-    if showPlans
-        box.new(bar_index - 20, 1.29755 + offset, bar_index + 40, 1.29697 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 62%", text_color=color.red, text_size=size.small)
-        drawLine(1.29884, color.red, "SL SELL", true)
-        drawLine(1.29500, color.blue, "TP1 SELL", true)
-        drawLine(1.29339, color.blue, "TP2 SELL", true)
-        box.new(bar_index - 20, 1.29601 + offset, bar_index + 40, 1.29543 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 28%", text_color=color.green, text_size=size.small)
-        drawLine(1.29414, color.red, "SL BUY", true)
-        drawLine(1.29762, color.blue, "TP1 BUY", true)
-        drawLine(1.29894, color.blue, "TP2 BUY", true)
 
-inZone0 = close >= 1.29697 + offset and close <= 1.29755 + offset
-alertcondition(inZone0 and not inZone0[1], "KPX SELL Utama: masuk zona", "GBPUSD masuk zona SELL {{close}} - EA entry")
-inZone1 = close >= 1.29543 + offset and close <= 1.29601 + offset
-alertcondition(inZone1 and not inZone1[1], "KPX BUY Alternatif: masuk zona", "GBPUSD masuk zona BUY {{close}} - EA entry")
 plot(na, "KPX")
