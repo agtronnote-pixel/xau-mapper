@@ -1,4 +1,4 @@
-📊 MAPPING SNP500 — Sen, 7 Des 2026, 06.07 WIB
+📊 MAPPING SNP500 — Sen, 7 Des 2026, 06.14 WIB
 Harga: 7305.00 | Bias: BEARISH (70%)
 
 ➡️ KEPUTUSAN: JANGAN TRADING
@@ -8,22 +8,22 @@ Data harga basi — tunggu sampai data kembali normal.
 ✓ momentum jual (RSI H1 37)
 
 📈 Proyeksi
-+15 mnt (06.22): 7304.13
-+1 jam (07.07): 7304.13
-+4 jam (10.07): 7305.23
-+24 jam (06.07): 7315.42
++15 mnt (06.29): 7304.13
++1 jam (07.14): 7304.13
++4 jam (10.14): 7305.23
++24 jam (06.14): 7315.39
 
 🕒 Jadwal
-06.07–07.07 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
-07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 46%
-15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 40%
-20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 50%
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 50%
-00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 40%
-05.07–06.07 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
+06.14–07.14 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
+07.14–15.14 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 46%
+15.14–20.14 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 40%
+20.14–22.14 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 50%
+22.14–00.14 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 50%
+00.14–05.14 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 40%
+05.14–06.14 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
 
 🧱 Level: R 7432.25 · R 7420.25 · R 7390.75 · R 7375.50 · P 7334.50 · R 7325.00 · R 7315.50 · S 7300.00 · S 7278.25 · S 7248.75
 ❌ Invalidasi: Tidak ada skenario aktif
-⚠️ Data harga basi (2948 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
+⚠️ Data harga basi (2955 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
 
 — Kantor Pine · SNP500 · Bukan nasihat keuangan, selalu pakai SL.

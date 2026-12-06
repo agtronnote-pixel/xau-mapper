@@ -1,4 +1,4 @@
-📊 MAPPING USA100 — Sen, 7 Des 2026, 06.07 WIB
+📊 MAPPING USA100 — Sen, 7 Des 2026, 06.14 WIB
 Harga: 26937.75 | Bias: BEARISH (67%)
 
 ➡️ KEPUTUSAN: JANGAN TRADING
@@ -8,22 +8,22 @@ Data harga basi — tunggu sampai data kembali normal.
 ✓ momentum jual (RSI H1 40)
 
 📈 Proyeksi
-+15 mnt (06.22): 26935.96
-+1 jam (07.07): 26930.59
-+4 jam (10.07): 26913.27
-+24 jam (06.07): 26969.19
++15 mnt (06.29): 26935.96
++1 jam (07.14): 26930.58
++4 jam (10.14): 26913.26
++24 jam (06.14): 26969.21
 
 🕒 Jadwal
-06.07–07.07 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
-07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 52%
-15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
-20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 52%
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 52%
-00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 44%
-05.07–06.07 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
+06.14–07.14 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
+07.14–15.14 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 52%
+15.14–20.14 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
+20.14–22.14 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 52%
+22.14–00.14 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 52%
+00.14–05.14 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 44%
+05.14–06.14 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
 
 🧱 Level: R 27792.75 · R 27737.00 · R 27610.75 · R 27510.25 · R 27333.00 · P 27164.50 · R 27012.00 · S 26931.25 · S 26883.00 · S 26818.75 · S 26592.00
 ❌ Invalidasi: Tidak ada skenario aktif
-⚠️ Data harga basi (2948 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
+⚠️ Data harga basi (2955 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
 
 — Kantor Pine · USA100 · Bukan nasihat keuangan, selalu pakai SL.

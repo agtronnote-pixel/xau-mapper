@@ -1,40 +1,40 @@
-📊 MAPPING DOTUSD — Sen, 7 Des 2026, 06.07 WIB
-Harga: 0.52200 | Bias: BEARISH (60%)
+📊 MAPPING DOTUSD — Sen, 7 Des 2026, 06.14 WIB
+Harga: 0.52300 | Bias: BEARISH (59%)
 
 ➡️ KEPUTUSAN: SELL
 SELL di 0.52321–0.52679 saat harga menyentuh zona.
-💪 Kekuatan 77% (Kuat) · Peluang TP1 duluan 63% (20 sampel backtest)
+💪 Kekuatan 76% (Kuat) · Peluang TP1 duluan 63% (20 sampel backtest)
 ✓ dolar & yield riil menguat
 ✓ trend H1 & harian turun
-✓ momentum jual (RSI H1 49)
+✓ momentum jual (RSI H1 52)
 ❌ Batal bila candle H1 close di atas 0.53483.
 
 🎯 Utama: SELL 0.52321–0.52679
-💪 Kekuatan sinyal: 77% (Kuat) · peluang 63% | RR 1:1.02
-SL 0.53483 | TP1 0.51500 | TP2 0.50200 | s/d 14.07 WIB
+💪 Kekuatan sinyal: 76% (Kuat) · peluang 63% | RR 1:1.02
+SL 0.53483 | TP1 0.51500 | TP2 0.50200 | s/d 14.14 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: BUY 0.51621–0.51979
 💪 Kekuatan sinyal: 23% (Lemah) · peluang 34% | RR 1:1.42
-SL 0.50817 | TP1 0.53200 | TP2 0.53800 | s/d 14.07 WIB
+SL 0.50817 | TP1 0.53200 | TP2 0.53800 | s/d 14.14 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.22): 0.52182
-+1 jam (07.07): 0.52175
-+4 jam (10.07): 0.52103
-+24 jam (06.07): 0.51696
++15 mnt (06.29): 0.52283
++1 jam (07.14): 0.52276
++4 jam (10.14): 0.52207
++24 jam (06.14): 0.51814
 
 🕒 Jadwal
-06.07–07.07 WAIT: Likuiditas rendah
-07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level
-15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
-20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
-00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.07–06.07 WAIT: Likuiditas rendah
+06.14–07.14 WAIT: Likuiditas rendah
+07.14–15.14 WAIT: Sesi Asia: gerakan relatif kecil, pantau level
+15.14–20.14 ENTRY: Sesi London: entry saat zona tersentuh
+20.14–22.14 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
+22.14–00.14 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
+00.14–05.14 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+05.14–06.14 WAIT: Likuiditas rendah
 
 🧱 Level: R 0.53800 · R 0.53200 · R 0.52500 · S 0.51800 · S 0.51500 · S 0.50200 · P 0.49600 · S 0.47400 · S 0.46000
 ❌ Invalidasi: Candle H1 close di atas 0.53483
