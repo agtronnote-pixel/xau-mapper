@@ -7,10 +7,10 @@
 //+------------------------------------------------------------------+
 /* Bias: BEARISH - Keyakinan 57%
    Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 7 Des, 06.00 WIB dari harga penutupan 26937.75. USA100 cenderung turun (4/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 26978.61-27
-   Rencana 0: SELL 26978.61-27045.39 SL 27195.64 TP1 26818.75 TP2 26592.00 - Kekuatan sinyal 78% (Kuat)
+   Rencana 0: SELL 26978.61-27045.39 SL 27195.64 TP1 26818.75 TP2 26592.00 - Kekuatan sinyal 77% (Kuat)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: BUY 26849.61-26916.39 SL 26699.36 TP1 27164.50 TP2 27333.00 - Kekuatan sinyal 13% (Lemah)
+   Rencana 1: BUY 26849.61-26916.39 SL 26699.36 TP1 27164.50 TP2 27333.00 - Kekuatan sinyal 14% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
    Invalidasi: Candle H1 close di atas 27195.64
@@ -55,7 +55,7 @@ double   P_TP1[]  = {26818.75, 27164.50};
 double   P_TP2[]  = {26592.00, 27333.00};
 datetime P_EXP[]  = {D'2026.12.07 07:00:00', D'2026.12.07 07:00:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
-int      P_STR[]  = {78, 13};   // kekuatan sinyal %
+int      P_STR[]  = {77, 14};   // kekuatan sinyal %
 int      P_PEL[]  = {51, 45};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.12.04 22:00:00';   // waktu harga acuan mapping (GMT)
 double   REF_PRICE  = 26937.75;

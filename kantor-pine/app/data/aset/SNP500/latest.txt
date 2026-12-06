@@ -3,7 +3,7 @@ Harga: 7305.00 | Bias: BEARISH (60%)
 
 ➡️ KEPUTUSAN: TUNGGU
 Pasar buka Senin, 7 Des, 06.00 WIB. Sinyal kuat (81%). Pantau zona SELL 7310.01–7320.99, jangan paksa entry.
-💪 Kekuatan 81% (Kuat) · Peluang TP1 duluan 44% (122 sampel backtest)
+💪 Kekuatan 81% (Kuat) · Peluang TP1 duluan 44% (121 sampel backtest)
 ✓ struktur lower high/lower low
 ✓ trend H1 & harian turun
 ✓ momentum jual (RSI H1 37)
@@ -27,10 +27,10 @@ Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.15): 7304.14
-+1 jam (07.00): 7304.08
-+4 jam (10.00): 7305.20
-+24 jam (06.00): 7315.04
++15 mnt (06.15): 7304.13
++1 jam (07.00): 7304.13
++4 jam (10.00): 7305.23
++24 jam (06.00): 7315.42
 
 🕒 Jadwal
 06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
