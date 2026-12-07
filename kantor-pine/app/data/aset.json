@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-06T23:14:47.216Z",
+ "dibuat": "2026-12-07T00:07:26.770Z",
  "diperingkat": "2026-12-06T07:15:32.144Z",
  "metode": "5 teratas menurut volatilitas terealisasi 30 hari (tahunan) dari 12 koin likuid yang umum tersedia di broker MT5, diperbarui sekali sehari (aset lama bertahan selama volatilitasnya ≥ 90% aset ke-5). Ditambah aset yang selalu dipantau: BTCUSD, XMRUSD, GBPUSD, USA100, SNP500.",
  "daftar": [
@@ -28,7 +28,7 @@
     "provider": "binance",
     "symbol": "DOGEUSDT"
    },
-   "harga": 0.04894,
+   "harga": 0.04917,
    "digit": 6
   },
   {
@@ -42,7 +42,7 @@
     "provider": "binance",
     "symbol": "AVAXUSDT"
    },
-   "harga": 5.671,
+   "harga": 5.68,
    "digit": 4
   },
   {
@@ -56,7 +56,7 @@
     "provider": "binance",
     "symbol": "LTCUSDT"
    },
-   "harga": 34.4,
+   "harga": 34.84,
    "digit": 3
   },
   {
@@ -70,7 +70,7 @@
     "provider": "binance",
     "symbol": "ADAUSDT"
    },
-   "harga": 0.1283,
+   "harga": 0.1289,
    "digit": 5
   },
   {
@@ -84,7 +84,7 @@
     "provider": "htx",
     "symbol": "xmrusdt"
    },
-   "harga": 291.51,
+   "harga": 296.12,
    "digit": 2
   },
   {
@@ -98,7 +98,7 @@
     "provider": "binance",
     "symbol": "BTCUSDT"
    },
-   "harga": 46227.75,
+   "harga": 46497.79,
    "digit": 2
   },
   {
@@ -110,7 +110,7 @@
     "provider": "kraken",
     "symbol": "GBPUSD"
    },
-   "harga": 1.2966468334197998,
+   "harga": 1.2985495328903198,
    "digit": 5
   },
   {
@@ -121,7 +121,7 @@
    "live": {
     "provider": "server"
    },
-   "harga": 26937.75,
+   "harga": 27020.5,
    "digit": 2
   },
   {
@@ -132,7 +132,7 @@
    "live": {
     "provider": "server"
    },
-   "harga": 7305,
+   "harga": 7312.5,
    "digit": 2
   }
  ],
