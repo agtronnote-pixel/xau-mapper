@@ -1,32 +1,32 @@
 {
  "versi": 3,
  "aset": "DOGEUSD",
- "dibuat": "2026-12-06T07:15:46.862Z",
- "periode": "2026-10-12 – 2026-12-05",
+ "dibuat": "2026-12-07T04:07:44.258Z",
+ "periode": "2026-10-13 – 2026-12-06",
  "sampel_jam": 1296,
  "bobot": {
-  "trend": 0.152,
-  "momentum": 0.227,
-  "structure": 0.215,
-  "macro": 0.239,
-  "news": 0.083,
-  "claude": 0.083
+  "trend": 0.199,
+  "momentum": 0.209,
+  "structure": 0.219,
+  "macro": 0.23,
+  "news": 0.072,
+  "claude": 0.072
  },
  "ic": {
   "trend": {
-   "ic": -0.169,
+   "ic": -0.127,
    "n": 777
   },
   "momentum": {
-   "ic": -0.08,
+   "ic": -0.069,
    "n": 777
   },
   "structure": {
-   "ic": -0.142,
+   "ic": -0.123,
    "n": 777
   },
   "macro": {
-   "ic": 0.047,
+   "ic": 0.084,
    "n": 777
   }
  },
@@ -35,29 +35,29 @@
    "dari": 5,
    "sampai": 40,
    "n": 29,
-   "peluang": 0.308,
-   "ekspektasi_R": -0.466
+   "peluang": 0.282,
+   "ekspektasi_R": -0.574
   },
   {
    "dari": 40,
    "sampai": 50,
-   "n": 17,
-   "peluang": 0.481,
-   "ekspektasi_R": 0.051
+   "n": 16,
+   "peluang": 0.462,
+   "ekspektasi_R": 0.022
   },
   {
    "dari": 50,
    "sampai": 60,
-   "n": 15,
-   "peluang": 0.52,
-   "ekspektasi_R": 0.087
+   "n": 16,
+   "peluang": 0.538,
+   "ekspektasi_R": 0.113
   },
   {
    "dari": 60,
    "sampai": 70,
-   "n": 11,
-   "peluang": 0.524,
-   "ekspektasi_R": 0.088
+   "n": 10,
+   "peluang": 0.55,
+   "ekspektasi_R": 0.197
   },
   {
    "dari": 70,
@@ -69,80 +69,75 @@
  ],
  "sesi": {
   "asia": {
-   "n": 12,
-   "peluang": 0.364,
-   "ekspektasi_R": -0.383
-  },
-  "london": {
-   "n": 2,
-   "peluang": 0.5,
-   "ekspektasi_R": 0.565
+   "n": 13,
+   "peluang": 0.348,
+   "ekspektasi_R": -0.43
   },
   "sepi": {
-   "n": 42,
-   "peluang": 0.385,
-   "ekspektasi_R": -0.182
+   "n": 41,
+   "peluang": 0.392,
+   "ekspektasi_R": -0.162
   },
   "akhir-pekan": {
-   "n": 31,
-   "peluang": 0.488,
-   "ekspektasi_R": -0.003
+   "n": 32,
+   "peluang": 0.476,
+   "ekspektasi_R": -0.034
   }
  },
  "proyeksi": {
   "15": {
-   "k": 0.055,
-   "q80": 0.244,
+   "k": 0.053,
+   "q80": 0.241,
    "n": 1296
   },
   "30": {
-   "k": 0.039,
-   "q80": 0.334,
+   "k": 0.035,
+   "q80": 0.335,
    "n": 1296
   },
   "60": {
-   "k": 0.05,
-   "q80": 0.713,
+   "k": 0.054,
+   "q80": 0.71,
    "n": 1296
   },
   "120": {
-   "k": 0.096,
-   "q80": 1.036,
+   "k": 0.107,
+   "q80": 1.026,
    "n": 1296
   },
   "240": {
-   "k": 0.164,
-   "q80": 1.613,
+   "k": 0.197,
+   "q80": 1.572,
    "n": 1296
   },
   "480": {
-   "k": 0.366,
-   "q80": 2.319,
+   "k": 0.377,
+   "q80": 2.281,
    "n": 1296
   },
   "720": {
-   "k": 0.537,
-   "q80": 2.824,
+   "k": 0.523,
+   "q80": 2.776,
    "n": 1296
   },
   "1440": {
-   "k": 1.089,
-   "q80": 4.241,
+   "k": 0.925,
+   "q80": 4.265,
    "n": 1296
   }
  },
  "arah": {
-  "h1": 0.505,
-  "h4": 0.508,
-  "n": 905
+  "h1": 0.503,
+  "h4": 0.504,
+  "n": 946
  },
  "rencana": {
   "rencana": 110,
-  "tersentuh": 87,
-  "tp1": 34,
+  "tersentuh": 86,
+  "tp1": 33,
   "sl": 53,
-  "winrate": 0.391,
-  "ekspektasi_R": -0.129,
+  "winrate": 0.384,
+  "ekspektasi_R": -0.155,
   "oos": {
    "rencana": 44,
    "tersentuh": 34,
