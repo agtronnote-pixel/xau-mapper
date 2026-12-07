@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping BTCUSD 202612071507", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (BTCUSD) dari mapping 2026-12-07T08:07:34.301Z (harga 48070.19).
+indicator("KPX Mapping BTCUSD 202612071607", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (BTCUSD) dari mapping 2026-12-07T09:07:36.640Z (harga 48542.59).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -14,30 +14,30 @@ var bool drawn = false
 if barstate.islast and not drawn
     drawn := true
     if showLevels
-        drawLine(48468.28, color.red, "R Swing high H1", false)
-        drawLine(48212.00, color.red, "R R1 harian", false)
-        drawLine(48000.00, color.green, "S Angka bulat", false)
-        drawLine(47750.00, color.green, "S Angka bulat", false)
+        drawLine(48750.00, color.red, "R Angka bulat", false)
+        drawLine(48500.00, color.green, "S Angka bulat", false)
+        drawLine(48212.00, color.green, "S R1 harian", false)
         drawLine(47314.31, color.green, "S High kemarin (PDH)", false)
         drawLine(47014.53, color.green, "S Swing high H1", false)
         drawLine(45938.53, color.green, "S Swing low H1", false)
         drawLine(45575.49, color.gray, "P Pivot harian", false)
+        drawLine(44587.09, color.green, "S Swing high H1", false)
         drawLine(43836.68, color.green, "S S1 harian", false)
         drawLine(43420.00, color.green, "S Swing low H1", false)
         drawLine(42938.99, color.green, "S Low kemarin (PDL)", false)
         drawLine(42540.02, color.green, "S Swing low H1", false)
     if showPlans
-        box.new(bar_index - 20, 47892.38 + offset, bar_index + 40, 47607.62 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Range 58%", text_color=color.green, text_size=size.small)
-        drawLine(46966.89, color.red, "SL BUY", true)
-        drawLine(48924.67, color.blue, "TP1 BUY", true)
-        drawLine(50099.33, color.blue, "TP2 BUY", true)
-        box.new(bar_index - 20, 48610.66 + offset, bar_index + 40, 48325.90 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Range 44%", text_color=color.red, text_size=size.small)
-        drawLine(49251.39, color.red, "SL SELL", true)
+        box.new(bar_index - 20, 48356.09 + offset, bar_index + 40, 48067.91 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 57%", text_color=color.green, text_size=size.small)
+        drawLine(47419.51, color.red, "SL BUY", true)
+        drawLine(49400.74, color.blue, "TP1 BUY", true)
+        drawLine(50589.47, color.blue, "TP2 BUY", true)
+        box.new(bar_index - 20, 48894.09 + offset, bar_index + 40, 48605.91 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 47%", text_color=color.red, text_size=size.small)
+        drawLine(49542.49, color.red, "SL SELL", true)
         drawLine(47314.31, color.blue, "TP1 SELL", true)
         drawLine(45938.53, color.blue, "TP2 SELL", true)
 
-inZone0 = close >= 47607.62 + offset and close <= 47892.38 + offset
-alertcondition(inZone0 and not inZone0[1], "KPX BUY Range: masuk zona", "BTCUSD masuk zona BUY {{close}} - EA entry")
-inZone1 = close >= 48325.90 + offset and close <= 48610.66 + offset
-alertcondition(inZone1 and not inZone1[1], "KPX SELL Range: masuk zona", "BTCUSD masuk zona SELL {{close}} - EA entry")
+inZone0 = close >= 48067.91 + offset and close <= 48356.09 + offset
+alertcondition(inZone0 and not inZone0[1], "KPX BUY Utama: masuk zona", "BTCUSD masuk zona BUY {{close}} - EA entry")
+inZone1 = close >= 48605.91 + offset and close <= 48894.09 + offset
+alertcondition(inZone1 and not inZone1[1], "KPX SELL Alternatif: masuk zona", "BTCUSD masuk zona SELL {{close}} - EA entry")
 plot(na, "KPX")
