@@ -1,43 +1,43 @@
-📊 MAPPING ADAUSD — Sen, 7 Des 2026, 11.07 WIB
-Harga: 0.12930 | Bias: BEARISH (47%)
+📊 MAPPING ADAUSD — Sen, 7 Des 2026, 12.07 WIB
+Harga: 0.13020 | Bias: SIDEWAYS (36%)
 
-➡️ KEPUTUSAN: SELL
-SELL di 0.12943–0.13017 saat harga menyentuh zona.
-💪 Kekuatan 61% (Sedang)
+➡️ KEPUTUSAN: BUY
+BUY di 0.12943–0.13017 saat harga menyentuh zona.
+💪 Kekuatan 55% (Sedang)
 ✓ dolar & yield riil menguat
-✓ struktur lower high/lower low
+✕ Penghambat: momentum beli (RSI H1 60)
 ✕ Penghambat: trend H1 & harian naik
-❌ Batal bila candle H1 close di atas 0.13184.
+❌ Batal bila candle H1 close di bawah 0.12778.
 
-🎯 Utama: SELL 0.12943–0.13017
-💪 Kekuatan sinyal: 61% (Sedang) | RR 1:1.29
-SL 0.13184 | TP1 0.12717 | TP2 0.12350 | s/d 19.07 WIB
+🎯 Range: BUY 0.12943–0.13017
+💪 Kekuatan sinyal: 55% (Sedang) | RR 1:1.7
+SL 0.12778 | TP1 0.13323 | TP2 0.13586 | s/d 20.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 0.12843–0.12917
-💪 Kekuatan sinyal: 39% (Lemah) · peluang 42% | RR 1:1.27
-SL 0.12676 | TP1 0.13140 | TP2 0.13323 | s/d 19.07 WIB
+🎯 Range: SELL 0.13033–0.13107
+💪 Kekuatan sinyal: 47% (Lemah) · peluang 55% | RR 1:1.39
+SL 0.13272 | TP1 0.12790 | TP2 0.12293 | s/d 20.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (11.22): 0.12928
-+1 jam (12.07): 0.12928
-+4 jam (15.07): 0.12923
-+24 jam (11.07): 0.12906
++15 mnt (12.22): 0.13020
++1 jam (13.07): 0.13020
++4 jam (16.07): 0.13020
++24 jam (12.07): 0.13019
 
 🕒 Jadwal
-11.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level
+12.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 05.07–07.07 WAIT: Likuiditas rendah
-07.07–11.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level
+07.07–12.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level
 
-🧱 Level: R 0.13323 · R 0.13140 · R 0.12980 · S 0.12880 · S 0.12790 · P 0.12717 · S 0.12350 · S 0.12293 · S 0.12110 · S 0.12020
-❌ Invalidasi: Candle H1 close di atas 0.13184
+🧱 Level: R 0.13323 · R 0.13140 · R 0.13070 · S 0.12980 · S 0.12880 · S 0.12790 · P 0.12717 · S 0.12293 · S 0.12110 · S 0.12020
+❌ Invalidasi: Candle H1 close di bawah 0.12778
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · ADAUSD · Bukan nasihat keuangan, selalu pakai SL.
