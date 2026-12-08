@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping DOTUSD 202612080607", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (DOTUSD) dari mapping 2026-12-07T23:07:25.372Z (harga 0.53000).
+indicator("KPX Mapping DOTUSD 202612080707", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (DOTUSD) dari mapping 2026-12-08T00:07:23.401Z (harga 0.53000).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -14,30 +14,27 @@ var bool drawn = false
 if barstate.islast and not drawn
     drawn := true
     if showLevels
-        drawLine(0.54000, color.red, "R R1 harian", false)
-        drawLine(0.53800, color.red, "R High kemarin (PDH)", false)
-        drawLine(0.53500, color.red, "R Angka bulat", false)
-        drawLine(0.52900, color.green, "S Swing high H1", false)
-        drawLine(0.52700, color.green, "S Swing high H1", false)
-        drawLine(0.52500, color.green, "S Angka bulat", false)
-        drawLine(0.52100, color.gray, "P Pivot harian", false)
+        drawLine(0.53867, color.red, "R R1 harian", false)
+        drawLine(0.53400, color.red, "R High kemarin (PDH)", false)
+        drawLine(0.53000, color.green, "S Angka bulat", false)
+        drawLine(0.52800, color.green, "S Swing high H1", false)
+        drawLine(0.52600, color.green, "S Swing high H1", false)
+        drawLine(0.52333, color.gray, "P Pivot harian", false)
         drawLine(0.51900, color.green, "S Swing low H1", false)
-        drawLine(0.51200, color.green, "S Swing low H1", false)
-        drawLine(0.50800, color.green, "S Swing low H1", false)
-        drawLine(0.50400, color.green, "S S1 harian", false)
-        drawLine(0.50200, color.green, "S Low kemarin (PDL)", false)
+        drawLine(0.51267, color.green, "S S1 harian", false)
+        drawLine(0.50800, color.green, "S Low kemarin (PDL)", false)
     if showPlans
-        box.new(bar_index - 20, 0.53657 + offset, bar_index + 40, 0.53343 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 60%", text_color=color.red, text_size=size.small)
-        drawLine(0.54364, color.red, "SL SELL", true)
-        drawLine(0.52500, color.blue, "TP1 SELL", true)
+        box.new(bar_index - 20, 0.53553 + offset, bar_index + 40, 0.53247 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 58%", text_color=color.red, text_size=size.small)
+        drawLine(0.54241, color.red, "SL SELL", true)
+        drawLine(0.52333, color.blue, "TP1 SELL", true)
         drawLine(0.51900, color.blue, "TP2 SELL", true)
-        box.new(bar_index - 20, 0.52857 + offset, bar_index + 40, 0.52543 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 40%", text_color=color.green, text_size=size.small)
-        drawLine(0.51836, color.red, "SL BUY", true)
-        drawLine(0.53800, color.blue, "TP1 BUY", true)
-        drawLine(0.55292, color.blue, "TP2 BUY", true)
+        box.new(bar_index - 20, 0.52953 + offset, bar_index + 40, 0.52647 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 43%", text_color=color.green, text_size=size.small)
+        drawLine(0.51959, color.red, "SL BUY", true)
+        drawLine(0.53867, color.blue, "TP1 BUY", true)
+        drawLine(0.55323, color.blue, "TP2 BUY", true)
 
-inZone0 = close >= 0.53343 + offset and close <= 0.53657 + offset
+inZone0 = close >= 0.53247 + offset and close <= 0.53553 + offset
 alertcondition(inZone0 and not inZone0[1], "KPX SELL Utama: masuk zona", "DOTUSD masuk zona SELL {{close}} - EA entry")
-inZone1 = close >= 0.52543 + offset and close <= 0.52857 + offset
+inZone1 = close >= 0.52647 + offset and close <= 0.52953 + offset
 alertcondition(inZone1 and not inZone1[1], "KPX BUY Alternatif: masuk zona", "DOTUSD masuk zona BUY {{close}} - EA entry")
 plot(na, "KPX")
