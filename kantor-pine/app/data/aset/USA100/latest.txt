@@ -1,43 +1,44 @@
-📊 MAPPING USA100 — Rab, 9 Des 2026, 03.07 WIB
-Harga: 26670.00 | Bias: SIDEWAYS (36%)
+📊 MAPPING USA100 — Rab, 9 Des 2026, 03.16 WIB
+Harga: 26670.00 | Bias: SIDEWAYS (35%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (51%). Pantau zona SELL 26701.88–26746.13, jangan paksa entry.
-💪 Kekuatan 51% (Sedang) · Peluang TP1 duluan 55% (84 sampel backtest)
+Sinyal sedang (50%). Pantau zona SELL 26701.88–26746.13, jangan paksa entry.
+💪 Kekuatan 50% (Sedang) · Peluang TP1 duluan 55% (84 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
-✕ Penghambat: momentum beli (RSI H1 53)
+✕ Penghambat: momentum beli (RSI H1 55)
 ❌ Batal bila candle H1 close di atas 26845.69.
 ⚠️ Hindari entry ±45 menit di sekitar Federal Funds Rate (02.00 WIB) dan FOMC Economic Projections (02.00 WIB).
 
 🎯 Range: SELL 26701.88–26746.13
-💪 Kekuatan sinyal: 51% (Sedang) · peluang 55% | RR 1:1.14
-SL 26845.69 | TP1 26585.00 | TP2 26482.00 | s/d 11.07 WIB
+💪 Kekuatan sinyal: 50% (Sedang) · peluang 55% | RR 1:1.14
+SL 26845.69 | TP1 26585.00 | TP2 26482.00 | s/d 11.16 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Range: BUY 26562.88–26607.13
-💪 Kekuatan sinyal: 39% (Lemah) · peluang 46% | RR 1:1.14
-SL 26463.32 | TP1 26724.00 | TP2 26821.50 | s/d 11.07 WIB
+💪 Kekuatan sinyal: 40% (Lemah) · peluang 51% | RR 1:1.14
+SL 26463.32 | TP1 26724.00 | TP2 26821.50 | s/d 11.16 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (03.22): 26669.85
-+1 jam (04.07): 26669.40
-+4 jam (07.07): 26668.25
-+24 jam (03.07): 26673.72
++15 mnt (03.31): 26669.93
++1 jam (04.16): 26669.70
++4 jam (07.16): 26669.14
++24 jam (03.16): 26671.84
 
 🕒 Jadwal
-03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 44%
-05.07–06.07 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
-06.07–07.07 WAIT: Likuiditas rendah
-07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 51%
-15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
-20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 52%
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 52%
-00.07–01.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 44%
-01.37–03.07 NO TRADE: Sekitar rilis Federal Funds Rate (02.00 WIB)
+03.16–05.16 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 44%
+05.16–06.16 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
+06.16–07.16 WAIT: Likuiditas rendah
+07.16–15.16 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 51%
+15.16–20.16 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
+20.16–22.16 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 52%
+22.16–00.16 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 52%
+00.16–01.16 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 44%
+01.16–02.46 NO TRADE: Sekitar rilis Federal Funds Rate (02.00 WIB)
+02.46–03.16 NO TRADE: Sekitar rilis FOMC Press Conference (02.30 WIB)
 
 🧱 Level: R 27120.00 · R 26957.83 · R 26821.50 · R 26724.00 · P 26665.67 · S 26585.00 · S 26482.00 · S 26411.75 · S 26373.50 · S 26211.33
 ❌ Invalidasi: Candle H1 close di atas 26845.69

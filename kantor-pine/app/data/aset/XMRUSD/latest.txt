@@ -1,45 +1,47 @@
-📊 MAPPING XMRUSD — Rab, 9 Des 2026, 03.07 WIB
-Harga: 340.70 | Bias: SIDEWAYS (34%)
+📊 MAPPING XMRUSD — Rab, 9 Des 2026, 03.16 WIB
+Harga: 341.25 | Bias: SIDEWAYS (34%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (52%). Pantau zona BUY 336.05–338.95, jangan paksa entry.
-💪 Kekuatan 52% (Sedang) · Peluang TP1 duluan 42% (123 sampel backtest)
+Sinyal sedang (51%). Pantau zona BUY 331.62–334.52, jangan paksa entry.
+💪 Kekuatan 51% (Sedang) · Peluang TP1 duluan 42% (123 sampel backtest)
+✓ momentum beli (RSI H1 61)
 ✓ trend H1 & harian naik
-✓ momentum beli (RSI H1 60)
 ✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di bawah 329.52.
+✕ Penghambat: berita cenderung negatif untuk emas
+❌ Batal bila candle H1 close di bawah 325.09.
 ⚠️ Hindari entry ±45 menit di sekitar Federal Funds Rate (02.00 WIB) dan FOMC Economic Projections (02.00 WIB).
 
-🎯 Range: BUY 336.05–338.95
-💪 Kekuatan sinyal: 52% (Sedang) · peluang 42% | RR 1:1.74
-SL 329.52 | TP1 351.37 | TP2 361.44 | s/d 11.07 WIB
+🎯 Range: BUY 331.62–334.52
+💪 Kekuatan sinyal: 51% (Sedang) · peluang 42% | RR 1:1.49
+SL 325.09 | TP1 345.00 | TP2 351.37 | s/d 11.16 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: SELL 349.92–352.82
-💪 Kekuatan sinyal: 42% (Lemah) · peluang 45% | RR 1:1.74
-SL 359.35 | TP1 337.50 | TP2 333.07 | s/d 11.07 WIB
+🎯 Range: SELL 343.55–346.45
+💪 Kekuatan sinyal: 41% (Lemah) · peluang 45% | RR 1:1.49
+SL 352.98 | TP1 333.07 | TP2 325.24 | s/d 11.16 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (03.22): 340.70
-+1 jam (04.07): 340.70
-+4 jam (07.07): 340.70
-+24 jam (03.07): 340.92
++15 mnt (03.31): 341.25
++1 jam (04.16): 341.25
++4 jam (07.16): 341.25
++24 jam (03.16): 341.47
 
 🕒 Jadwal
-03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 51%
-05.07–07.07 WAIT: Likuiditas rendah
-07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
-15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 49%
-20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 51%
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 51%
-00.07–01.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 51%
-01.37–03.07 NO TRADE: Sekitar rilis Federal Funds Rate (02.00 WIB)
+03.16–05.16 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 51%
+05.16–07.16 WAIT: Likuiditas rendah
+07.16–15.16 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
+15.16–20.16 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 49%
+20.16–22.16 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 51%
+22.16–00.16 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 51%
+00.16–01.16 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 51%
+01.16–02.46 NO TRADE: Sekitar rilis Federal Funds Rate (02.00 WIB)
+02.46–03.16 NO TRADE: Sekitar rilis FOMC Press Conference (02.30 WIB)
 
-🧱 Level: R 351.37 · R 341.50 · S 337.50 · S 333.07 · S 329.62 · S 325.24 · S 321.44 · S 314.84 · P 312.21 · S 310.00 · S 299.18 · S 294.80 · S 288.19
-❌ Invalidasi: Candle H1 close di bawah 329.52
+🧱 Level: R 351.37 · R 345.00 · R 341.50 · S 333.07 · S 329.62 · S 325.24 · S 321.44 · S 314.84 · P 312.21 · S 310.00 · S 299.18 · S 294.80 · S 288.19
+❌ Invalidasi: Candle H1 close di bawah 325.09
 ⚠️ Rilis berdampak tinggi: Federal Funds Rate 02.00 WIB, FOMC Economic Projections 02.00 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · XMRUSD · Bukan nasihat keuangan, selalu pakai SL.
