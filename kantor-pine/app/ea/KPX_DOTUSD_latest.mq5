@@ -1,23 +1,23 @@
 //+------------------------------------------------------------------+
-//| KPX_DOTUSD_202612090316.mq5                                      |
+//| KPX_DOTUSD_202612090407.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 9 Des 2026, 03.16 WIB - DOTUSD 0.53200                  |
+//| Mapping: 9 Des 2026, 04.07 WIB - DOTUSD 0.53000                  |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: SIDEWAYS - Keyakinan 32%
-   Ringkasan: DOTUSD bergerak dalam range (1/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Range di 0.53267-0.53533 (kekuatan sinyal 50% - Sedang).
-   Rencana 0: SELL 0.53267-0.53533 SL 0.54131 TP1 0.52500 TP2 0.51267 - Kekuatan sinyal 50% (Sedang)
+/* Bias: SIDEWAYS - Keyakinan 33%
+   Ringkasan: DOTUSD bergerak dalam range (1/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Range di 0.53266-0.53534 (kekuatan sinyal 52% - Sedang).
+   Rencana 0: SELL 0.53266-0.53534 SL 0.54138 TP1 0.52333 TP2 0.51267 - Kekuatan sinyal 52% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: BUY 0.52867-0.53133 SL 0.52269 TP1 0.53867 TP2 0.54700 - Kekuatan sinyal 40% (Lemah)
+   Rencana 1: BUY 0.52666-0.52934 SL 0.52062 TP1 0.53867 TP2 0.54700 - Kekuatan sinyal 40% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di atas 0.54131
+   Invalidasi: Candle H1 close di atas 0.54138
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping DOTUSD 202612090316"
+#property description "Eksekusi otomatis mapping DOTUSD 202612090407"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -29,7 +29,7 @@ input bool   InpOnePosition   = true;  // Hanya 1 posisi terbuka sekaligus
 input group "Entry"
 input bool   InpConfirmCandle = false; // Tunggu candle konfirmasi di zona (false = entry saat harga menyentuh zona, sama dengan backtest)
 input ENUM_TIMEFRAMES InpConfirmTF = PERIOD_M15; // Timeframe candle konfirmasi
-input double InpZoneTolerance = 0.00066;  // Toleransi di luar zona entry (harga)
+input double InpZoneTolerance = 0.00067;  // Toleransi di luar zona entry (harga)
 input bool   InpAutoOffset    = true;  // Hitung selisih harga broker vs mapping otomatis
 input double InpPriceOffset   = 0.00;  // Selisih manual (dipakai bila otomatis mati/gagal)
 input bool   InpSemuaSinyal   = false; // true = jalankan SEMUA rencana: abaikan filter kekuatan, peluang, keunggulan aset & batas risiko lot (untuk akun demo)
@@ -48,22 +48,22 @@ input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
 int      P_TYPE[] = {1, 0};   // 0=BUY 1=SELL
-double   P_ELO[]  = {0.53267, 0.52867};
-double   P_EHI[]  = {0.53533, 0.53133};
-double   P_SL[]   = {0.54131, 0.52269};
-double   P_TP1[]  = {0.52500, 0.53867};
+double   P_ELO[]  = {0.53266, 0.52666};
+double   P_EHI[]  = {0.53534, 0.52934};
+double   P_SL[]   = {0.54138, 0.52062};
+double   P_TP1[]  = {0.52333, 0.53867};
 double   P_TP2[]  = {0.51267, 0.54700};
-datetime P_EXP[]  = {D'2026.12.09 04:16:00', D'2026.12.09 04:16:00'};
+datetime P_EXP[]  = {D'2026.12.09 05:07:00', D'2026.12.09 05:07:00'};
 string   P_NAME[] = {"SELL Range", "BUY Range"};
-int      P_STR[]  = {50, 40};   // kekuatan sinyal %
+int      P_STR[]  = {52, 40};   // kekuatan sinyal %
 int      P_PEL[]  = {-1, -1};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.08 20:16:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 0.53300;
-double   OFFSET_MAX = 0.00532;
-datetime NT_START[] = {D'2026.12.09 18:16:00', D'2026.12.09 19:46:00'};
-datetime NT_END[]   = {D'2026.12.09 19:46:00', D'2026.12.09 20:16:00'};
-datetime MAP_START  = D'2026.12.08 20:16:00';
-datetime MAP_END    = D'2026.12.09 20:16:00';
+datetime REF_TIME   = D'2026.12.08 21:07:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 0.53100;
+double   OFFSET_MAX = 0.00530;
+datetime NT_START[] = {D'2026.12.09 18:37:00', D'2026.12.09 20:07:00'};
+datetime NT_END[]   = {D'2026.12.09 20:07:00', D'2026.12.09 20:37:00'};
+datetime MAP_START  = D'2026.12.08 21:07:00';
+datetime MAP_END    = D'2026.12.09 21:07:00';
 
 CTrade   trade;
 string   GVP;
