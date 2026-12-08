@@ -1,160 +1,160 @@
 {
  "versi": 3,
  "aset": "SNP500",
- "dibuat": "2026-12-07T10:09:07.721Z",
- "periode": "2026-10-05 – 2026-12-04",
- "sampel_jam": 1053,
+ "dibuat": "2026-12-08T07:09:06.159Z",
+ "periode": "2026-10-06 – 2026-12-07",
+ "sampel_jam": 1037,
  "bobot": {
-  "trend": 0.187,
-  "momentum": 0.249,
+  "trend": 0.157,
+  "momentum": 0.265,
   "structure": 0.375,
-  "macro": 0.07,
+  "macro": 0.082,
   "news": 0.06,
   "claude": 0.06
  },
  "ic": {
   "trend": {
-   "ic": -0.11,
-   "n": 631
+   "ic": -0.134,
+   "n": 622
   },
   "momentum": {
-   "ic": 0.011,
-   "n": 631
+   "ic": 0.023,
+   "n": 622
   },
   "structure": {
-   "ic": 0.013,
-   "n": 631
+   "ic": 0.008,
+   "n": 622
   },
   "macro": {
-   "ic": -0.127,
-   "n": 631
+   "ic": -0.107,
+   "n": 622
   }
  },
  "kekuatan": [
   {
    "dari": 5,
    "sampai": 40,
-   "n": 148,
-   "peluang": 0.443,
-   "ekspektasi_R": 0.029
+   "n": 151,
+   "peluang": 0.453,
+   "ekspektasi_R": 0.051
   },
   {
    "dari": 40,
    "sampai": 50,
-   "n": 71,
-   "peluang": 0.469,
-   "ekspektasi_R": 0.117
+   "n": 65,
+   "peluang": 0.453,
+   "ekspektasi_R": 0.142
   },
   {
    "dari": 50,
    "sampai": 60,
-   "n": 67,
-   "peluang": 0.429,
-   "ekspektasi_R": 0.056
+   "n": 61,
+   "peluang": 0.423,
+   "ekspektasi_R": -0.046
   },
   {
    "dari": 60,
    "sampai": 70,
-   "n": 60,
-   "peluang": 0.486,
-   "ekspektasi_R": 0.175
+   "n": 62,
+   "peluang": 0.458,
+   "ekspektasi_R": 0.15
   },
   {
    "dari": 70,
    "sampai": 96,
-   "n": 124,
-   "peluang": 0.425,
-   "ekspektasi_R": 0.046
+   "n": 122,
+   "peluang": 0.424,
+   "ekspektasi_R": 0.025
   }
  ],
  "sesi": {
   "asia": {
-   "n": 129,
-   "peluang": 0.46,
+   "n": 130,
+   "peluang": 0.457,
    "ekspektasi_R": 0.077
   },
   "london": {
-   "n": 93,
-   "peluang": 0.408,
-   "ekspektasi_R": 0.036
+   "n": 92,
+   "peluang": 0.412,
+   "ekspektasi_R": 0.052
   },
   "overlap": {
-   "n": 120,
+   "n": 116,
    "peluang": 0.492,
-   "ekspektasi_R": 0.246
+   "ekspektasi_R": 0.241
   },
   "ny": {
-   "n": 87,
-   "peluang": 0.402,
-   "ekspektasi_R": -0.086
+   "n": 81,
+   "peluang": 0.385,
+   "ekspektasi_R": -0.151
   },
   "sepi": {
-   "n": 41,
-   "peluang": 0.451,
-   "ekspektasi_R": -0.072
+   "n": 42,
+   "peluang": 0.442,
+   "ekspektasi_R": -0.094
   }
  },
  "proyeksi": {
   "15": {
-   "k": 0.037,
-   "q80": 0.321,
-   "n": 1053
+   "k": 0.04,
+   "q80": 0.327,
+   "n": 1037
   },
   "30": {
-   "k": 0.051,
-   "q80": 0.401,
-   "n": 1053
+   "k": 0.056,
+   "q80": 0.408,
+   "n": 1037
   },
   "60": {
-   "k": 0.05,
-   "q80": 0.766,
-   "n": 1053
+   "k": 0.047,
+   "q80": 0.768,
+   "n": 1037
   },
   "120": {
-   "k": 0.073,
-   "q80": 1.112,
-   "n": 1053
+   "k": 0.064,
+   "q80": 1.13,
+   "n": 1037
   },
   "240": {
-   "k": 0.007,
-   "q80": 1.681,
-   "n": 1053
+   "k": -0.02,
+   "q80": 1.667,
+   "n": 1037
   },
   "480": {
-   "k": -0.342,
-   "q80": 2.639,
-   "n": 1053
+   "k": -0.409,
+   "q80": 2.595,
+   "n": 1037
   },
   "720": {
-   "k": -0.578,
-   "q80": 3.124,
-   "n": 1053
+   "k": -0.645,
+   "q80": 3.071,
+   "n": 1037
   },
   "1440": {
-   "k": -0.469,
-   "q80": 4.536,
-   "n": 1053
+   "k": -0.549,
+   "q80": 4.38,
+   "n": 1037
   }
  },
  "arah": {
-  "h1": 0.519,
-  "h4": 0.506,
-  "n": 745
+  "h1": 0.51,
+  "h4": 0.501,
+  "n": 733
  },
  "rencana": {
-  "rencana": 664,
-  "tersentuh": 470,
-  "tp1": 207,
-  "sl": 263,
-  "winrate": 0.44,
-  "ekspektasi_R": 0.069,
+  "rencana": 653,
+  "tersentuh": 461,
+  "tp1": 201,
+  "sl": 260,
+  "winrate": 0.436,
+  "ekspektasi_R": 0.058,
   "oos": {
-   "rencana": 272,
-   "tersentuh": 199,
-   "tp1": 83,
+   "rencana": 270,
+   "tersentuh": 196,
+   "tp1": 80,
    "sl": 116,
-   "winrate": 0.417,
-   "ekspektasi_R": 0.04
+   "winrate": 0.408,
+   "ekspektasi_R": 0.013
   }
  },
  "catatan": "Bobot dipelajari dari 60% data awal; angka \"oos\" diuji pada 40% data terakhir yang tidak dipakai kalibrasi. Entry dihitung saat harga menyentuh zona (tanpa syarat candle konfirmasi); bila SL & TP tersentuh di candle yang sama dianggap SL."
