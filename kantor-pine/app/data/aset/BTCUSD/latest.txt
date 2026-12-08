@@ -1,46 +1,47 @@
-📊 MAPPING BTCUSD — Rab, 9 Des 2026, 05.08 WIB
-Harga: 47336.30 | Bias: BEARISH (45%)
+📊 MAPPING BTCUSD — Rab, 9 Des 2026, 06.07 WIB
+Harga: 47427.45 | Bias: SIDEWAYS (36%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (64%). Pantau zona SELL 47384.15–47615.85, jangan paksa entry.
-💪 Kekuatan 64% (Sedang) · Peluang TP1 duluan 46% (97 sampel backtest)
+Sinyal sedang (53%). Pantau zona SELL 47640.07–47864.47, jangan paksa entry.
+💪 Kekuatan 53% (Sedang) · Peluang TP1 duluan 44% (105 sampel backtest)
 ✓ struktur lower high/lower low
 ✓ dolar & yield riil menguat
-✓ momentum jual (RSI H1 51)
-❌ Batal bila candle H1 close di atas 48137.18.
+✕ Penghambat: momentum beli (RSI H1 54)
+❌ Batal bila candle H1 close di atas 48369.38.
 ⚠️ Hindari entry ±45 menit di sekitar Federal Funds Rate (02.00 WIB) dan FOMC Economic Projections (02.00 WIB).
 
-🎯 Utama: SELL 47384.15–47615.85
-💪 Kekuatan sinyal: 64% (Sedang) · peluang 46% | RR 1:1.49
-SL 48137.18 | TP1 46550.50 | TP2 46191.05 | s/d 13.08 WIB
+🎯 Range: SELL 47640.07–47864.47
+💪 Kekuatan sinyal: 53% (Sedang) · peluang 44% | RR 1:1.95
+SL 48369.38 | TP1 46550.50 | TP2 46191.05 | s/d 14.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 46884.15–47115.85
-💪 Kekuatan sinyal: 27% (Lemah) · peluang 45% | RR 1:1.18
-SL 46362.82 | TP1 47752.27 | TP2 48766.96 | s/d 13.08 WIB
+🎯 Range: BUY 46438.30–46662.70
+💪 Kekuatan sinyal: 43% (Lemah) · peluang 42% | RR 1:1.95
+SL 45933.39 | TP1 47752.27 | TP2 48766.96 | s/d 14.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (05.23): 47329.61
-+1 jam (06.08): 47327.12
-+4 jam (09.08): 47308.12
-+24 jam (05.08): 47147.80
++15 mnt (06.22): 47426.04
++1 jam (07.07): 47425.52
++4 jam (10.07): 47421.51
++24 jam (06.07): 47387.74
 
 🕒 Jadwal
-05.08–07.08 WAIT: Likuiditas rendah
-07.08–15.08 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
-15.08–20.08 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 50%
-20.08–22.08 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 47%
-22.08–00.08 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 47%
-00.08–01.38 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 44%
-01.38–03.08 NO TRADE: Sekitar rilis Federal Funds Rate (02.00 WIB)
-03.08–03.38 NO TRADE: Sekitar rilis FOMC Press Conference (02.30 WIB)
-03.38–05.08 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 44%
+06.07–07.07 WAIT: Likuiditas rendah
+07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
+15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 50%
+20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 47%
+22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 47%
+00.07–01.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 44%
+01.37–03.07 NO TRADE: Sekitar rilis Federal Funds Rate (02.00 WIB)
+03.07–03.37 NO TRADE: Sekitar rilis FOMC Press Conference (02.30 WIB)
+03.37–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 44%
+05.07–06.07 WAIT: Likuiditas rendah
 
-🧱 Level: R 48766.96 · R 48058.13 · R 47752.27 · R 47500.00 · P 47354.20 · S 47000.00 · S 46550.50 · S 46191.05 · S 45867.57
-❌ Invalidasi: Candle H1 close di atas 48137.18
+🧱 Level: R 48766.96 · R 48058.13 · R 47752.27 · R 47500.00 · P 47354.20 · S 46550.50 · S 46191.05 · S 45867.57
+❌ Invalidasi: Candle H1 close di atas 48369.38
 ⚠️ Rilis berdampak tinggi: Federal Funds Rate 02.00 WIB, FOMC Economic Projections 02.00 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · BTCUSD · Bukan nasihat keuangan, selalu pakai SL.

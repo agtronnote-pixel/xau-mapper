@@ -1,47 +1,48 @@
-📊 MAPPING XMRUSD — Rab, 9 Des 2026, 05.08 WIB
-Harga: 344.77 | Bias: BULLISH (41%)
+📊 MAPPING XMRUSD — Rab, 9 Des 2026, 06.07 WIB
+Harga: 346.79 | Bias: BULLISH (42%)
 
-➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (58%). Pantau zona BUY 340.12–342.88, jangan paksa entry.
-💪 Kekuatan 58% (Sedang) · Peluang TP1 duluan 42% (123 sampel backtest)
-✓ momentum beli (RSI H1 63)
+➡️ KEPUTUSAN: BUY
+BUY di 343.67–346.33 saat harga menyentuh zona.
+💪 Kekuatan 60% (Sedang) · Peluang TP1 duluan 52% (123 sampel backtest)
+✓ momentum beli (RSI H1 65)
 ✓ struktur range
 ✓ trend belum jelas
 ✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di bawah 333.9.
+❌ Batal bila candle H1 close di bawah 337.67.
 ⚠️ Hindari entry ±45 menit di sekitar Federal Funds Rate (02.00 WIB) dan FOMC Economic Projections (02.00 WIB).
 
-🎯 Utama: BUY 340.12–342.88
-💪 Kekuatan sinyal: 58% (Sedang) · peluang 42% | RR 1:1.3
-SL 333.90 | TP1 351.37 | TP2 364.30 | s/d 13.08 WIB
+🎯 Utama: BUY 343.67–346.33
+💪 Kekuatan sinyal: 60% (Sedang) · peluang 52% | RR 1:1.5
+SL 337.67 | TP1 356.00 | TP2 366.99 | s/d 14.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: SELL 346.12–348.88
-💪 Kekuatan sinyal: 35% (Lemah) · peluang 50% | RR 1:1.9
-SL 355.10 | TP1 333.07 | TP2 325.24 | s/d 13.08 WIB
+🎯 Alternatif: SELL 350.04–352.70
+💪 Kekuatan sinyal: 32% (Lemah) · peluang 50% | RR 1:1.35
+SL 358.70 | TP1 341.50 | TP2 333.07 | s/d 14.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (05.23): 344.78
-+1 jam (06.08): 344.78
-+4 jam (09.08): 344.77
-+24 jam (05.08): 345.79
++15 mnt (06.22): 346.80
++1 jam (07.07): 346.81
++4 jam (10.07): 346.79
++24 jam (06.07): 347.98
 
 🕒 Jadwal
-05.08–07.08 WAIT: Likuiditas rendah
-07.08–15.08 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
-15.08–20.08 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 49%
-20.08–22.08 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 51%
-22.08–00.08 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 51%
-00.08–01.38 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 51%
-01.38–03.08 NO TRADE: Sekitar rilis Federal Funds Rate (02.00 WIB)
-03.08–03.38 NO TRADE: Sekitar rilis FOMC Press Conference (02.30 WIB)
-03.38–05.08 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 51%
+06.07–07.07 WAIT: Likuiditas rendah
+07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
+15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 49%
+20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 51%
+22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 51%
+00.07–01.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 51%
+01.37–03.07 NO TRADE: Sekitar rilis Federal Funds Rate (02.00 WIB)
+03.07–03.37 NO TRADE: Sekitar rilis FOMC Press Conference (02.30 WIB)
+03.37–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 51%
+05.07–06.07 WAIT: Likuiditas rendah
 
-🧱 Level: R 351.37 · R 347.50 · R 345.00 · S 341.50 · S 333.07 · S 329.62 · S 325.24 · S 321.44 · S 314.84 · P 312.21 · S 310.00 · S 299.18 · S 294.80 · S 288.19
-❌ Invalidasi: Candle H1 close di bawah 333.9
+🧱 Level: R 351.37 · R 347.50 · S 345.00 · S 341.50 · S 333.07 · S 329.62 · S 325.24 · S 321.44 · S 314.84 · P 312.21 · S 310.00 · S 299.18 · S 294.80 · S 288.19
+❌ Invalidasi: Candle H1 close di bawah 337.67
 ⚠️ Rilis berdampak tinggi: Federal Funds Rate 02.00 WIB, FOMC Economic Projections 02.00 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · XMRUSD · Bukan nasihat keuangan, selalu pakai SL.
