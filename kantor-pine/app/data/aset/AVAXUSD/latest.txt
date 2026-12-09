@@ -1,34 +1,33 @@
-📊 MAPPING AVAXUSD — Rab, 9 Des 2026, 08.07 WIB
-Harga: 5.6730 | Bias: BEARISH (35%)
+📊 MAPPING AVAXUSD — Rab, 9 Des 2026, 09.07 WIB
+Harga: 5.6840 | Bias: SIDEWAYS (33%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 5.678–5.6994 saat harga menyentuh zona.
-💪 Kekuatan 59% (Sedang) · Peluang TP1 duluan 43% (27 sampel backtest)
-✓ momentum jual (RSI H1 48)
+SELL di 5.7017–5.7223 saat harga menyentuh zona.
+💪 Kekuatan 55% (Sedang) · Peluang TP1 duluan 43% (27 sampel backtest)
 ✓ dolar & yield riil menguat
-❌ Batal bila candle H1 close di atas 5.7477.
+❌ Batal bila candle H1 close di atas 5.7688.
 ⚠️ Hindari entry ±45 menit di sekitar Federal Funds Rate (02.00 WIB) dan FOMC Economic Projections (02.00 WIB).
 
-🎯 Utama: SELL 5.6780–5.6994
-💪 Kekuatan sinyal: 59% (Sedang) · peluang 43% | RR 1:1.69
-SL 5.7477 | TP1 5.5890 | TP2 5.5440 | s/d 16.07 WIB
+🎯 Range: SELL 5.7017–5.7223
+💪 Kekuatan sinyal: 55% (Sedang) · peluang 43% | RR 1:1.44
+SL 5.7688 | TP1 5.6300 | TP2 5.5890 | s/d 17.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 5.6493–5.6707
-💪 Kekuatan sinyal: 35% (Lemah) · peluang 40% | RR 1:2
-SL 5.6010 | TP1 5.7780 | TP2 5.8450 | s/d 16.07 WIB
+🎯 Range: BUY 5.6497–5.6703
+💪 Kekuatan sinyal: 37% (Lemah) · peluang 40% | RR 1:1.58
+SL 5.6032 | TP1 5.7500 | TP2 5.8450 | s/d 17.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (08.22): 5.6727
-+1 jam (09.07): 5.6729
-+4 jam (12.07): 5.6730
-+24 jam (08.07): 5.6734
++15 mnt (09.22): 5.6839
++1 jam (10.07): 5.6840
++4 jam (13.07): 5.6840
++24 jam (09.07): 5.6841
 
 🕒 Jadwal
-08.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 41%
+09.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 41%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 40%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 40%
@@ -37,10 +36,10 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 03.07–03.37 NO TRADE: Sekitar rilis FOMC Press Conference (02.30 WIB)
 03.37–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 05.07–07.07 WAIT: Likuiditas rendah
-07.07–08.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 41%
+07.07–09.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 41%
 
-🧱 Level: R 5.8450 · R 5.7780 · R 5.7120 · P 5.6887 · S 5.6600 · S 5.6300 · S 5.5890 · S 5.5440
-❌ Invalidasi: Candle H1 close di atas 5.7477
+🧱 Level: R 5.8450 · R 5.7780 · R 5.7500 · R 5.7120 · P 5.6887 · S 5.6600 · S 5.6300 · S 5.5890 · S 5.5570 · S 5.5440
+❌ Invalidasi: Candle H1 close di atas 5.7688
 ⚠️ Rilis berdampak tinggi: Federal Funds Rate 02.00 WIB, FOMC Economic Projections 02.00 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · AVAXUSD · Bukan nasihat keuangan, selalu pakai SL.
