@@ -1,34 +1,33 @@
-📊 MAPPING LTCUSD — Rab, 9 Des 2026, 21.07 WIB
-Harga: 35.780 | Bias: BULLISH (40%)
+📊 MAPPING LTCUSD — Rab, 9 Des 2026, 22.07 WIB
+Harga: 36.500 | Bias: BULLISH (41%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (52%). Pantau zona BUY 35.597–35.743, jangan paksa entry.
-💪 Kekuatan 52% (Sedang) · Peluang TP1 duluan 58% (35 sampel backtest)
-✓ momentum beli (RSI H1 65)
+Sinyal sedang (53%). Pantau zona BUY 36.088–36.252, jangan paksa entry.
+💪 Kekuatan 53% (Sedang) · Peluang TP1 duluan 58% (35 sampel backtest)
+✓ momentum beli (RSI H1 69)
 ✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di bawah 35.267.
+❌ Batal bila candle H1 close di bawah 35.717.
 ⚠️ Hindari entry ±45 menit di sekitar Federal Funds Rate (02.00 WIB) dan FOMC Economic Projections (02.00 WIB).
 
-🎯 Utama: BUY 35.597–35.743
-💪 Kekuatan sinyal: 52% (Sedang) · peluang 58% | RR 1:1.24
-SL 35.267 | TP1 36.170 | TP2 36.879 | s/d 05.07 WIB
+🎯 Utama: BUY 36.088–36.252
+💪 Kekuatan sinyal: 53% (Sedang) · peluang 58% | RR 1:1.28
+SL 35.717 | TP1 36.750 | TP2 37.529 | s/d 06.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: SELL 35.927–36.073
-💪 Kekuatan sinyal: 39% (Lemah) · peluang 41% | RR 1:1.24
-SL 36.403 | TP1 35.500 | TP2 35.180 | s/d 05.07 WIB
+🎯 Alternatif: SELL 36.668–36.832
+💪 Kekuatan sinyal: 37% (Lemah) · peluang 41% | RR 1:1.28
+SL 37.203 | TP1 36.170 | TP2 35.790 | s/d 06.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (21.22): 35.785
-+1 jam (22.07): 35.784
-+4 jam (01.07): 35.798
-+24 jam (21.07): 35.873
++15 mnt (22.22): 36.507
++1 jam (23.07): 36.505
++4 jam (02.07): 36.524
++24 jam (22.07): 36.625
 
 🕒 Jadwal
-21.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 51%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 51%
 00.07–01.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 48%
 01.37–03.07 NO TRADE: Sekitar rilis Federal Funds Rate (02.00 WIB)
@@ -37,10 +36,11 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 43%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
-20.07–21.07 NO TRADE: Sekitar rilis Core CPI m/m (20.30 WIB)
+20.07–21.37 NO TRADE: Sekitar rilis Core CPI m/m (20.30 WIB)
+21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 51%
 
-🧱 Level: R 36.170 · R 36.000 · R 35.790 · S 35.670 · S 35.500 · P 35.350 · S 35.180 · S 34.910 · S 34.530 · S 34.300
-❌ Invalidasi: Candle H1 close di bawah 35.267
+🧱 Level: R 36.750 · S 36.500 · S 36.170 · S 35.790 · S 35.670 · P 35.350 · S 35.180 · S 34.910 · S 34.530 · S 34.300
+❌ Invalidasi: Candle H1 close di bawah 35.717
 ⚠️ Rilis berdampak tinggi: Federal Funds Rate 02.00 WIB, FOMC Economic Projections 02.00 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · LTCUSD · Bukan nasihat keuangan, selalu pakai SL.
