@@ -1,49 +1,35 @@
-📊 MAPPING USA100 — Rab, 9 Des 2026, 11.09 WIB
-Harga: 26609.00 | Bias: BEARISH (56%)
+📊 MAPPING USA100 — Rab, 9 Des 2026, 12.07 WIB
+Harga: 26633.25 | Bias: BEARISH (47%)
 
-➡️ KEPUTUSAN: TUNGGU
-Sinyal kuat (77%). Pantau zona SELL 26612.94–26666.06, jangan paksa entry.
-💪 Kekuatan 77% (Kuat) · Peluang TP1 duluan 49% (147 sampel backtest)
+➡️ KEPUTUSAN: JANGAN TRADING
+Data harga basi — tunggu sampai data kembali normal.
 ✓ trend H1 & harian turun
-✓ momentum jual (RSI H1 40)
 ✓ struktur lower high/lower low
+✓ dolar & yield riil menguat
 ✕ Penghambat: berita cenderung positif untuk emas
-❌ Batal bila candle H1 close di atas 26785.6.
 ⚠️ Hindari entry ±45 menit di sekitar Federal Funds Rate (02.00 WIB) dan FOMC Economic Projections (02.00 WIB).
 
-🎯 Utama: SELL 26612.94–26666.06
-💪 Kekuatan sinyal: 77% (Kuat) · peluang 49% | RR 1:1.25
-SL 26785.60 | TP1 26457.50 | TP2 26373.50 | s/d 19.09 WIB
-Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
-Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-
-🎯 Alternatif: BUY 26473.44–26526.56
-💪 Kekuatan sinyal: 15% (Lemah) · peluang 47% | RR 1:1.53
-SL 26353.90 | TP1 26724.00 | TP2 26821.50 | s/d 19.09 WIB
-Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
-Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-
 📈 Proyeksi
-+15 mnt (11.24): 26608.85
-+1 jam (12.09): 26604.01
-+4 jam (15.09): 26595.88
-+24 jam (11.09): 26647.76
++15 mnt (12.22): 26633.16
++1 jam (13.07): 26630.28
++4 jam (16.07): 26625.45
++24 jam (12.07): 26656.28
 
 🕒 Jadwal
-11.09–15.09 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 51%
-15.09–20.09 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 43%
-20.09–22.09 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 55%
-22.09–00.09 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 55%
-00.09–01.39 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 44%
-01.39–03.09 NO TRADE: Sekitar rilis Federal Funds Rate (02.00 WIB)
-03.09–03.39 NO TRADE: Sekitar rilis FOMC Press Conference (02.30 WIB)
-03.39–05.09 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 44%
-05.09–06.09 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
-06.09–07.09 WAIT: Likuiditas rendah
-07.09–11.09 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 51%
+12.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 51%
+15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 43%
+20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 55%
+22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 55%
+00.07–01.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 44%
+01.37–03.07 NO TRADE: Sekitar rilis Federal Funds Rate (02.00 WIB)
+03.07–03.37 NO TRADE: Sekitar rilis FOMC Press Conference (02.30 WIB)
+03.37–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 44%
+05.07–06.07 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
+06.07–07.07 WAIT: Likuiditas rendah
+07.07–12.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 51%
 
 🧱 Level: R 26867.25 · R 26821.50 · R 26758.25 · R 26724.00 · P 26639.50 · S 26585.00 · S 26500.00 · S 26457.50 · S 26411.75 · S 26373.50
-❌ Invalidasi: Candle H1 close di atas 26785.6
-⚠️ Rilis berdampak tinggi: Federal Funds Rate 02.00 WIB, FOMC Economic Projections 02.00 WIB · Agent tanpa data cukup: Clara
+❌ Invalidasi: Tidak ada skenario aktif
+⚠️ Data harga basi (248 menit tanpa pembaruan) — tidak ada rencana entry · Rilis berdampak tinggi: Federal Funds Rate 02.00 WIB, FOMC Economic Projections 02.00 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · USA100 · Bukan nasihat keuangan, selalu pakai SL.

@@ -1,47 +1,47 @@
-📊 MAPPING LTCUSD — Rab, 9 Des 2026, 11.08 WIB
-Harga: 34.570 | Bias: BEARISH (61%)
+📊 MAPPING LTCUSD — Rab, 9 Des 2026, 12.07 WIB
+Harga: 34.560 | Bias: BEARISH (58%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 34.68–34.82 saat harga menyentuh zona.
-💪 Kekuatan 82% (Kuat) · Peluang TP1 duluan 58% (66 sampel backtest)
+SELL di 34.687–34.813 saat harga menyentuh zona.
+💪 Kekuatan 79% (Kuat) · Peluang TP1 duluan 58% (66 sampel backtest)
 ✓ trend H1 & harian turun
-✓ struktur lower high/lower low
 ✓ momentum jual (RSI H1 36)
-❌ Batal bila candle H1 close di atas 35.136.
+✓ struktur lower high/lower low
+❌ Batal bila candle H1 close di atas 35.095.
 ⚠️ Hindari entry ±45 menit di sekitar Federal Funds Rate (02.00 WIB) dan FOMC Economic Projections (02.00 WIB).
 
-🎯 Utama: SELL 34.680–34.820
-💪 Kekuatan sinyal: 82% (Kuat) · peluang 58% | RR 1:1.3
-SL 35.136 | TP1 34.250 | TP2 33.592 | s/d 19.08 WIB
+🎯 Utama: SELL 34.687–34.813
+💪 Kekuatan sinyal: 79% (Kuat) · peluang 58% | RR 1:1.3
+SL 35.095 | TP1 34.300 | TP2 33.715 | s/d 20.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 34.180–34.320
-💪 Kekuatan sinyal: 9% (Lemah) · peluang 41% | RR 1:1.3
-SL 33.864 | TP1 34.750 | TP2 35.180 | s/d 19.08 WIB
+🎯 Alternatif: BUY 34.237–34.363
+💪 Kekuatan sinyal: 12% (Lemah) · peluang 41% | RR 1:1.3
+SL 33.955 | TP1 34.750 | TP2 35.180 | s/d 20.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (11.23): 34.553
-+1 jam (12.08): 34.558
-+4 jam (15.08): 34.515
-+24 jam (11.08): 34.279
++15 mnt (12.22): 34.547
++1 jam (13.07): 34.551
++4 jam (16.07): 34.517
++24 jam (12.07): 34.334
 
 🕒 Jadwal
-11.08–15.08 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 43%
-15.08–20.08 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
-20.08–22.08 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 51%
-22.08–00.08 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 51%
-00.08–01.38 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 48%
-01.38–03.08 NO TRADE: Sekitar rilis Federal Funds Rate (02.00 WIB)
-03.08–03.38 NO TRADE: Sekitar rilis FOMC Press Conference (02.30 WIB)
-03.38–05.08 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 48%
-05.08–07.08 WAIT: Likuiditas rendah
-07.08–11.08 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 43%
+12.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 43%
+15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
+20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 51%
+22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 51%
+00.07–01.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 48%
+01.37–03.07 NO TRADE: Sekitar rilis Federal Funds Rate (02.00 WIB)
+03.07–03.37 NO TRADE: Sekitar rilis FOMC Press Conference (02.30 WIB)
+03.37–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 48%
+05.07–07.07 WAIT: Likuiditas rendah
+07.07–12.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 43%
 
-🧱 Level: R 36.170 · R 35.763 · R 35.670 · P 35.337 · R 35.180 · R 34.910 · R 34.750 · S 34.503 · S 34.250
-❌ Invalidasi: Candle H1 close di atas 35.136
+🧱 Level: R 36.170 · R 35.763 · R 35.670 · R 35.420 · P 35.337 · R 35.180 · R 34.910 · R 34.750 · S 34.503 · S 34.300
+❌ Invalidasi: Candle H1 close di atas 35.095
 ⚠️ Rilis berdampak tinggi: Federal Funds Rate 02.00 WIB, FOMC Economic Projections 02.00 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · LTCUSD · Bukan nasihat keuangan, selalu pakai SL.
