@@ -1,46 +1,45 @@
-📊 MAPPING LTCUSD — Rab, 9 Des 2026, 19.07 WIB
-Harga: 35.460 | Bias: BULLISH (35%)
+📊 MAPPING LTCUSD — Rab, 9 Des 2026, 20.08 WIB
+Harga: 35.970 | Bias: BULLISH (37%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (51%). Pantau zona BUY 35.271–35.403, jangan paksa entry.
-💪 Kekuatan 51% (Sedang) · Peluang TP1 duluan 58% (35 sampel backtest)
-✓ momentum beli (RSI H1 61)
+Sinyal lemah (48%). Pantau zona BUY 35.692–35.834, jangan paksa entry.
+💪 Kekuatan 48% (Lemah) · Peluang TP1 duluan 40% (30 sampel backtest)
+✓ momentum beli (RSI H1 68)
 ✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di bawah 34.976.
+❌ Batal bila candle H1 close di bawah 35.372.
 ⚠️ Hindari entry ±45 menit di sekitar Federal Funds Rate (02.00 WIB) dan FOMC Economic Projections (02.00 WIB).
 
-🎯 Utama: BUY 35.271–35.403
-💪 Kekuatan sinyal: 51% (Sedang) · peluang 58% | RR 1:1.18
-SL 34.976 | TP1 35.763 | TP2 36.170 | s/d 03.07 WIB
+🎯 Utama: BUY 35.692–35.834
+💪 Kekuatan sinyal: 48% (Lemah) · peluang 40% | RR 1:1.04
+SL 35.372 | TP1 36.170 | TP2 36.936 | s/d 04.08 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: SELL 35.604–35.736
-💪 Kekuatan sinyal: 40% (Lemah) · peluang 40% | RR 1:1.36
-SL 36.031 | TP1 35.180 | TP2 34.910 | s/d 03.07 WIB
+🎯 Alternatif: SELL 36.099–36.241
+💪 Kekuatan sinyal: 41% (Lemah) · peluang 40% | RR 1:1.04
+SL 36.561 | TP1 35.763 | TP2 35.337 | s/d 04.08 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (19.22): 35.464
-+1 jam (20.07): 35.463
-+4 jam (23.07): 35.473
-+24 jam (19.07): 35.530
++15 mnt (20.23): 35.976
++1 jam (21.08): 35.974
++4 jam (00.08): 35.989
++24 jam (20.08): 36.068
 
 🕒 Jadwal
-19.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
-20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 51%
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 51%
-00.07–01.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 48%
-01.37–03.07 NO TRADE: Sekitar rilis Federal Funds Rate (02.00 WIB)
-03.07–03.37 NO TRADE: Sekitar rilis FOMC Press Conference (02.30 WIB)
-03.37–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 48%
-05.07–07.07 WAIT: Likuiditas rendah
-07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 43%
-15.07–19.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
+20.08–22.08 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 51%
+22.08–00.08 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 51%
+00.08–01.38 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 48%
+01.38–03.08 NO TRADE: Sekitar rilis Federal Funds Rate (02.00 WIB)
+03.08–03.38 NO TRADE: Sekitar rilis FOMC Press Conference (02.30 WIB)
+03.38–05.08 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 48%
+05.08–07.08 WAIT: Likuiditas rendah
+07.08–15.08 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 43%
+15.08–20.08 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
 
-🧱 Level: R 36.170 · R 35.763 · R 35.670 · S 35.420 · P 35.337 · S 35.180 · S 34.910 · S 34.503 · S 34.300
-❌ Invalidasi: Candle H1 close di bawah 34.976
+🧱 Level: R 36.170 · R 36.000 · S 35.763 · S 35.670 · P 35.337 · S 35.180 · S 34.910 · S 34.503 · S 34.300
+❌ Invalidasi: Candle H1 close di bawah 35.372
 ⚠️ Rilis berdampak tinggi: Federal Funds Rate 02.00 WIB, FOMC Economic Projections 02.00 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · LTCUSD · Bukan nasihat keuangan, selalu pakai SL.
