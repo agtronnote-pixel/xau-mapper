@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping LTCUSD 202612091207", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (LTCUSD) dari mapping 2026-12-09T05:07:28.393Z (harga 34.560).
+indicator("KPX Mapping LTCUSD 202612091233", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (LTCUSD) dari mapping 2026-12-09T05:33:26.129Z (harga 34.470).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -22,7 +22,7 @@ if barstate.islast and not drawn
         drawLine(35.180, color.red, "R Swing low H1", false)
         drawLine(34.910, color.red, "R Low kemarin (PDL)", false)
         drawLine(34.750, color.red, "R Angka bulat", false)
-        drawLine(34.503, color.green, "S S1 harian", false)
+        drawLine(34.503, color.red, "R S1 harian", false)
         drawLine(34.300, color.green, "S Swing low H1", false)
     if showPlans
         box.new(bar_index - 20, 34.813 + offset, bar_index + 40, 34.687 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 79%", text_color=color.red, text_size=size.small)
