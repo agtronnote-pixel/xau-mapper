@@ -1,46 +1,47 @@
-📊 MAPPING ADAUSD — Rab, 9 Des 2026, 20.08 WIB
-Harga: 0.13050 | Bias: SIDEWAYS (34%)
+📊 MAPPING ADAUSD — Rab, 9 Des 2026, 21.07 WIB
+Harga: 0.13000 | Bias: SIDEWAYS (33%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sistem belum punya keunggulan teruji di ADAUSD (uji backtest -0.05R per trade). Pakai sebagai peta level saja — zona BUY 0.12942–0.12998.
+Sistem belum punya keunggulan teruji di ADAUSD (uji backtest -0.05R per trade). Pakai sebagai peta level saja — zona SELL 0.13015–0.13071.
 💪 Kekuatan 46% (Lemah) · Peluang TP1 duluan 50% (16 sampel backtest)
-✓ momentum beli (RSI H1 62)
+✓ momentum beli (RSI H1 59)
 ✓ berita cenderung positif untuk emas
 ✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di bawah 0.12817.
+❌ Batal bila candle H1 close di atas 0.13196.
 ⚠️ Hindari entry ±45 menit di sekitar Federal Funds Rate (02.00 WIB) dan FOMC Economic Projections (02.00 WIB).
 
-🎯 Range: BUY 0.12942–0.12998
-💪 Kekuatan sinyal: 46% (Lemah) · peluang 50% | RR 1:1.31
-SL 0.12817 | TP1 0.13170 | TP2 0.13429 | s/d 04.08 WIB
+🎯 Range: SELL 0.13015–0.13071
+💪 Kekuatan sinyal: 46% (Lemah) · peluang 50% | RR 1:1.26
+SL 0.13196 | TP1 0.12850 | TP2 0.12750 | s/d 05.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: SELL 0.13072–0.13128
-💪 Kekuatan sinyal: 45% (Lemah) · peluang 50% | RR 1:1.35
-SL 0.13253 | TP1 0.12893 | TP2 0.12810 | s/d 04.08 WIB
+🎯 Range: BUY 0.12942–0.12998
+💪 Kekuatan sinyal: 45% (Lemah) · peluang 50% | RR 1:1.31
+SL 0.12817 | TP1 0.13170 | TP2 0.13429 | s/d 05.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (20.23): 0.13051
-+1 jam (21.08): 0.13051
-+4 jam (00.08): 0.13052
-+24 jam (20.08): 0.13058
++15 mnt (21.22): 0.13001
++1 jam (22.07): 0.13000
++4 jam (01.07): 0.13001
++24 jam (21.07): 0.13006
 
 🕒 Jadwal
-20.08–22.08 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
-22.08–00.08 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
-00.08–01.38 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-01.38–03.08 NO TRADE: Sekitar rilis Federal Funds Rate (02.00 WIB)
-03.08–03.38 NO TRADE: Sekitar rilis FOMC Press Conference (02.30 WIB)
-03.38–05.08 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.08–07.08 WAIT: Likuiditas rendah
-07.08–15.08 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 33%
-15.08–20.08 ENTRY: Sesi London: entry saat zona tersentuh
+21.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
+22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
+00.07–01.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+01.37–03.07 NO TRADE: Sekitar rilis Federal Funds Rate (02.00 WIB)
+03.07–03.37 NO TRADE: Sekitar rilis FOMC Press Conference (02.30 WIB)
+03.37–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+05.07–07.07 WAIT: Likuiditas rendah
+07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 33%
+15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
+20.07–21.07 NO TRADE: Sekitar rilis Core CPI m/m (20.30 WIB)
 
-🧱 Level: R 0.13170 · R 0.13100 · S 0.13037 · S 0.12970 · P 0.12893 · S 0.12850 · S 0.12810 · S 0.12750 · S 0.12617 · S 0.12580
-❌ Invalidasi: Candle H1 close di bawah 0.12817
+🧱 Level: R 0.13170 · R 0.13100 · R 0.13043 · S 0.12970 · P 0.12897 · S 0.12850 · S 0.12810 · S 0.12750 · S 0.12623 · S 0.12580
+❌ Invalidasi: Candle H1 close di atas 0.13196
 ⚠️ Rilis berdampak tinggi: Federal Funds Rate 02.00 WIB, FOMC Economic Projections 02.00 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · ADAUSD · Bukan nasihat keuangan, selalu pakai SL.
