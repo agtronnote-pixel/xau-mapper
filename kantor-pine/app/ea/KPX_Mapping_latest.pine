@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping XAUUSD 202612092207", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (XAUUSD) dari mapping 2026-12-09T15:07:14.928Z (harga 3791.85).
+indicator("KPX Mapping XAUUSD 202612092307", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (XAUUSD) dari mapping 2026-12-09T16:07:13.068Z (harga 3789.83).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -23,12 +23,12 @@ if barstate.islast and not drawn
         drawLine(3741.62, color.green, "S S1 harian", false)
         drawLine(3736.03, color.green, "S Swing low H1", false)
     if showPlans
-        box.new(bar_index - 20, 3775.56 + offset, bar_index + 40, 3767.90 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 68%", text_color=color.green, text_size=size.small)
-        drawLine(3750.66, color.red, "SL BUY", true)
+        box.new(bar_index - 20, 3775.56 + offset, bar_index + 40, 3767.90 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 67%", text_color=color.green, text_size=size.small)
+        drawLine(3750.67, color.red, "SL BUY", true)
         drawLine(3801.83, color.blue, "TP1 BUY", true)
         drawLine(3825.00, color.blue, "TP2 BUY", true)
-        box.new(bar_index - 20, 3805.66 + offset, bar_index + 40, 3798.00 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 24%", text_color=color.red, text_size=size.small)
-        drawLine(3822.90, color.red, "SL SELL", true)
+        box.new(bar_index - 20, 3805.66 + offset, bar_index + 40, 3798.00 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 25%", text_color=color.red, text_size=size.small)
+        drawLine(3822.89, color.red, "SL SELL", true)
         drawLine(3771.73, color.blue, "TP1 SELL", true)
         drawLine(3754.43, color.blue, "TP2 SELL", true)
 
