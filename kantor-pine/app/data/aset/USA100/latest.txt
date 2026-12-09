@@ -1,35 +1,36 @@
-📊 MAPPING USA100 — Kam, 10 Des 2026, 00.07 WIB
-Harga: 26442.50 | Bias: BEARISH (30%)
+📊 MAPPING USA100 — Kam, 10 Des 2026, 01.07 WIB
+Harga: 26442.50 | Bias: SIDEWAYS (27%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal lemah (47%). Pantau zona SELL 26503.99–26552.01, jangan paksa entry.
-💪 Kekuatan 47% (Lemah) · Peluang TP1 duluan 52% (88 sampel backtest)
+Sinyal lemah (40%). Pantau zona SELL 26503.93–26552.08, jangan paksa entry.
+💪 Kekuatan 40% (Lemah) · Peluang TP1 duluan 52% (88 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
-✕ Penghambat: momentum beli (RSI H1 58)
-❌ Batal bila candle H1 close di atas 26660.07.
+✕ Penghambat: struktur higher high/higher low
+✕ Penghambat: momentum beli (RSI H1 57)
+❌ Batal bila candle H1 close di atas 26660.42.
 ⚠️ Hindari entry ±45 menit di sekitar Federal Funds Rate (02.00 WIB) dan FOMC Economic Projections (02.00 WIB).
 
-🎯 Utama: SELL 26503.99–26552.01
-💪 Kekuatan sinyal: 47% (Lemah) · peluang 52% | RR 1:1.73
-SL 26660.07 | TP1 26300.00 | TP2 26131.79 | s/d 08.07 WIB
+🎯 Range: SELL 26503.93–26552.08
+💪 Kekuatan sinyal: 40% (Lemah) · peluang 52% | RR 1:1.72
+SL 26660.42 | TP1 26300.00 | TP2 26130.76 | s/d 09.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 26387.74–26435.76
-💪 Kekuatan sinyal: 31% (Lemah) · peluang 47% | RR 1:1.31
-SL 26279.68 | TP1 26585.00 | TP2 26742.50 | s/d 08.07 WIB
+🎯 Range: BUY 26387.68–26435.83
+💪 Kekuatan sinyal: 39% (Lemah) · peluang 47% | RR 1:1.31
+SL 26279.34 | TP1 26585.00 | TP2 26758.25 | s/d 09.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (00.22): 26442.46
-+1 jam (01.07): 26441.21
-+4 jam (04.07): 26439.12
-+24 jam (00.07): 26452.49
++15 mnt (01.22): 26442.50
++1 jam (02.07): 26442.49
++4 jam (05.07): 26442.46
++24 jam (01.07): 26442.61
 
 🕒 Jadwal
-00.07–01.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 44%
+01.07–01.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 44%
 01.37–03.07 NO TRADE: Sekitar rilis Federal Funds Rate (02.00 WIB)
 03.07–03.37 NO TRADE: Sekitar rilis FOMC Press Conference (02.30 WIB)
 03.37–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 44%
@@ -40,9 +41,10 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 20.07–21.37 NO TRADE: Sekitar rilis Core CPI m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 55%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 55%
+00.07–01.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 44%
 
-🧱 Level: R 26867.25 · R 26821.50 · R 26742.50 · P 26639.50 · R 26585.00 · R 26528.00 · R 26457.50 · S 26411.75 · S 26300.00
-❌ Invalidasi: Candle H1 close di atas 26660.07
-⚠️ Harga spot & candle berbeda 313.00 — cek sumber data · Rilis berdampak tinggi: Federal Funds Rate 02.00 WIB, FOMC Economic Projections 02.00 WIB · Agent tanpa data cukup: Clara
+🧱 Level: R 26951.25 · R 26867.25 · R 26821.50 · R 26758.25 · P 26639.50 · R 26585.00 · R 26528.00 · R 26457.50 · S 26411.75 · S 26300.00
+❌ Invalidasi: Candle H1 close di atas 26660.42
+⚠️ Harga spot & candle berbeda 303.50 — cek sumber data · Rilis berdampak tinggi: Federal Funds Rate 02.00 WIB, FOMC Economic Projections 02.00 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · USA100 · Bukan nasihat keuangan, selalu pakai SL.
