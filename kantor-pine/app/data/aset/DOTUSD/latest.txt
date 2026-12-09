@@ -1,44 +1,45 @@
-📊 MAPPING DOTUSD — Kam, 10 Des 2026, 03.37 WIB
-Harga: 0.52700 | Bias: SIDEWAYS (36%)
+📊 MAPPING DOTUSD — Kam, 10 Des 2026, 04.07 WIB
+Harga: 0.53500 | Bias: SIDEWAYS (41%)
 
-➡️ KEPUTUSAN: TUNGGU
-Sinyal lemah (48%). Pantau zona BUY 0.52237–0.52563, jangan paksa entry.
-💪 Kekuatan 48% (Lemah)
+➡️ KEPUTUSAN: BUY
+BUY di 0.53026–0.53374 saat harga menyentuh zona.
+💪 Kekuatan 56% (Sedang) · Peluang TP1 duluan 44% (17 sampel backtest)
 ✓ struktur higher high/higher low
+✓ momentum beli (RSI H1 55)
 ✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di bawah 0.51504.
+❌ Batal bila candle H1 close di bawah 0.52242.
 ⚠️ Hindari entry ±45 menit di sekitar Core CPI m/m (20.30 WIB) dan Core CPI y/y (20.30 WIB).
 
-🎯 Range: BUY 0.52237–0.52563
-💪 Kekuatan sinyal: 48% (Lemah) | RR 1:1.45
-SL 0.51504 | TP1 0.53700 | TP2 0.54400 | s/d 11.37 WIB
+🎯 Range: BUY 0.53026–0.53374
+💪 Kekuatan sinyal: 56% (Sedang) · peluang 44% | RR 1:1.25
+SL 0.52242 | TP1 0.54400 | TP2 0.56074 | s/d 12.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: SELL 0.53037–0.53363
-💪 Kekuatan sinyal: 44% (Lemah) | RR 1:1.34
-SL 0.54096 | TP1 0.52000 | TP2 0.51300 | s/d 11.37 WIB
+🎯 Range: SELL 0.53526–0.53874
+💪 Kekuatan sinyal: 34% (Lemah) · peluang 37% | RR 1:1.36
+SL 0.54658 | TP1 0.52400 | TP2 0.51700 | s/d 12.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (03.52): 0.52702
-+1 jam (04.37): 0.52702
-+4 jam (07.37): 0.52710
-+24 jam (03.37): 0.52749
++15 mnt (04.22): 0.53504
++1 jam (05.07): 0.53505
++4 jam (08.07): 0.53522
++24 jam (04.07): 0.53613
 
 🕒 Jadwal
-03.37–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+04.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–21.37 NO TRADE: Sekitar rilis Core CPI m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
-00.07–03.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+00.07–04.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 
-🧱 Level: R 0.54700 · R 0.54400 · R 0.54000 · R 0.53700 · P 0.53200 · S 0.52400 · S 0.52000 · S 0.51700 · S 0.51300
-❌ Invalidasi: Candle H1 close di bawah 0.51504
+🧱 Level: R 0.54700 · R 0.54400 · R 0.54000 · R 0.53700 · P 0.53200 · S 0.52400 · S 0.51700 · S 0.51300
+❌ Invalidasi: Candle H1 close di bawah 0.52242
 ⚠️ Rilis berdampak tinggi: Core CPI m/m 20.30 WIB, Core CPI y/y 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · DOTUSD · Bukan nasihat keuangan, selalu pakai SL.
