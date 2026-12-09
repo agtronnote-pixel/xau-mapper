@@ -1,35 +1,34 @@
-📊 MAPPING ADAUSD — Rab, 9 Des 2026, 06.07 WIB
-Harga: 0.12800 | Bias: BEARISH (44%)
+📊 MAPPING ADAUSD — Rab, 9 Des 2026, 07.07 WIB
+Harga: 0.12760 | Bias: BEARISH (45%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 0.12824–0.12876 saat harga menyentuh zona.
-💪 Kekuatan 63% (Sedang)
-✓ momentum jual (RSI H1 44)
-✓ dolar & yield riil menguat
+SELL di 0.12784–0.12836 saat harga menyentuh zona.
+💪 Kekuatan 65% (Sedang)
+✓ momentum jual (RSI H1 38)
 ✓ struktur range
-❌ Batal bila candle H1 close di atas 0.12992.
+✓ dolar & yield riil menguat
+❌ Batal bila candle H1 close di atas 0.12952.
 ⚠️ Hindari entry ±45 menit di sekitar Federal Funds Rate (02.00 WIB) dan FOMC Economic Projections (02.00 WIB).
 
-🎯 Utama: SELL 0.12824–0.12876
-💪 Kekuatan sinyal: 63% (Sedang) | RR 1:1.04
-SL 0.12992 | TP1 0.12703 | TP2 0.12424 | s/d 14.07 WIB
+🎯 Utama: SELL 0.12784–0.12836
+💪 Kekuatan sinyal: 65% (Sedang) | RR 1:1.36
+SL 0.12952 | TP1 0.12617 | TP2 0.12384 | s/d 15.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 0.12734–0.12786
-💪 Kekuatan sinyal: 28% (Lemah) · peluang 44% | RR 1:1.53
-SL 0.12618 | TP1 0.12977 | TP2 0.13120 | s/d 14.07 WIB
+🎯 Alternatif: BUY 0.12674–0.12726
+💪 Kekuatan sinyal: 25% (Lemah) · peluang 44% | RR 1:1.06
+SL 0.12558 | TP1 0.12850 | TP2 0.13037 | s/d 15.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.22): 0.12798
-+1 jam (07.07): 0.12799
-+4 jam (10.07): 0.12796
-+24 jam (06.07): 0.12787
++15 mnt (07.22): 0.12758
++1 jam (08.07): 0.12759
++4 jam (11.07): 0.12756
++24 jam (07.07): 0.12745
 
 🕒 Jadwal
-06.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 35%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
@@ -38,10 +37,10 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 01.37–03.07 NO TRADE: Sekitar rilis Federal Funds Rate (02.00 WIB)
 03.07–03.37 NO TRADE: Sekitar rilis FOMC Press Conference (02.30 WIB)
 03.37–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.07–06.07 WAIT: Likuiditas rendah
+05.07–07.07 WAIT: Likuiditas rendah
 
-🧱 Level: R 0.13250 · R 0.13193 · R 0.13120 · R 0.13010 · P 0.12977 · R 0.12900 · R 0.12850 · R 0.12810 · S 0.12760 · S 0.12703
-❌ Invalidasi: Candle H1 close di atas 0.12992
+🧱 Level: R 0.13170 · R 0.13120 · R 0.13037 · P 0.12893 · R 0.12850 · R 0.12810 · S 0.12750 · S 0.12700 · S 0.12617
+❌ Invalidasi: Candle H1 close di atas 0.12952
 ⚠️ Rilis berdampak tinggi: Federal Funds Rate 02.00 WIB, FOMC Economic Projections 02.00 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · ADAUSD · Bukan nasihat keuangan, selalu pakai SL.
