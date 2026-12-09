@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping GBPUSD 202612100507", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (GBPUSD) dari mapping 2026-12-09T22:07:36.396Z (harga 1.30163).
+indicator("KPX Mapping GBPUSD 202612100607", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (GBPUSD) dari mapping 2026-12-09T23:07:32.153Z (harga 1.30163).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -27,17 +27,17 @@ if barstate.islast and not drawn
         drawLine(1.29724, color.green, "S Low kemarin (PDL)", false)
         drawLine(1.29500, color.green, "S Angka bulat", false)
     if showPlans
-        box.new(bar_index - 20, 1.30125 + offset, bar_index + 40, 1.30055 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Range 47%", text_color=color.green, text_size=size.small)
-        drawLine(1.29896, color.red, "SL BUY", true)
-        drawLine(1.30297, color.blue, "TP1 BUY", true)
-        drawLine(1.30500, color.blue, "TP2 BUY", true)
-        box.new(bar_index - 20, 1.30281 + offset, bar_index + 40, 1.30211 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Range 43%", text_color=color.red, text_size=size.small)
-        drawLine(1.30440, color.red, "SL SELL", true)
+        box.new(bar_index - 20, 1.30282 + offset, bar_index + 40, 1.30210 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 50%", text_color=color.red, text_size=size.small)
+        drawLine(1.30443, color.red, "SL SELL", true)
         drawLine(1.30025, color.blue, "TP1 SELL", true)
         drawLine(1.29724, color.blue, "TP2 SELL", true)
+        box.new(bar_index - 20, 1.30126 + offset, bar_index + 40, 1.30054 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 40%", text_color=color.green, text_size=size.small)
+        drawLine(1.29893, color.red, "SL BUY", true)
+        drawLine(1.30297, color.blue, "TP1 BUY", true)
+        drawLine(1.30500, color.blue, "TP2 BUY", true)
 
-inZone0 = close >= 1.30055 + offset and close <= 1.30125 + offset
-alertcondition(inZone0 and not inZone0[1], "KPX BUY Range: masuk zona", "GBPUSD masuk zona BUY {{close}} - EA entry")
-inZone1 = close >= 1.30211 + offset and close <= 1.30281 + offset
-alertcondition(inZone1 and not inZone1[1], "KPX SELL Range: masuk zona", "GBPUSD masuk zona SELL {{close}} - EA entry")
+inZone0 = close >= 1.30210 + offset and close <= 1.30282 + offset
+alertcondition(inZone0 and not inZone0[1], "KPX SELL Utama: masuk zona", "GBPUSD masuk zona SELL {{close}} - EA entry")
+inZone1 = close >= 1.30054 + offset and close <= 1.30126 + offset
+alertcondition(inZone1 and not inZone1[1], "KPX BUY Alternatif: masuk zona", "GBPUSD masuk zona BUY {{close}} - EA entry")
 plot(na, "KPX")

@@ -1,42 +1,43 @@
-📊 MAPPING DOGEUSD — Kam, 10 Des 2026, 05.07 WIB
-Harga: 0.049090 | Bias: SIDEWAYS (31%)
+📊 MAPPING DOGEUSD — Kam, 10 Des 2026, 06.07 WIB
+Harga: 0.049240 | Bias: SIDEWAYS (32%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sistem belum punya keunggulan teruji di DOGEUSD (uji backtest -0.23R per trade). Pakai sebagai peta level saja — zona SELL 0.049246–0.049574.
-💪 Kekuatan 48% (Lemah) · Peluang TP1 duluan 44% (17 sampel backtest)
-✓ momentum jual (RSI H1 50)
-❌ Batal bila candle H1 close di atas 0.050313.
+Sistem belum punya keunggulan teruji di DOGEUSD (uji backtest -0.23R per trade). Pakai sebagai peta level saja — zona BUY 0.048455–0.048785.
+💪 Kekuatan 52% (Sedang) · Peluang TP1 duluan 54% (16 sampel backtest)
+✓ Tidak ada faktor dominan — pasar cenderung datar
+❌ Batal bila candle H1 close di bawah 0.047711.
 ⚠️ Hindari entry ±45 menit di sekitar Core CPI m/m (20.30 WIB) dan Core CPI y/y (20.30 WIB).
 
-🎯 Range: SELL 0.049246–0.049574
-💪 Kekuatan sinyal: 48% (Lemah) · peluang 44% | RR 1:1.68
-SL 0.050313 | TP1 0.047890 | TP2 0.046701 | s/d 13.07 WIB
+🎯 Range: BUY 0.048455–0.048785
+💪 Kekuatan sinyal: 52% (Sedang) · peluang 54% | RR 1:1.5
+SL 0.047711 | TP1 0.049983 | TP2 0.051080 | s/d 14.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: BUY 0.048456–0.048784
-💪 Kekuatan sinyal: 45% (Lemah) · peluang 44% | RR 1:1.5
-SL 0.047717 | TP1 0.049974 | TP2 0.051080 | s/d 13.07 WIB
+🎯 Range: SELL 0.049245–0.049575
+💪 Kekuatan sinyal: 41% (Lemah) · peluang 44% | RR 1:1.67
+SL 0.050319 | TP1 0.047890 | TP2 0.046683 | s/d 14.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (05.22): 0.049089
-+1 jam (06.07): 0.049089
-+4 jam (09.07): 0.049086
-+24 jam (05.07): 0.049065
++15 mnt (06.22): 0.049243
++1 jam (07.07): 0.049243
++4 jam (10.07): 0.049249
++24 jam (06.07): 0.049289
 
 🕒 Jadwal
-05.07–07.07 WAIT: Likuiditas rendah
+06.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 36%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–21.37 NO TRADE: Sekitar rilis Core CPI m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+05.07–06.07 WAIT: Likuiditas rendah
 
-🧱 Level: R 0.051080 · R 0.049410 · R 0.049150 · P 0.048620 · S 0.047890
-❌ Invalidasi: Candle H1 close di atas 0.050313
+🧱 Level: R 0.051080 · R 0.049410 · S 0.049150 · P 0.048620 · S 0.047890
+❌ Invalidasi: Candle H1 close di bawah 0.047711
 ⚠️ Rilis berdampak tinggi: Core CPI m/m 20.30 WIB, Core CPI y/y 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · DOGEUSD · Bukan nasihat keuangan, selalu pakai SL.
