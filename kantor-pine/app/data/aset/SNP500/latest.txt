@@ -1,36 +1,34 @@
-📊 MAPPING SNP500 — Kam, 10 Des 2026, 04.07 WIB
-Harga: 7216.75 | Bias: BULLISH (38%)
+📊 MAPPING SNP500 — Kam, 10 Des 2026, 05.07 WIB
+Harga: 7216.75 | Bias: BULLISH (40%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (50%). Pantau zona BUY 7193.69–7206.31, jangan paksa entry.
-💪 Kekuatan 50% (Sedang) · Peluang TP1 duluan 43% (64 sampel backtest)
+Sinyal sedang (54%). Pantau zona BUY 7191.54–7208.46, jangan paksa entry.
+💪 Kekuatan 54% (Sedang) · Peluang TP1 duluan 43% (64 sampel backtest)
 ✓ struktur higher high/higher low
-✓ momentum beli (RSI H1 54)
+✓ momentum beli (RSI H1 57)
 ✕ Penghambat: trend H1 & harian turun
-✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di bawah 7165.28.
+❌ Batal bila candle H1 close di bawah 7153.45.
 ⚠️ Hindari entry ±45 menit di sekitar Core CPI m/m (20.30 WIB) dan Core CPI y/y (20.30 WIB).
 
-🎯 Utama: BUY 7193.69–7206.31
-💪 Kekuatan sinyal: 50% (Sedang) · peluang 43% | RR 1:1.35
-SL 7165.28 | TP1 7247.00 | TP2 7277.50 | s/d 12.07 WIB
+🎯 Utama: BUY 7191.54–7208.46
+💪 Kekuatan sinyal: 54% (Sedang) · peluang 43% | RR 1:1.07
+SL 7153.45 | TP1 7250.00 | TP2 7277.50 | s/d 13.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: SELL 7218.69–7231.31
-💪 Kekuatan sinyal: 41% (Lemah) · peluang 47% | RR 1:1.5
-SL 7259.72 | TP1 7172.92 | TP2 7120.84 | s/d 12.07 WIB
+🎯 Alternatif: SELL 7225.79–7242.71
+💪 Kekuatan sinyal: 36% (Lemah) · peluang 46% | RR 1:1.31
+SL 7280.80 | TP1 7173.25 | TP2 7136.50 | s/d 13.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (04.22): 7216.89
-+1 jam (05.07): 7217.03
-+4 jam (08.07): 7216.77
-+24 jam (04.07): 7214.17
++15 mnt (05.22): 7216.99
++1 jam (06.07): 7217.24
++4 jam (09.07): 7216.78
++24 jam (05.07): 7212.21
 
 🕒 Jadwal
-04.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 39%
 05.07–06.07 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
 06.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 46%
@@ -38,10 +36,10 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 20.07–21.37 NO TRADE: Sekitar rilis Core CPI m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 50%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 50%
-00.07–04.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 39%
+00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 39%
 
-🧱 Level: R 7295.25 · R 7277.50 · P 7247.00 · R 7233.25 · R 7225.00 · S 7212.25 · S 7200.00
-❌ Invalidasi: Candle H1 close di bawah 7165.28
+🧱 Level: R 7332.00 · R 7295.25 · R 7277.50 · R 7250.00 · P 7234.25 · S 7212.75 · S 7200.00 · S 7173.25 · S 7136.50
+❌ Invalidasi: Candle H1 close di bawah 7153.45
 ⚠️ Rilis berdampak tinggi: Core CPI m/m 20.30 WIB, Core CPI y/y 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · SNP500 · Bukan nasihat keuangan, selalu pakai SL.
