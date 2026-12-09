@@ -1,35 +1,34 @@
-📊 MAPPING XMRUSD — Kam, 10 Des 2026, 02.07 WIB
-Harga: 346.98 | Bias: SIDEWAYS (34%)
+📊 MAPPING XMRUSD — Kam, 10 Des 2026, 03.07 WIB
+Harga: 349.24 | Bias: SIDEWAYS (34%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal lemah (46%). Pantau zona BUY 342.6–345, jangan paksa entry.
-💪 Kekuatan 46% (Lemah) · Peluang TP1 duluan 41% (130 sampel backtest)
+Sinyal lemah (48%). Pantau zona BUY 346.27–348.74, jangan paksa entry.
+💪 Kekuatan 48% (Lemah) · Peluang TP1 duluan 41% (130 sampel backtest)
 ✓ struktur higher high/higher low
-✕ Penghambat: momentum jual (RSI H1 53)
+✕ Penghambat: momentum jual (RSI H1 50)
 ✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di bawah 337.21.
-⚠️ Hindari entry ±45 menit di sekitar Federal Funds Rate (02.00 WIB) dan FOMC Economic Projections (02.00 WIB).
+❌ Batal bila candle H1 close di bawah 340.71.
+⚠️ Hindari entry ±45 menit di sekitar FOMC Press Conference (02.30 WIB) dan Core CPI m/m (20.30 WIB).
 
-🎯 Range: BUY 342.60–345.00
-💪 Kekuatan sinyal: 46% (Lemah) · peluang 41% | RR 1:1.15
-SL 337.21 | TP1 351.37 | TP2 360.65 | s/d 10.07 WIB
+🎯 Range: BUY 346.27–348.74
+💪 Kekuatan sinyal: 48% (Lemah) · peluang 41% | RR 1:1.93
+SL 340.71 | TP1 360.65 | TP2 367.89 | s/d 11.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: SELL 348.27–350.67
-💪 Kekuatan sinyal: 44% (Lemah) · peluang 41% | RR 1:1.22
-SL 356.06 | TP1 341.41 | TP2 333.07 | s/d 10.07 WIB
+🎯 Range: SELL 350.14–352.61
+💪 Kekuatan sinyal: 45% (Lemah) · peluang 41% | RR 1:1.11
+SL 358.17 | TP1 343.80 | TP2 338.52 | s/d 11.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (02.22): 346.98
-+1 jam (03.07): 346.98
-+4 jam (06.07): 346.98
-+24 jam (02.07): 347.15
++15 mnt (03.22): 349.24
++1 jam (04.07): 349.24
++4 jam (07.07): 349.24
++24 jam (03.07): 349.28
 
 🕒 Jadwal
-02.07–03.07 NO TRADE: Sekitar rilis Federal Funds Rate (02.00 WIB)
 03.07–03.37 NO TRADE: Sekitar rilis FOMC Press Conference (02.30 WIB)
 03.37–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 51%
 05.07–07.07 WAIT: Likuiditas rendah
@@ -38,10 +37,10 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 20.07–21.37 NO TRADE: Sekitar rilis Core CPI m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 51%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 51%
-00.07–02.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 51%
+00.07–03.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 51%
 
-🧱 Level: R 364.00 · R 360.65 · R 353.69 · R 351.37 · R 349.47 · R 347.50 · S 343.80 · S 341.41 · P 338.52 · S 333.07 · S 325.67 · S 316.39 · S 314.84
-❌ Invalidasi: Candle H1 close di bawah 337.21
-⚠️ Rilis berdampak tinggi: Federal Funds Rate 02.00 WIB, FOMC Economic Projections 02.00 WIB · Agent tanpa data cukup: Clara
+🧱 Level: R 364.00 · R 360.65 · R 353.69 · R 351.37 · R 349.47 · S 347.50 · S 343.80 · S 341.41 · P 338.52 · S 333.07 · S 325.67 · S 316.39 · S 314.84
+❌ Invalidasi: Candle H1 close di bawah 340.71
+⚠️ Rilis berdampak tinggi: FOMC Press Conference 02.30 WIB, Core CPI m/m 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · XMRUSD · Bukan nasihat keuangan, selalu pakai SL.
