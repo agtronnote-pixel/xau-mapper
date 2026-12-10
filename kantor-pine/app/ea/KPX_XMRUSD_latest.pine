@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping XMRUSD 202612101607", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (XMRUSD) dari mapping 2026-12-10T09:07:26.787Z (harga 346.11).
+indicator("KPX Mapping XMRUSD 202612101625", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (XMRUSD) dari mapping 2026-12-10T09:25:14.142Z (harga 345.52).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -27,7 +27,7 @@ if barstate.islast and not drawn
         drawLine(353.66, color.red, "SL SELL", true)
         drawLine(338.26, color.blue, "TP1 SELL", true)
         drawLine(329.02, color.blue, "TP2 SELL", true)
-        box.new(bar_index - 20, 345.28 + offset, bar_index + 40, 343.04 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 44%", text_color=color.green, text_size=size.small)
+        box.new(bar_index - 20, 345.28 + offset, bar_index + 40, 343.04 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 43%", text_color=color.green, text_size=size.small)
         drawLine(338.00, color.red, "SL BUY", true)
         drawLine(352.01, color.blue, "TP1 BUY", true)
         drawLine(359.65, color.blue, "TP2 BUY", true)
