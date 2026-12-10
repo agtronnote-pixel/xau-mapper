@@ -1,43 +1,43 @@
-📊 MAPPING ADAUSD — Jum, 11 Des 2026, 01.07 WIB
-Harga: 0.12820 | Bias: BEARISH (59%)
+📊 MAPPING ADAUSD — Jum, 11 Des 2026, 02.07 WIB
+Harga: 0.12770 | Bias: BEARISH (59%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sistem belum punya keunggulan teruji di ADAUSD (uji backtest -0.14R per trade). Pakai sebagai peta level saja — zona SELL 0.12823–0.12877.
-💪 Kekuatan 75% (Kuat) · Peluang TP1 duluan 48% (17 sampel backtest)
+Sistem belum punya keunggulan teruji di ADAUSD (uji backtest -0.14R per trade). Pakai sebagai peta level saja — zona SELL 0.12773–0.12827.
+💪 Kekuatan 74% (Kuat) · Peluang TP1 duluan 48% (17 sampel backtest)
 ✓ trend H1 & harian turun
-✓ momentum jual (RSI H1 42)
+✓ momentum jual (RSI H1 40)
 ✓ struktur lower high/lower low
-❌ Batal bila candle H1 close di atas 0.12998.
+❌ Batal bila candle H1 close di atas 0.1295.
 
-🎯 Utama: SELL 0.12823–0.12877
-💪 Kekuatan sinyal: 75% (Kuat) · peluang 48% | RR 1:1.35
-SL 0.12998 | TP1 0.12650 | TP2 0.12406 | s/d 09.07 WIB
+🎯 Utama: SELL 0.12773–0.12827
+💪 Kekuatan sinyal: 74% (Kuat) · peluang 48% | RR 1:1
+SL 0.12950 | TP1 0.12650 | TP2 0.12350 | s/d 10.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 0.12723–0.12777
-💪 Kekuatan sinyal: 25% (Lemah) · peluang 45% | RR 1:1.01
-SL 0.12602 | TP1 0.12900 | TP2 0.13000 | s/d 09.07 WIB
+🎯 Alternatif: BUY 0.12683–0.12737
+💪 Kekuatan sinyal: 25% (Lemah) · peluang 45% | RR 1:1.2
+SL 0.12560 | TP1 0.12890 | TP2 0.13000 | s/d 10.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (01.22): 0.12816
-+1 jam (02.07): 0.12818
-+4 jam (05.07): 0.12813
-+24 jam (01.07): 0.12794
++15 mnt (02.22): 0.12766
++1 jam (03.07): 0.12768
++4 jam (06.07): 0.12763
++24 jam (02.07): 0.12743
 
 🕒 Jadwal
-01.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+02.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 41%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
-00.07–01.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+00.07–02.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 
-🧱 Level: R 0.13420 · R 0.13350 · R 0.13150 · R 0.13100 · P 0.13000 · R 0.12900 · R 0.12850 · S 0.12800 · S 0.12750 · S 0.12710 · S 0.12650 · S 0.12580
-❌ Invalidasi: Candle H1 close di atas 0.12998
+🧱 Level: R 0.13420 · R 0.13350 · R 0.13150 · R 0.13100 · P 0.13000 · R 0.12890 · R 0.12850 · R 0.12800 · S 0.12750 · S 0.12710 · S 0.12650 · S 0.12580
+❌ Invalidasi: Candle H1 close di atas 0.1295
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · ADAUSD · Bukan nasihat keuangan, selalu pakai SL.
