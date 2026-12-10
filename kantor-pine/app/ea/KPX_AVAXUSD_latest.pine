@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping AVAXUSD 202612110507", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (AVAXUSD) dari mapping 2026-12-10T22:07:37.593Z (harga 5.6380).
+indicator("KPX Mapping AVAXUSD 202612110607", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (AVAXUSD) dari mapping 2026-12-10T23:07:49.363Z (harga 5.5870).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -19,24 +19,24 @@ if barstate.islast and not drawn
         drawLine(5.7860, color.red, "R Swing high H1", false)
         drawLine(5.7657, color.gray, "P Pivot harian", false)
         drawLine(5.7430, color.red, "R Swing high H1", false)
-        drawLine(5.7000, color.red, "R Angka bulat", false)
         drawLine(5.6820, color.red, "R Swing low H1", false)
         drawLine(5.6530, color.red, "R Swing low H1", false)
-        drawLine(5.6200, color.green, "S Swing low H1", false)
-        drawLine(5.6000, color.green, "S Angka bulat", false)
+        drawLine(5.6360, color.red, "R Swing low H1", false)
+        drawLine(5.6000, color.red, "R Angka bulat", false)
         drawLine(5.5720, color.green, "S Low kemarin (PDL)", false)
+        drawLine(5.5500, color.green, "S Angka bulat", false)
     if showPlans
-        box.new(bar_index - 20, 5.6668 + offset, bar_index + 40, 5.6392 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 72%", text_color=color.red, text_size=size.small)
-        drawLine(5.7288, color.red, "SL SELL", true)
-        drawLine(5.5720, color.blue, "TP1 SELL", true)
-        drawLine(5.4256, color.blue, "TP2 SELL", true)
-        box.new(bar_index - 20, 5.6338 + offset, bar_index + 40, 5.6062 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 27%", text_color=color.green, text_size=size.small)
-        drawLine(5.5442, color.red, "SL BUY", true)
-        drawLine(5.7000, color.blue, "TP1 BUY", true)
+        box.new(bar_index - 20, 5.6494 + offset, bar_index + 40, 5.6226 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 76%", text_color=color.red, text_size=size.small)
+        drawLine(5.7098, color.red, "SL SELL", true)
+        drawLine(5.5500, color.blue, "TP1 SELL", true)
+        drawLine(5.4146, color.blue, "TP2 SELL", true)
+        box.new(bar_index - 20, 5.5854 + offset, bar_index + 40, 5.5586 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 23%", text_color=color.green, text_size=size.small)
+        drawLine(5.4982, color.red, "SL BUY", true)
+        drawLine(5.6530, color.blue, "TP1 BUY", true)
         drawLine(5.7430, color.blue, "TP2 BUY", true)
 
-inZone0 = close >= 5.6392 + offset and close <= 5.6668 + offset
+inZone0 = close >= 5.6226 + offset and close <= 5.6494 + offset
 alertcondition(inZone0 and not inZone0[1], "KPX SELL Utama: masuk zona", "AVAXUSD masuk zona SELL {{close}} - EA entry")
-inZone1 = close >= 5.6062 + offset and close <= 5.6338 + offset
+inZone1 = close >= 5.5586 + offset and close <= 5.5854 + offset
 alertcondition(inZone1 and not inZone1[1], "KPX BUY Alternatif: masuk zona", "AVAXUSD masuk zona BUY {{close}} - EA entry")
 plot(na, "KPX")

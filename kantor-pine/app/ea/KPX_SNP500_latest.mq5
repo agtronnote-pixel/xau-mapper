@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//| KPX_SNP500_202612110508.mq5                                      |
+//| KPX_SNP500_202612110607.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 11 Des 2026, 05.08 WIB - SNP500 7208.75                 |
+//| Mapping: 11 Des 2026, 06.07 WIB - SNP500 7208.75                 |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping SNP500 202612110508"
+#property description "Eksekusi otomatis mapping SNP500 202612110607"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {7242.40, 7204.40};
 double   P_SL[]   = {7280.22, 7149.78};
 double   P_TP1[]  = {7169.00, 7273.75};
 double   P_TP2[]  = {7136.50, 7302.00};
-datetime P_EXP[]  = {D'2026.12.11 06:08:00', D'2026.12.11 06:08:00'};
+datetime P_EXP[]  = {D'2026.12.11 07:07:00', D'2026.12.11 07:07:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
 int      P_STR[]  = {60, 28};   // kekuatan sinyal %
 int      P_PEL[]  = {42, 47};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.12.10 22:00:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 7039.50;
+double   REF_PRICE  = 7040.25;
 double   OFFSET_MAX = 72.09;
-datetime NT_START[] = {D'2026.12.10 22:08:00'};
-datetime NT_END[]   = {D'2026.12.10 23:08:00'};
-datetime MAP_START  = D'2026.12.10 22:08:00';
-datetime MAP_END    = D'2026.12.11 22:08:00';
+datetime NT_START[] = {D'2026.12.11 22:07:00'};
+datetime NT_END[]   = {D'2026.12.11 23:07:00'};
+datetime MAP_START  = D'2026.12.10 23:07:00';
+datetime MAP_END    = D'2026.12.11 23:07:00';
 
 CTrade   trade;
 string   GVP;

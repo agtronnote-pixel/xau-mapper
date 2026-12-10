@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping SNP500 202612110508", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (SNP500) dari mapping 2026-12-10T22:08:31.175Z (harga 7208.75).
+indicator("KPX Mapping SNP500 202612110607", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (SNP500) dari mapping 2026-12-10T23:07:53.990Z (harga 7208.75).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -17,13 +17,13 @@ if barstate.islast and not drawn
         drawLine(7302.00, color.red, "R High kemarin (PDH)", false)
         drawLine(7273.75, color.red, "R Swing high H1", false)
         drawLine(7234.00, color.red, "R Swing high H1", false)
-        drawLine(7216.50, color.red, "R R1 harian", false)
+        drawLine(7217.00, color.red, "R R1 harian", false)
         drawLine(7196.00, color.green, "S Swing low H1", false)
         drawLine(7169.00, color.green, "S Swing low H1", false)
         drawLine(7136.50, color.green, "S Swing low H1", false)
-        drawLine(7125.00, color.gray, "P Pivot harian", false)
+        drawLine(7125.25, color.gray, "P Pivot harian", false)
         drawLine(7033.50, color.green, "S Low kemarin (PDL)", false)
-        drawLine(6948.00, color.green, "S S1 harian", false)
+        drawLine(6948.50, color.green, "S S1 harian", false)
     if showPlans
         box.new(bar_index - 20, 7242.40 + offset, bar_index + 40, 7225.60 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 60%", text_color=color.red, text_size=size.small)
         drawLine(7280.22, color.red, "SL SELL", true)
