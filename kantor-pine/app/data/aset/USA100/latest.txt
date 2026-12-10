@@ -1,46 +1,43 @@
-📊 MAPPING USA100 — Kam, 10 Des 2026, 21.07 WIB
-Harga: 26561.75 | Bias: BEARISH (45%)
+📊 MAPPING USA100 — Kam, 10 Des 2026, 22.07 WIB
+Harga: 26561.75 | Bias: SIDEWAYS (29%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (62%). Pantau zona SELL 26562.15–26637.85, jangan paksa entry.
-💪 Kekuatan 62% (Sedang) · Peluang TP1 duluan 43% (71 sampel backtest)
+Sinyal lemah (45%). Pantau zona BUY 26436.56–26514.44, jangan paksa entry.
+💪 Kekuatan 45% (Lemah) · Peluang TP1 duluan 53% (86 sampel backtest)
 ✓ trend H1 & harian turun
-✓ momentum jual (RSI H1 46)
 ✓ berita cenderung negatif untuk emas
-❌ Batal bila candle H1 close di atas 26808.16.
-⚠️ Hindari entry ±45 menit di sekitar Core CPI m/m (20.30 WIB) dan Core CPI y/y (20.30 WIB).
+✕ Penghambat: momentum beli (RSI H1 62)
+❌ Batal bila candle H1 close di bawah 26261.35.
 
-🎯 Utama: SELL 26562.15–26637.85
-💪 Kekuatan sinyal: 62% (Sedang) · peluang 43% | RR 1:1.39
-SL 26808.16 | TP1 26310.00 | TP2 25975.52 | s/d 05.07 WIB
+🎯 Range: BUY 26436.56–26514.44
+💪 Kekuatan sinyal: 45% (Lemah) · peluang 53% | RR 1:1.08
+SL 26261.35 | TP1 26707.00 | TP2 26951.25 | s/d 06.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 26437.65–26513.35
-💪 Kekuatan sinyal: 29% (Lemah) · peluang 45% | RR 1:1.11
-SL 26267.34 | TP1 26707.00 | TP2 26951.25 | s/d 05.07 WIB
+🎯 Range: SELL 26668.06–26745.94
+💪 Kekuatan sinyal: 39% (Lemah) · peluang 45% | RR 1:1.08
+SL 26921.15 | TP1 26475.50 | TP2 26310.00 | s/d 06.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (21.22): 26561.37
-+1 jam (22.07): 26557.13
-+4 jam (01.07): 26546.16
-+24 jam (21.07): 26584.22
++15 mnt (22.22): 26561.74
++1 jam (23.07): 26561.57
++4 jam (02.07): 26561.16
++24 jam (22.07): 26562.61
 
 🕒 Jadwal
-21.07–21.37 NO TRADE: Sekitar rilis Core CPI m/m (20.30 WIB)
-21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 53%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 53%
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 44%
 05.07–06.07 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
 06.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 51%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 45%
-20.07–21.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 53%
+20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 53%
 
 🧱 Level: R 27215.00 · R 27049.50 · R 26951.25 · P 26762.50 · R 26707.00 · R 26600.00 · S 26475.50 · S 26409.25 · S 26310.00
-❌ Invalidasi: Candle H1 close di atas 26808.16
-⚠️ Rilis berdampak tinggi: Core CPI m/m 20.30 WIB, Core CPI y/y 20.30 WIB · Agent tanpa data cukup: Clara
+❌ Invalidasi: Candle H1 close di bawah 26261.35
+⚠️ Harga spot & candle berbeda 390.75 — cek sumber data · Agent tanpa data cukup: Clara
 
 — Kantor Pine · USA100 · Bukan nasihat keuangan, selalu pakai SL.
