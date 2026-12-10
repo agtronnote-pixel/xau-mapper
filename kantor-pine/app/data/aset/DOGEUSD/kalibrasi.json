@@ -1,32 +1,32 @@
 {
  "versi": 3,
  "aset": "DOGEUSD",
- "dibuat": "2026-12-09T19:07:42.414Z",
- "periode": "2026-10-15 – 2026-12-08",
+ "dibuat": "2026-12-10T16:07:46.638Z",
+ "periode": "2026-10-16 – 2026-12-09",
  "sampel_jam": 1296,
  "bobot": {
-  "trend": 0.209,
-  "momentum": 0.21,
-  "structure": 0.232,
-  "macro": 0.21,
-  "news": 0.069,
-  "claude": 0.069
+  "trend": 0.221,
+  "momentum": 0.189,
+  "structure": 0.244,
+  "macro": 0.207,
+  "news": 0.07,
+  "claude": 0.07
  },
  "ic": {
   "trend": {
-   "ic": -0.115,
+   "ic": -0.109,
    "n": 777
   },
   "momentum": {
-   "ic": -0.06,
+   "ic": -0.081,
    "n": 777
   },
   "structure": {
-   "ic": -0.11,
+   "ic": -0.104,
    "n": 777
   },
   "macro": {
-   "ic": 0.066,
+   "ic": 0.058,
    "n": 777
   }
  },
@@ -34,23 +34,23 @@
   {
    "dari": 5,
    "sampai": 40,
-   "n": 27,
-   "peluang": 0.297,
-   "ekspektasi_R": -0.543
+   "n": 28,
+   "peluang": 0.316,
+   "ekspektasi_R": -0.503
   },
   {
    "dari": 40,
    "sampai": 50,
    "n": 17,
-   "peluang": 0.444,
-   "ekspektasi_R": -0.116
+   "peluang": 0.407,
+   "ekspektasi_R": -0.208
   },
   {
    "dari": 50,
    "sampai": 60,
-   "n": 16,
-   "peluang": 0.538,
-   "ekspektasi_R": 0.108
+   "n": 18,
+   "peluang": 0.571,
+   "ekspektasi_R": 0.213
   },
   {
    "dari": 60,
@@ -73,10 +73,15 @@
    "peluang": 0.364,
    "ekspektasi_R": -0.492
   },
+  "ny": {
+   "n": 2,
+   "peluang": 0.5,
+   "ekspektasi_R": -0.145
+  },
   "sepi": {
-   "n": 41,
-   "peluang": 0.392,
-   "ekspektasi_R": -0.161
+   "n": 42,
+   "peluang": 0.404,
+   "ekspektasi_R": -0.124
   },
   "akhir-pekan": {
    "n": 33,
@@ -86,65 +91,65 @@
  },
  "proyeksi": {
   "15": {
-   "k": 0.051,
-   "q80": 0.24,
+   "k": 0.047,
+   "q80": 0.241,
    "n": 1296
   },
   "30": {
-   "k": 0.026,
-   "q80": 0.329,
+   "k": 0.016,
+   "q80": 0.336,
    "n": 1296
   },
   "60": {
-   "k": 0.046,
-   "q80": 0.712,
+   "k": 0.044,
+   "q80": 0.718,
    "n": 1296
   },
   "120": {
-   "k": 0.093,
-   "q80": 1.031,
+   "k": 0.091,
+   "q80": 1.033,
    "n": 1296
   },
   "240": {
-   "k": 0.162,
-   "q80": 1.584,
+   "k": 0.157,
+   "q80": 1.595,
    "n": 1296
   },
   "480": {
-   "k": 0.345,
-   "q80": 2.273,
+   "k": 0.338,
+   "q80": 2.27,
    "n": 1296
   },
   "720": {
-   "k": 0.493,
-   "q80": 2.756,
+   "k": 0.498,
+   "q80": 2.75,
    "n": 1296
   },
   "1440": {
-   "k": 0.907,
-   "q80": 4.213,
+   "k": 0.922,
+   "q80": 4.253,
    "n": 1296
   }
  },
  "arah": {
-  "h1": 0.49,
-  "h4": 0.497,
-  "n": 953
+  "h1": 0.492,
+  "h4": 0.501,
+  "n": 967
  },
  "rencana": {
-  "rencana": 108,
-  "tersentuh": 86,
-  "tp1": 34,
-  "sl": 52,
-  "winrate": 0.395,
-  "ekspektasi_R": -0.152,
+  "rencana": 110,
+  "tersentuh": 89,
+  "tp1": 36,
+  "sl": 53,
+  "winrate": 0.404,
+  "ekspektasi_R": -0.134,
   "oos": {
    "rencana": 42,
    "tersentuh": 32,
-   "tp1": 12,
-   "sl": 20,
-   "winrate": 0.375,
-   "ekspektasi_R": -0.232
+   "tp1": 13,
+   "sl": 19,
+   "winrate": 0.406,
+   "ekspektasi_R": -0.157
   }
  },
  "catatan": "Bobot dipelajari dari 60% data awal; angka \"oos\" diuji pada 40% data terakhir yang tidak dipakai kalibrasi. Entry dihitung saat harga menyentuh zona (tanpa syarat candle konfirmasi); bila SL & TP tersentuh di candle yang sama dianggap SL."
