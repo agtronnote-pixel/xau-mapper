@@ -1,23 +1,23 @@
 //+------------------------------------------------------------------+
-//| KPX_GBPUSD_202612101307.mq5                                      |
+//| KPX_GBPUSD_202612101407.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 10 Des 2026, 13.07 WIB - GBPUSD 1.30468                 |
+//| Mapping: 10 Des 2026, 14.07 WIB - GBPUSD 1.30468                 |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: SIDEWAYS - Keyakinan 32%
-   Ringkasan: GBPUSD bergerak dalam range (1/4 analis searah). Volatilitas menyempit - siaga breakout. Rencana terkuat: BUY Range di 1.30264-1.3033 (kekuatan sinyal 51% - Sedang).
-   Rencana 0: BUY 1.30264-1.30330 SL 1.30114 TP1 1.30564 TP2 1.30871 - Kekuatan sinyal 51% (Sedang)
+/* Bias: SIDEWAYS - Keyakinan 34%
+   Ringkasan: GBPUSD bergerak dalam range (1/4 analis searah). Volatilitas menyempit - siaga breakout. Rencana terkuat: SELL Range di 1.30531-1.30597 (kekuatan sinyal 49% - Lemah).
+   Rencana 0: SELL 1.30531-1.30597 SL 1.30746 TP1 1.30297 TP2 1.30193 - Kekuatan sinyal 49% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: SELL 1.30531-1.30597 SL 1.30747 TP1 1.30297 TP2 1.30193 - Kekuatan sinyal 41% (Lemah)
+   Rencana 1: BUY 1.30264-1.30330 SL 1.30115 TP1 1.30564 TP2 1.30871 - Kekuatan sinyal 43% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di bawah 1.30114
+   Invalidasi: Candle H1 close di atas 1.30746
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping GBPUSD 202612101307"
+#property description "Eksekusi otomatis mapping GBPUSD 202612101407"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -47,23 +47,23 @@ input ulong  InpMagic         = 523648585; // Magic number (tetap per aset)
 input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
-int      P_TYPE[] = {0, 1};   // 0=BUY 1=SELL
-double   P_ELO[]  = {1.30264, 1.30531};
-double   P_EHI[]  = {1.30330, 1.30597};
-double   P_SL[]   = {1.30114, 1.30747};
-double   P_TP1[]  = {1.30564, 1.30297};
-double   P_TP2[]  = {1.30871, 1.30193};
-datetime P_EXP[]  = {D'2026.12.10 14:07:00', D'2026.12.10 14:07:00'};
-string   P_NAME[] = {"BUY Range", "SELL Range"};
-int      P_STR[]  = {51, 41};   // kekuatan sinyal %
+int      P_TYPE[] = {1, 0};   // 0=BUY 1=SELL
+double   P_ELO[]  = {1.30531, 1.30264};
+double   P_EHI[]  = {1.30597, 1.30330};
+double   P_SL[]   = {1.30746, 1.30115};
+double   P_TP1[]  = {1.30297, 1.30564};
+double   P_TP2[]  = {1.30193, 1.30871};
+datetime P_EXP[]  = {D'2026.12.10 15:07:00', D'2026.12.10 15:07:00'};
+string   P_NAME[] = {"SELL Range", "BUY Range"};
+int      P_STR[]  = {49, 43};   // kekuatan sinyal %
 int      P_PEL[]  = {-1, -1};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.10 06:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 1.30383;
+datetime REF_TIME   = D'2026.12.10 07:07:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 1.30334;
 double   OFFSET_MAX = 0.01305;
-datetime NT_START[] = {D'2026.12.10 13:07:00'};
-datetime NT_END[]   = {D'2026.12.10 14:37:00'};
-datetime MAP_START  = D'2026.12.10 06:07:00';
-datetime MAP_END    = D'2026.12.11 06:07:00';
+datetime NT_START[] = {D'2026.12.10 13:07:00', D'2026.12.11 06:37:00'};
+datetime NT_END[]   = {D'2026.12.10 14:37:00', D'2026.12.11 07:07:00'};
+datetime MAP_START  = D'2026.12.10 07:07:00';
+datetime MAP_END    = D'2026.12.11 07:07:00';
 
 CTrade   trade;
 string   GVP;
