@@ -1,43 +1,43 @@
-📊 MAPPING AVAXUSD — Kam, 10 Des 2026, 18.07 WIB
-Harga: 5.6910 | Bias: SIDEWAYS (34%)
+📊 MAPPING AVAXUSD — Kam, 10 Des 2026, 19.07 WIB
+Harga: 5.7200 | Bias: SIDEWAYS (32%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (53%). Pantau zona SELL 5.7166–5.7394, jangan paksa entry.
-💪 Kekuatan 53% (Sedang) · Peluang TP1 duluan 40% (25 sampel backtest)
-✓ momentum jual (RSI H1 45)
-❌ Batal bila candle H1 close di atas 5.7906.
+Sinyal sedang (50%). Pantau zona SELL 5.7394–5.7606, jangan paksa entry.
+💪 Kekuatan 50% (Sedang) · Peluang TP1 duluan 40% (25 sampel backtest)
+✓ Tidak ada faktor dominan — pasar cenderung datar
+❌ Batal bila candle H1 close di atas 5.8082.
 ⚠️ Hindari entry ±45 menit di sekitar Core CPI m/m (20.30 WIB) dan Core CPI y/y (20.30 WIB).
 
-🎯 Range: SELL 5.7166–5.7394
-💪 Kekuatan sinyal: 53% (Sedang) · peluang 40% | RR 1:1.2
-SL 5.7906 | TP1 5.6530 | TP2 5.6190 | s/d 02.07 WIB
+🎯 Range: SELL 5.7394–5.7606
+💪 Kekuatan sinyal: 50% (Sedang) · peluang 40% | RR 1:1.17
+SL 5.8082 | TP1 5.6820 | TP2 5.6360 | s/d 03.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: BUY 5.6416–5.6644
-💪 Kekuatan sinyal: 37% (Lemah) · peluang 40% | RR 1:1.2
-SL 5.5904 | TP1 5.7280 | TP2 5.7687 | s/d 02.07 WIB
+🎯 Range: BUY 5.6864–5.7076
+💪 Kekuatan sinyal: 40% (Lemah) · peluang 39% | RR 1:1.23
+SL 5.6388 | TP1 5.7687 | TP2 5.9470 | s/d 03.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (18.22): 5.6907
-+1 jam (19.07): 5.6910
-+4 jam (22.07): 5.6914
-+24 jam (18.07): 5.6919
++15 mnt (19.22): 5.7199
++1 jam (20.07): 5.7200
++4 jam (23.07): 5.7201
++24 jam (19.07): 5.7202
 
 🕒 Jadwal
-18.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
+19.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–21.37 NO TRADE: Sekitar rilis Core CPI m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 40%
-15.07–18.07 ENTRY: Sesi London: entry saat zona tersentuh
+15.07–19.07 ENTRY: Sesi London: entry saat zona tersentuh
 
-🧱 Level: R 5.9653 · R 5.9470 · R 5.7860 · P 5.7687 · R 5.7500 · R 5.7280 · R 5.6970 · S 5.6820 · S 5.6530 · S 5.6360 · S 5.6190 · S 5.5903 · S 5.5720
-❌ Invalidasi: Candle H1 close di atas 5.7906
+🧱 Level: R 5.9653 · R 5.9470 · R 5.7860 · P 5.7687 · R 5.7500 · R 5.7280 · S 5.6970 · S 5.6820 · S 5.6530 · S 5.6360 · S 5.6190 · S 5.5903 · S 5.5720
+❌ Invalidasi: Candle H1 close di atas 5.8082
 ⚠️ Rilis berdampak tinggi: Core CPI m/m 20.30 WIB, Core CPI y/y 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · AVAXUSD · Bukan nasihat keuangan, selalu pakai SL.
