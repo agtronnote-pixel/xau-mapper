@@ -1,44 +1,44 @@
-📊 MAPPING ADAUSD — Kam, 10 Des 2026, 09.07 WIB
-Harga: 0.12850 | Bias: SIDEWAYS (32%)
+📊 MAPPING ADAUSD — Kam, 10 Des 2026, 10.07 WIB
+Harga: 0.12940 | Bias: SIDEWAYS (34%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sistem belum punya keunggulan teruji di ADAUSD (uji backtest -0.14R per trade). Pakai sebagai peta level saja — zona SELL 0.12963–0.13043.
-💪 Kekuatan 47% (Lemah) · Peluang TP1 duluan 50% (16 sampel backtest)
-✓ momentum jual (RSI H1 45)
-✕ Penghambat: berita cenderung positif untuk emas
-❌ Batal bila candle H1 close di atas 0.13225.
+Sistem belum punya keunggulan teruji di ADAUSD (uji backtest -0.14R per trade). Pakai sebagai peta level saja — zona BUY 0.12861–0.12939.
+💪 Kekuatan 49% (Lemah) · Peluang TP1 duluan 50% (16 sampel backtest)
+✓ berita cenderung positif untuk emas
+✕ Penghambat: momentum jual (RSI H1 49)
+❌ Batal bila candle H1 close di bawah 0.12684.
 ⚠️ Hindari entry ±45 menit di sekitar Core CPI m/m (20.30 WIB) dan Core CPI y/y (20.30 WIB).
 
-🎯 Range: SELL 0.12963–0.13043
-💪 Kekuatan sinyal: 47% (Lemah) · peluang 50% | RR 1:1.14
-SL 0.13225 | TP1 0.12750 | TP2 0.12580 | s/d 17.07 WIB
+🎯 Range: BUY 0.12861–0.12939
+💪 Kekuatan sinyal: 49% (Lemah) · peluang 50% | RR 1:1.25
+SL 0.12684 | TP1 0.13170 | TP2 0.13350 | s/d 18.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: BUY 0.12710–0.12790
-💪 Kekuatan sinyal: 42% (Lemah) · peluang 50% | RR 1:1.14
-SL 0.12528 | TP1 0.13003 | TP2 0.13170 | s/d 17.07 WIB
+🎯 Range: SELL 0.12964–0.13042
+💪 Kekuatan sinyal: 41% (Lemah) · peluang 50% | RR 1:1.17
+SL 0.13219 | TP1 0.12750 | TP2 0.12580 | s/d 18.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (09.22): 0.12849
-+1 jam (10.07): 0.12849
-+4 jam (13.07): 0.12848
-+24 jam (09.07): 0.12844
++15 mnt (10.22): 0.12940
++1 jam (11.07): 0.12940
++4 jam (14.07): 0.12940
++24 jam (10.07): 0.12942
 
 🕒 Jadwal
-09.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 41%
+10.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 41%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–21.37 NO TRADE: Sekitar rilis Core CPI m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 05.07–07.07 WAIT: Likuiditas rendah
-07.07–09.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 41%
+07.07–10.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 41%
 
-🧱 Level: R 0.13427 · R 0.13350 · R 0.13170 · R 0.13100 · P 0.13003 · S 0.12850 · S 0.12750 · S 0.12657 · S 0.12580
-❌ Invalidasi: Candle H1 close di atas 0.13225
+🧱 Level: R 0.13427 · R 0.13350 · R 0.13170 · R 0.13100 · P 0.13003 · S 0.12900 · S 0.12810 · S 0.12750 · S 0.12657 · S 0.12580
+❌ Invalidasi: Candle H1 close di bawah 0.12684
 ⚠️ Rilis berdampak tinggi: Core CPI m/m 20.30 WIB, Core CPI y/y 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · ADAUSD · Bukan nasihat keuangan, selalu pakai SL.

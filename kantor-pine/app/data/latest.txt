@@ -1,44 +1,45 @@
-📊 MAPPING XAUUSD — Kam, 10 Des 2026, 09.07 WIB
-Harga: 3763.56 | Bias: BEARISH (39%)
+📊 MAPPING XAUUSD — Kam, 10 Des 2026, 10.07 WIB
+Harga: 3782.51 | Bias: SIDEWAYS (44%)
 
-➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (52%). Pantau zona SELL 3778.27–3791.73, jangan paksa entry.
-💪 Kekuatan 52% (Sedang) · Peluang TP1 duluan 50% (58 sampel backtest)
-✓ momentum jual (RSI H1 42)
-✓ berita cenderung negatif untuk emas
-❌ Batal bila candle H1 close di atas 3822.03.
+➡️ KEPUTUSAN: BUY
+BUY di 3762.05–3776.15 saat harga menyentuh zona.
+💪 Kekuatan 56% (Sedang) · Peluang TP1 duluan 50% (58 sampel backtest)
+✓ struktur higher high/higher low
+✕ Penghambat: momentum jual (RSI H1 48)
+✕ Penghambat: berita cenderung negatif untuk emas
+❌ Batal bila candle H1 close di bawah 3730.33.
 ⚠️ Hindari entry ±45 menit di sekitar Core CPI m/m (20.30 WIB) dan Core CPI y/y (20.30 WIB).
 
-🎯 Utama: SELL 3778.27–3791.73
-💪 Kekuatan sinyal: 52% (Sedang) · peluang 50% | RR 1:1.32
-SL 3822.03 | TP1 3736.20 | TP2 3715.70 | s/d 17.07 WIB
+🎯 Range: BUY 3762.05–3776.15
+💪 Kekuatan sinyal: 56% (Sedang) · peluang 50% | RR 1:1.25
+SL 3730.33 | TP1 3817.40 | TP2 3856.90 | s/d 18.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 3741.65–3755.11
-💪 Kekuatan sinyal: 40% (Lemah) · peluang 49% | RR 1:1.47
-SL 3711.35 | TP1 3802.64 | TP2 3856.90 | s/d 17.07 WIB
+🎯 Range: SELL 3795.59–3809.69
+💪 Kekuatan sinyal: 36% (Lemah) · peluang 47% | RR 1:1.4
+SL 3841.41 | TP1 3748.38 | TP2 3715.70 | s/d 18.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (09.22): 3763.37
-+1 jam (10.07): 3762.95
-+4 jam (13.07): 3760.87
-+24 jam (09.07): 3751.18
++15 mnt (10.22): 3782.61
++1 jam (11.07): 3782.82
++4 jam (14.07): 3783.89
++24 jam (10.07): 3788.86
 
 🕒 Jadwal
-09.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
+10.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 51%
 20.07–21.37 NO TRADE: Sekitar rilis Core CPI m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 49%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 49%
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 45%
 05.07–07.07 WAIT: Likuiditas rendah
-07.07–09.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
+07.07–10.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
 
-🧱 Level: R 3889.58 · R 3856.90 · R 3817.40 · P 3802.64 · R 3785.00 · R 3769.10 · S 3748.38 · S 3736.20 · S 3715.70
-❌ Invalidasi: Candle H1 close di atas 3822.03
+🧱 Level: R 3889.58 · R 3856.90 · R 3817.40 · P 3802.64 · R 3785.00 · S 3769.10 · S 3748.38 · S 3715.70
+❌ Invalidasi: Candle H1 close di bawah 3730.33
 ⚠️ Rilis berdampak tinggi: Core CPI m/m 20.30 WIB, Core CPI y/y 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · XAUUSD · Bukan nasihat keuangan, selalu pakai SL.
