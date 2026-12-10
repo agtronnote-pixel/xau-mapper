@@ -1,42 +1,43 @@
-📊 MAPPING LTCUSD — Kam, 10 Des 2026, 20.07 WIB
-Harga: 35.600 | Bias: SIDEWAYS (38%)
+📊 MAPPING LTCUSD — Kam, 10 Des 2026, 21.07 WIB
+Harga: 35.680 | Bias: BULLISH (39%)
 
 ➡️ KEPUTUSAN: BUY
-BUY di 35.42–35.58 saat harga menyentuh zona.
-💪 Kekuatan 56% (Sedang) · Peluang TP1 duluan 56% (35 sampel backtest)
+BUY di 35.416–35.584 saat harga menyentuh zona.
+💪 Kekuatan 57% (Sedang) · Peluang TP1 duluan 56% (35 sampel backtest)
 ✓ struktur higher high/higher low
-❌ Batal bila candle H1 close di bawah 35.062.
+❌ Batal bila candle H1 close di bawah 35.04.
 ⚠️ Hindari entry ±45 menit di sekitar Core CPI m/m (20.30 WIB) dan Core CPI y/y (20.30 WIB).
 
-🎯 Range: BUY 35.420–35.580
-💪 Kekuatan sinyal: 56% (Sedang) · peluang 56% | RR 1:1.07
-SL 35.062 | TP1 35.970 | TP2 36.380 | s/d 04.07 WIB
+🎯 Utama: BUY 35.416–35.584
+💪 Kekuatan sinyal: 57% (Sedang) · peluang 56% | RR 1:1.02
+SL 35.040 | TP1 35.970 | TP2 36.380 | s/d 05.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: SELL 35.670–35.830
-💪 Kekuatan sinyal: 33% (Lemah) · peluang 43% | RR 1:1.12
-SL 36.188 | TP1 35.260 | TP2 34.613 | s/d 04.07 WIB
+🎯 Alternatif: SELL 35.886–36.054
+💪 Kekuatan sinyal: 32% (Lemah) · peluang 43% | RR 1:1.02
+SL 36.430 | TP1 35.500 | TP2 35.260 | s/d 05.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (20.22): 35.604
-+1 jam (21.07): 35.603
-+4 jam (00.07): 35.613
-+24 jam (20.07): 35.668
++15 mnt (21.22): 35.686
++1 jam (22.07): 35.684
++4 jam (01.07): 35.697
++24 jam (21.07): 35.771
 
 🕒 Jadwal
-20.07–21.37 NO TRADE: Sekitar rilis Core CPI m/m (20.30 WIB)
+21.07–21.37 NO TRADE: Sekitar rilis Core CPI m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 51%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 51%
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 48%
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 43%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
+20.07–21.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 51%
 
-🧱 Level: R 36.973 · R 36.660 · R 36.380 · R 35.970 · R 35.750 · P 35.637 · S 35.500 · S 35.260 · S 35.070 · S 34.613 · S 34.300
-❌ Invalidasi: Candle H1 close di bawah 35.062
+🧱 Level: R 36.940 · R 36.660 · R 36.380 · R 35.970 · R 35.750 · P 35.620 · S 35.500 · S 35.260 · S 35.070 · S 34.580 · S 34.300
+❌ Invalidasi: Candle H1 close di bawah 35.04
 ⚠️ Rilis berdampak tinggi: Core CPI m/m 20.30 WIB, Core CPI y/y 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · LTCUSD · Bukan nasihat keuangan, selalu pakai SL.
