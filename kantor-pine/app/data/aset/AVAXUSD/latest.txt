@@ -1,5 +1,5 @@
-📊 MAPPING AVAXUSD — Jum, 11 Des 2026, 10.07 WIB
-Harga: 5.6000 | Bias: BEARISH (60%)
+📊 MAPPING AVAXUSD — Jum, 11 Des 2026, 10.16 WIB
+Harga: 5.5880 | Bias: BEARISH (60%)
 
 ➡️ KEPUTUSAN: SELL
 SELL di 5.6052–5.6348 saat harga menyentuh zona.
@@ -11,31 +11,31 @@ SELL di 5.6052–5.6348 saat harga menyentuh zona.
 
 🎯 Utama: SELL 5.6052–5.6348
 💪 Kekuatan sinyal: 84% (Kuat) · peluang 63% | RR 1:1.08
-SL 5.7013 | TP1 5.5320 | TP2 5.4683 | s/d 18.07 WIB
+SL 5.7013 | TP1 5.5320 | TP2 5.4683 | s/d 18.16 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: BUY 5.5172–5.5468
 💪 Kekuatan sinyal: 15% (Lemah) · peluang 39% | RR 1:1.08
-SL 5.4507 | TP1 5.6200 | TP2 5.6820 | s/d 18.07 WIB
+SL 5.4507 | TP1 5.6200 | TP2 5.6820 | s/d 18.16 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (10.22): 5.5986
-+1 jam (11.07): 5.5998
-+4 jam (14.07): 5.6007
-+24 jam (10.07): 5.5992
++15 mnt (10.31): 5.5866
++1 jam (11.16): 5.5878
++4 jam (14.16): 5.5887
++24 jam (10.16): 5.5872
 
 🕒 Jadwal
-10.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 39%
-15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
-20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
-00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.07–10.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 42%
+10.16–15.16 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 39%
+15.16–20.16 ENTRY: Sesi London: entry saat zona tersentuh
+20.16–22.16 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
+22.16–00.16 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
+00.16–05.16 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+05.16–10.16 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 42%
 
-🧱 Level: R 5.8350 · R 5.7713 · R 5.7430 · R 5.6820 · P 5.6517 · R 5.6200 · S 5.6000 · S 5.5320 · S 5.4683
+🧱 Level: R 5.8350 · R 5.7713 · R 5.7430 · R 5.6820 · P 5.6517 · R 5.6200 · R 5.6000 · S 5.5320 · S 5.4683
 ❌ Invalidasi: Candle H1 close di atas 5.7013
 ⚠️ Agent tanpa data cukup: Clara
 
