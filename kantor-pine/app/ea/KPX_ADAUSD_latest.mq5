@@ -1,23 +1,23 @@
 //+------------------------------------------------------------------+
-//| KPX_ADAUSD_202612120007.mq5                                      |
+//| KPX_ADAUSD_202612120108.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 12 Des 2026, 00.07 WIB - ADAUSD 0.12500                 |
+//| Mapping: 12 Des 2026, 01.08 WIB - ADAUSD 0.12590                 |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: BEARISH - Keyakinan 50%
-   Ringkasan: ADAUSD cenderung turun (2/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 0.12531-0.12589 (kekuatan sinyal 66% - Sedang).
-   Rencana 0: SELL 0.12531-0.12589 SL 0.12720 TP1 0.12330 TP2 0.12230 - Kekuatan sinyal 66% (Sedang)
+/* Bias: BEARISH - Keyakinan 48%
+   Ringkasan: ADAUSD cenderung turun (2/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 0.12607-0.12667 (kekuatan sinyal 66% - Sedang).
+   Rencana 0: SELL 0.12607-0.12667 SL 0.12803 TP1 0.12330 TP2 0.12230 - Kekuatan sinyal 66% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: BUY 0.12371-0.12429 SL 0.12240 TP1 0.12600 TP2 0.12890 - Kekuatan sinyal 35% (Lemah)
+   Rencana 1: BUY 0.12470-0.12530 SL 0.12334 TP1 0.12700 TP2 0.12890 - Kekuatan sinyal 37% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di atas 0.1272
+   Invalidasi: Candle H1 close di atas 0.12803
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping ADAUSD 202612120007"
+#property description "Eksekusi otomatis mapping ADAUSD 202612120108"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -48,22 +48,22 @@ input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
 int      P_TYPE[] = {1, 0};   // 0=BUY 1=SELL
-double   P_ELO[]  = {0.12531, 0.12371};
-double   P_EHI[]  = {0.12589, 0.12429};
-double   P_SL[]   = {0.12720, 0.12240};
-double   P_TP1[]  = {0.12330, 0.12600};
+double   P_ELO[]  = {0.12607, 0.12470};
+double   P_EHI[]  = {0.12667, 0.12530};
+double   P_SL[]   = {0.12803, 0.12334};
+double   P_TP1[]  = {0.12330, 0.12700};
 double   P_TP2[]  = {0.12230, 0.12890};
-datetime P_EXP[]  = {D'2026.12.12 01:07:00', D'2026.12.12 01:07:00'};
+datetime P_EXP[]  = {D'2026.12.12 02:08:00', D'2026.12.12 02:08:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
-int      P_STR[]  = {66, 35};   // kekuatan sinyal %
+int      P_STR[]  = {66, 37};   // kekuatan sinyal %
 int      P_PEL[]  = {-1, 45};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.11 17:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 0.12500;
-double   OFFSET_MAX = 0.00125;
+datetime REF_TIME   = D'2026.12.11 18:08:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 0.12590;
+double   OFFSET_MAX = 0.00126;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.11 17:07:00';
-datetime MAP_END    = D'2026.12.12 17:07:00';
+datetime MAP_START  = D'2026.12.11 18:08:00';
+datetime MAP_END    = D'2026.12.12 18:08:00';
 
 CTrade   trade;
 string   GVP;
