@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//| KPX_BTCUSD_202612120307.mq5                                      |
+//| KPX_BTCUSD_202612120343.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 12 Des 2026, 03.07 WIB - BTCUSD 46585.91                |
+//| Mapping: 12 Des 2026, 03.43 WIB - BTCUSD 46610.91                |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
@@ -17,14 +17,14 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping BTCUSD 202612120307"
+#property description "Eksekusi otomatis mapping BTCUSD 202612120343"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
 input double InpRiskPercent   = 0.5;   // Risiko per transaksi (% balance), 0 = lot tetap
 input double InpFixedLot      = 0.01;  // Lot tetap (dipakai bila risiko = 0)
 input double InpMaxRiskMult   = 2.0;   // Tolak entry bila lot minimum berisiko > N x risiko yang diatur (modal terlalu kecil)
-input double InpMaxSpread     = 69.88;  // Spread maksimal (harga)
+input double InpMaxSpread     = 69.92;  // Spread maksimal (harga)
 input bool   InpOnePosition   = true;  // Hanya 1 posisi terbuka sekaligus
 input group "Entry"
 input bool   InpConfirmCandle = false; // Tunggu candle konfirmasi di zona (false = entry saat harga menyentuh zona, sama dengan backtest)
@@ -53,17 +53,17 @@ double   P_EHI[]  = {47252.45, 46508.27};
 double   P_SL[]   = {47752.58, 45785.86};
 double   P_TP1[]  = {46397.13, 47141.31};
 double   P_TP2[]  = {45597.17, 48016.08};
-datetime P_EXP[]  = {D'2026.12.12 04:07:00', D'2026.12.12 04:07:00'};
+datetime P_EXP[]  = {D'2026.12.12 04:43:00', D'2026.12.12 04:43:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
 int      P_STR[]  = {81, 19};   // kekuatan sinyal %
 int      P_PEL[]  = {50, 45};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.11 20:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 46607.36;
-double   OFFSET_MAX = 465.86;
+datetime REF_TIME   = D'2026.12.11 20:43:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 46560.03;
+double   OFFSET_MAX = 466.11;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.11 20:07:00';
-datetime MAP_END    = D'2026.12.12 20:07:00';
+datetime MAP_START  = D'2026.12.11 20:43:00';
+datetime MAP_END    = D'2026.12.12 20:43:00';
 
 CTrade   trade;
 string   GVP;

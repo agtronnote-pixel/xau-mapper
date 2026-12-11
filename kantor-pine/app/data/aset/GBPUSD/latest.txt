@@ -1,35 +1,35 @@
-📊 MAPPING GBPUSD — Sab, 12 Des 2026, 03.07 WIB
+📊 MAPPING GBPUSD — Sab, 12 Des 2026, 03.43 WIB
 Harga: 1.29134 | Bias: SIDEWAYS (47%)
 
 ➡️ KEPUTUSAN: SELL
 SELL di 1.2914–1.29208 saat harga menyentuh zona.
-💪 Kekuatan 59% (Sedang)
-✓ momentum jual (RSI H1 40)
+💪 Kekuatan 58% (Sedang)
 ✓ trend H1 & harian turun
+✓ momentum jual (RSI H1 41)
 ✕ Penghambat: struktur higher high/higher low
 ❌ Batal bila candle H1 close di atas 1.29363.
 
 🎯 Range: SELL 1.29140–1.29208
-💪 Kekuatan sinyal: 59% (Sedang) | RR 1:1.03
-SL 1.29363 | TP1 1.28979 | TP2 1.28577 | s/d 11.07 WIB
+💪 Kekuatan sinyal: 58% (Sedang) | RR 1:1.03
+SL 1.29363 | TP1 1.28979 | TP2 1.28577 | s/d 11.43 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Range: BUY 1.28997–1.29065
-💪 Kekuatan sinyal: 42% (Lemah) | RR 1:1.5
-SL 1.28842 | TP1 1.29315 | TP2 1.29500 | s/d 11.07 WIB
+💪 Kekuatan sinyal: 43% (Lemah) | RR 1:1.5
+SL 1.28842 | TP1 1.29315 | TP2 1.29500 | s/d 11.43 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (03.22): 1.29134
-+1 jam (04.07): 1.29134
-+4 jam (07.07): 1.29133
-+24 jam (03.07): 1.29140
++15 mnt (03.58): 1.29134
++1 jam (04.43): 1.29134
++4 jam (07.43): 1.29133
++24 jam (03.43): 1.29136
 
 🕒 Jadwal
-03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.07–03.07 NO TRADE: Pasar tutup
+03.43–05.13 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+05.13–03.43 NO TRADE: Pasar tutup
 
 🧱 Level: R 1.30093 · R 1.29734 · P 1.29562 · R 1.29500 · R 1.29174 · S 1.29031 · S 1.28979 · S 1.28577 · S 1.28500
 ❌ Invalidasi: Candle H1 close di atas 1.29363

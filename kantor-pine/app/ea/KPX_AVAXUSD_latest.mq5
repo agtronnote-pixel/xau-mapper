@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//| KPX_AVAXUSD_202612120307.mq5                                     |
+//| KPX_AVAXUSD_202612120343.mq5                                     |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 12 Des 2026, 03.07 WIB - AVAXUSD 5.6390                 |
+//| Mapping: 12 Des 2026, 03.43 WIB - AVAXUSD 5.6560                 |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping AVAXUSD 202612120307"
+#property description "Eksekusi otomatis mapping AVAXUSD 202612120343"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {5.7175, 5.6125};
 double   P_SL[]   = {5.7738, 5.5313};
 double   P_TP1[]  = {5.6000, 5.7050};
 double   P_TP2[]  = {5.5320, 5.7430};
-datetime P_EXP[]  = {D'2026.12.12 04:07:00', D'2026.12.12 04:07:00'};
+datetime P_EXP[]  = {D'2026.12.12 04:43:00', D'2026.12.12 04:43:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
 int      P_STR[]  = {69, 34};   // kekuatan sinyal %
 int      P_PEL[]  = {-1, 38};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.11 20:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 5.6430;
-double   OFFSET_MAX = 0.0564;
+datetime REF_TIME   = D'2026.12.11 20:43:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 5.6460;
+double   OFFSET_MAX = 0.0566;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.11 20:07:00';
-datetime MAP_END    = D'2026.12.12 20:07:00';
+datetime MAP_START  = D'2026.12.11 20:43:00';
+datetime MAP_END    = D'2026.12.12 20:43:00';
 
 CTrade   trade;
 string   GVP;

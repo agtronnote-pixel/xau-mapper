@@ -1,34 +1,34 @@
-📊 MAPPING SNP500 — Sab, 12 Des 2026, 03.07 WIB
+📊 MAPPING SNP500 — Sab, 12 Des 2026, 03.43 WIB
 Harga: 7028.75 | Bias: SIDEWAYS (44%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (58%). Pantau zona SELL 7043.79–7056.21, jangan paksa entry.
-💪 Kekuatan 58% (Sedang) · Peluang TP1 duluan 47% (71 sampel backtest)
+Sinyal sedang (57%). Pantau zona SELL 7043.79–7056.21, jangan paksa entry.
+💪 Kekuatan 57% (Sedang) · Peluang TP1 duluan 47% (71 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ berita cenderung negatif untuk emas
 ❌ Batal bila candle H1 close di atas 7084.16.
 
 🎯 Range: SELL 7043.79–7056.21
-💪 Kekuatan sinyal: 58% (Sedang) · peluang 47% | RR 1:1.01
-SL 7084.16 | TP1 7015.50 | TP2 6990.50 | s/d 11.07 WIB
+💪 Kekuatan sinyal: 57% (Sedang) · peluang 47% | RR 1:1.01
+SL 7084.16 | TP1 7015.50 | TP2 6990.50 | s/d 11.43 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Range: BUY 7009.29–7021.71
 💪 Kekuatan sinyal: 41% (Lemah) · peluang 53% | RR 1:1.01
-SL 6981.34 | TP1 7050.00 | TP2 7083.25 | s/d 11.07 WIB
+SL 6981.34 | TP1 7050.00 | TP2 7083.25 | s/d 11.43 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (03.22): 7028.64
-+1 jam (04.07): 7028.59
-+4 jam (07.07): 7028.79
-+24 jam (03.07): 7029.79
++15 mnt (03.58): 7028.64
++1 jam (04.43): 7028.59
++4 jam (07.43): 7028.78
++24 jam (03.43): 7029.75
 
 🕒 Jadwal
-03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 40%
-05.07–03.07 NO TRADE: Pasar tutup
+03.43–05.13 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 40%
+05.13–03.43 NO TRADE: Pasar tutup
 
 🧱 Level: R 7302.00 · R 7273.75 · R 7234.00 · R 7217.00 · R 7196.00 · P 7125.25 · R 7083.25 · R 7050.00 · R 7033.50 · S 7025.00 · S 7015.50 · S 7000.00 · S 6990.50 · S 6948.50
 ❌ Invalidasi: Candle H1 close di atas 7084.16

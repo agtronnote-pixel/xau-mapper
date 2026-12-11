@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping DOTUSD 202612120307", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (DOTUSD) dari mapping 2026-12-11T20:07:34.726Z (harga 0.54000).
+indicator("KPX Mapping DOTUSD 202612120343", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (DOTUSD) dari mapping 2026-12-11T20:43:01.358Z (harga 0.54100).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -25,17 +25,17 @@ if barstate.islast and not drawn
         drawLine(0.52600, color.green, "S Low kemarin (PDL)", false)
         drawLine(0.52167, color.green, "S S1 harian", false)
     if showPlans
-        box.new(bar_index - 20, 0.54391 + offset, bar_index + 40, 0.54009 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Range 55%", text_color=color.red, text_size=size.small)
-        drawLine(0.55252, color.red, "SL SELL", true)
+        box.new(bar_index - 20, 0.54691 + offset, bar_index + 40, 0.54309 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Range 56%", text_color=color.red, text_size=size.small)
+        drawLine(0.55552, color.red, "SL SELL", true)
         drawLine(0.52900, color.blue, "TP1 SELL", true)
         drawLine(0.52167, color.blue, "TP2 SELL", true)
-        box.new(bar_index - 20, 0.53691 + offset, bar_index + 40, 0.53309 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Range 46%", text_color=color.green, text_size=size.small)
-        drawLine(0.52448, color.red, "SL BUY", true)
+        box.new(bar_index - 20, 0.54024 + offset, bar_index + 40, 0.53642 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Range 45%", text_color=color.green, text_size=size.small)
+        drawLine(0.52781, color.red, "SL BUY", true)
         drawLine(0.55067, color.blue, "TP1 BUY", true)
         drawLine(0.55800, color.blue, "TP2 BUY", true)
 
-inZone0 = close >= 0.54009 + offset and close <= 0.54391 + offset
+inZone0 = close >= 0.54309 + offset and close <= 0.54691 + offset
 alertcondition(inZone0 and not inZone0[1], "KPX SELL Range: masuk zona", "DOTUSD masuk zona SELL {{close}} - EA entry")
-inZone1 = close >= 0.53309 + offset and close <= 0.53691 + offset
+inZone1 = close >= 0.53642 + offset and close <= 0.54024 + offset
 alertcondition(inZone1 and not inZone1[1], "KPX BUY Range: masuk zona", "DOTUSD masuk zona BUY {{close}} - EA entry")
 plot(na, "KPX")
