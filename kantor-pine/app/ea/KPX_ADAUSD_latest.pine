@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping ADAUSD 202612110607", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (ADAUSD) dari mapping 2026-12-10T23:07:49.937Z (harga 0.12440).
+indicator("KPX Mapping ADAUSD 202612110707", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (ADAUSD) dari mapping 2026-12-11T00:07:38.663Z (harga 0.12420).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -14,32 +14,30 @@ var bool drawn = false
 if barstate.islast and not drawn
     drawn := true
     if showLevels
-        drawLine(0.13420, color.red, "R R1 harian", false)
-        drawLine(0.13350, color.red, "R High kemarin (PDH)", false)
-        drawLine(0.13150, color.red, "R Swing high H1", false)
+        drawLine(0.13150, color.red, "R High kemarin (PDH)", false)
         drawLine(0.13100, color.red, "R Swing high H1", false)
-        drawLine(0.13000, color.gray, "P Pivot harian", false)
+        drawLine(0.12943, color.red, "R R1 harian", false)
         drawLine(0.12890, color.red, "R Swing high H1", false)
         drawLine(0.12850, color.red, "R Swing low H1", false)
         drawLine(0.12750, color.red, "R Swing low H1", false)
         drawLine(0.12710, color.red, "R Swing low H1", false)
-        drawLine(0.12650, color.red, "R S1 harian", false)
-        drawLine(0.12580, color.red, "R Low kemarin (PDL)", false)
+        drawLine(0.12637, color.gray, "P Pivot harian", false)
         drawLine(0.12500, color.red, "R Angka bulat", false)
         drawLine(0.12400, color.green, "S Angka bulat", false)
-        drawLine(0.12300, color.green, "S Angka bulat", false)
+        drawLine(0.12330, color.green, "S Low kemarin (PDL)", false)
+        drawLine(0.12123, color.green, "S S1 harian", false)
     if showPlans
-        box.new(bar_index - 20, 0.12527 + offset, bar_index + 40, 0.12473 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 79%", text_color=color.red, text_size=size.small)
-        drawLine(0.12647, color.red, "SL SELL", true)
-        drawLine(0.12300, color.blue, "TP1 SELL", true)
-        drawLine(0.12059, color.blue, "TP2 SELL", true)
-        box.new(bar_index - 20, 0.12427 + offset, bar_index + 40, 0.12373 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 22%", text_color=color.green, text_size=size.small)
-        drawLine(0.12253, color.red, "SL BUY", true)
-        drawLine(0.12580, color.blue, "TP1 BUY", true)
-        drawLine(0.12710, color.blue, "TP2 BUY", true)
+        box.new(bar_index - 20, 0.12527 + offset, bar_index + 40, 0.12473 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 88%", text_color=color.red, text_size=size.small)
+        drawLine(0.12650, color.red, "SL SELL", true)
+        drawLine(0.12330, color.blue, "TP1 SELL", true)
+        drawLine(0.12123, color.blue, "TP2 SELL", true)
+        box.new(bar_index - 20, 0.12357 + offset, bar_index + 40, 0.12303 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 11%", text_color=color.green, text_size=size.small)
+        drawLine(0.12180, color.red, "SL BUY", true)
+        drawLine(0.12500, color.blue, "TP1 BUY", true)
+        drawLine(0.12637, color.blue, "TP2 BUY", true)
 
 inZone0 = close >= 0.12473 + offset and close <= 0.12527 + offset
 alertcondition(inZone0 and not inZone0[1], "KPX SELL Utama: masuk zona", "ADAUSD masuk zona SELL {{close}} - EA entry")
-inZone1 = close >= 0.12373 + offset and close <= 0.12427 + offset
+inZone1 = close >= 0.12303 + offset and close <= 0.12357 + offset
 alertcondition(inZone1 and not inZone1[1], "KPX BUY Alternatif: masuk zona", "ADAUSD masuk zona BUY {{close}} - EA entry")
 plot(na, "KPX")
