@@ -1,41 +1,41 @@
-📊 MAPPING GBPUSD — Jum, 11 Des 2026, 16.07 WIB
-Harga: 1.29134 | Bias: SIDEWAYS (35%)
+📊 MAPPING GBPUSD — Jum, 11 Des 2026, 17.07 WIB
+Harga: 1.29134 | Bias: SIDEWAYS (34%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal lemah (49%). Pantau zona SELL 1.29147–1.29201, jangan paksa entry.
-💪 Kekuatan 49% (Lemah)
+Sinyal lemah (47%). Pantau zona SELL 1.29147–1.29201, jangan paksa entry.
+💪 Kekuatan 47% (Lemah)
 ✓ trend H1 & harian turun
 ✓ berita cenderung negatif untuk emas
 ✕ Penghambat: momentum beli (RSI H1 57)
-❌ Batal bila candle H1 close di atas 1.29324.
+❌ Batal bila candle H1 close di atas 1.29325.
 
 🎯 Range: SELL 1.29147–1.29201
-💪 Kekuatan sinyal: 49% (Lemah) | RR 1:1.3
-SL 1.29324 | TP1 1.28979 | TP2 1.28577 | s/d 00.07 WIB
+💪 Kekuatan sinyal: 47% (Lemah) | RR 1:1.29
+SL 1.29325 | TP1 1.28979 | TP2 1.28577 | s/d 01.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Range: BUY 1.29004–1.29058
-💪 Kekuatan sinyal: 38% (Lemah) · peluang 49% | RR 1:1.5
-SL 1.28881 | TP1 1.29256 | TP2 1.29500 | s/d 00.07 WIB
+💪 Kekuatan sinyal: 39% (Lemah) · peluang 49% | RR 1:1.5
+SL 1.28880 | TP1 1.29258 | TP2 1.29500 | s/d 01.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (16.22): 1.29134
-+1 jam (17.07): 1.29134
-+4 jam (20.07): 1.29133
-+24 jam (16.07): 1.29146
++15 mnt (17.22): 1.29134
++1 jam (18.07): 1.29134
++4 jam (21.07): 1.29134
++24 jam (17.07): 1.29139
 
 🕒 Jadwal
-16.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
+17.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.07–16.07 NO TRADE: Pasar tutup
+05.07–17.07 NO TRADE: Pasar tutup
 
 🧱 Level: R 1.30285 · R 1.30093 · P 1.29562 · R 1.29500 · R 1.29174 · S 1.29031 · S 1.28979 · S 1.28577 · S 1.28500
-❌ Invalidasi: Candle H1 close di atas 1.29324
-⚠️ Harga spot & candle berbeda 0.00541 — cek sumber data · Agent tanpa data cukup: Clara
+❌ Invalidasi: Candle H1 close di atas 1.29325
+⚠️ Harga spot & candle berbeda 0.00573 — cek sumber data · Agent tanpa data cukup: Clara
 
 — Kantor Pine · GBPUSD · Bukan nasihat keuangan, selalu pakai SL.
