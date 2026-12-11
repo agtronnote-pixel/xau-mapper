@@ -1,104 +1,104 @@
 {
- "dibuat": "2026-12-11T12:07:32.496Z",
- "diperingkat": "2026-12-10T16:07:35.183Z",
+ "dibuat": "2026-12-11T13:07:35.126Z",
+ "diperingkat": "2026-12-11T13:07:35.126Z",
  "metode": "5 teratas menurut volatilitas terealisasi 30 hari (tahunan) dari 12 koin likuid yang umum tersedia di broker MT5, diperbarui sekali sehari (aset lama bertahan selama volatilitasnya ≥ 90% aset ke-5). Ditambah aset yang selalu dipantau: BTCUSD, XMRUSD, GBPUSD, USA100, SNP500.",
  "daftar": [
   {
    "id": "DOTUSD",
    "nama": "Polkadot",
    "kelas": "kripto",
-   "vol30": 102.5,
-   "atr_pct": 9,
+   "vol30": 103.7,
+   "atr_pct": 8.61,
    "tetap": false,
    "live": {
     "provider": "binance",
     "symbol": "DOTUSDT"
    },
-   "harga": 0.547,
+   "harga": 0.553,
    "digit": 5
   },
   {
    "id": "DOGEUSD",
    "nama": "Dogecoin",
    "kelas": "kripto",
-   "vol30": 91.9,
-   "atr_pct": 8.5,
+   "vol30": 92.7,
+   "atr_pct": 8.48,
    "tetap": false,
    "live": {
     "provider": "binance",
     "symbol": "DOGEUSDT"
    },
-   "harga": 0.04736,
+   "harga": 0.04712,
    "digit": 6
   },
   {
    "id": "LTCUSD",
    "nama": "Litecoin",
    "kelas": "kripto",
-   "vol30": 85.7,
-   "atr_pct": 7.51,
+   "vol30": 87.3,
+   "atr_pct": 7.03,
    "tetap": false,
    "live": {
     "provider": "binance",
     "symbol": "LTCUSDT"
    },
-   "harga": 36.43,
+   "harga": 37.27,
    "digit": 3
+  },
+  {
+   "id": "ADAUSD",
+   "nama": "Cardano",
+   "kelas": "kripto",
+   "vol30": 81,
+   "atr_pct": 7.41,
+   "tetap": false,
+   "live": {
+    "provider": "binance",
+    "symbol": "ADAUSDT"
+   },
+   "harga": 0.125,
+   "digit": 5
   },
   {
    "id": "AVAXUSD",
    "nama": "Avalanche",
    "kelas": "kripto",
    "vol30": 81,
-   "atr_pct": 7.36,
+   "atr_pct": 7.22,
    "tetap": false,
    "live": {
     "provider": "binance",
     "symbol": "AVAXUSDT"
    },
-   "harga": 5.642,
+   "harga": 5.646,
    "digit": 4
-  },
-  {
-   "id": "ADAUSD",
-   "nama": "Cardano",
-   "kelas": "kripto",
-   "vol30": 79.9,
-   "atr_pct": 7.3,
-   "tetap": false,
-   "live": {
-    "provider": "binance",
-    "symbol": "ADAUSDT"
-   },
-   "harga": 0.1255,
-   "digit": 5
   },
   {
    "id": "XMRUSD",
    "nama": "Monero",
    "kelas": "kripto",
-   "vol30": 147.7,
-   "atr_pct": 12.46,
+   "vol30": 147.6,
+   "atr_pct": 13.3,
    "tetap": true,
    "live": {
     "provider": "htx",
     "symbol": "xmrusdt"
    },
-   "harga": 330.98,
+   "harga": 329.4,
    "digit": 2
   },
   {
    "id": "BTCUSD",
    "nama": "Bitcoin",
    "kelas": "kripto",
-   "vol30": 84,
-   "atr_pct": 8.56,
+   "vol30": 84.6,
+   "atr_pct": 8.42,
    "tetap": true,
    "live": {
     "provider": "binance",
     "symbol": "BTCUSDT"
    },
-   "harga": 46889.42,
+   "harga": 46691.14,
    "digit": 2
   },
   {
@@ -140,93 +140,93 @@
   {
    "id": "XMRUSD",
    "nama": "Monero",
-   "harga": 337.45,
-   "vol30": 147.7,
-   "atr_pct": 12.46
+   "harga": 329.4,
+   "vol30": 147.6,
+   "atr_pct": 13.3
   },
   {
    "id": "DOTUSD",
    "nama": "Polkadot",
-   "harga": 0.539,
-   "vol30": 102.5,
-   "atr_pct": 9
+   "harga": 0.552,
+   "vol30": 103.7,
+   "atr_pct": 8.61
   },
   {
    "id": "BCHUSD",
    "nama": "Bitcoin Cash",
-   "harga": 182.2,
-   "vol30": 98.3,
-   "atr_pct": 8.96
+   "harga": 182.9,
+   "vol30": 98.4,
+   "atr_pct": 8.46
   },
   {
    "id": "DOGEUSD",
    "nama": "Dogecoin",
-   "harga": 0.04779,
-   "vol30": 91.9,
-   "atr_pct": 8.5
+   "harga": 0.04712,
+   "vol30": 92.7,
+   "atr_pct": 8.48
   },
   {
    "id": "SOLUSD",
    "nama": "Solana",
-   "harga": 59.15,
-   "vol30": 89.3,
-   "atr_pct": 8.61
+   "harga": 57.28,
+   "vol30": 90.6,
+   "atr_pct": 8.85
   },
   {
    "id": "LTCUSD",
    "nama": "Litecoin",
-   "harga": 35.59,
-   "vol30": 85.7,
-   "atr_pct": 7.51
+   "harga": 37.27,
+   "vol30": 87.3,
+   "atr_pct": 7.03
   },
   {
    "id": "BNBUSD",
    "nama": "BNB",
-   "harga": 443.11,
-   "vol30": 85.2,
-   "atr_pct": 7.64
+   "harga": 440.19,
+   "vol30": 85.3,
+   "atr_pct": 7.5
   },
   {
    "id": "BTCUSD",
    "nama": "Bitcoin",
-   "harga": 47384.44,
-   "vol30": 84,
-   "atr_pct": 8.56
-  },
-  {
-   "id": "AVAXUSD",
-   "nama": "Avalanche",
-   "harga": 5.651,
-   "vol30": 81,
-   "atr_pct": 7.36
+   "harga": 46703.95,
+   "vol30": 84.6,
+   "atr_pct": 8.42
   },
   {
    "id": "ADAUSD",
    "nama": "Cardano",
-   "harga": 0.1279,
-   "vol30": 79.9,
-   "atr_pct": 7.3
+   "harga": 0.125,
+   "vol30": 81,
+   "atr_pct": 7.41
+  },
+  {
+   "id": "AVAXUSD",
+   "nama": "Avalanche",
+   "harga": 5.646,
+   "vol30": 81,
+   "atr_pct": 7.22
   },
   {
    "id": "XRPUSD",
    "nama": "XRP",
-   "harga": 0.7961,
-   "vol30": 78.9,
-   "atr_pct": 7.24
+   "harga": 0.7764,
+   "vol30": 79.6,
+   "atr_pct": 7.2
   },
   {
    "id": "ETHUSD",
    "nama": "Ethereum",
-   "harga": 1461.75,
-   "vol30": 77.2,
-   "atr_pct": 8.09
+   "harga": 1451.52,
+   "vol30": 77.5,
+   "atr_pct": 7.78
   },
   {
    "id": "LINKUSD",
    "nama": "Chainlink",
-   "harga": 7.3,
-   "vol30": 72.2,
-   "atr_pct": 7.93
+   "harga": 7.073,
+   "vol30": 73.1,
+   "atr_pct": 7.94
   }
  ],
  "gagal": [],
@@ -234,8 +234,8 @@
   "DOTUSD",
   "DOGEUSD",
   "LTCUSD",
-  "AVAXUSD",
   "ADAUSD",
+  "AVAXUSD",
   "XMRUSD",
   "BTCUSD",
   "GBPUSD",
