@@ -1,38 +1,38 @@
-📊 MAPPING GBPUSD — Jum, 11 Des 2026, 22.07 WIB
+📊 MAPPING GBPUSD — Jum, 11 Des 2026, 23.07 WIB
 Harga: 1.29134 | Bias: BEARISH (53%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 1.29142–1.29206 saat harga menyentuh zona.
-💪 Kekuatan 70% (Kuat) · Peluang TP1 duluan 46% (16 sampel backtest)
+SELL di 1.29141–1.29207 saat harga menyentuh zona.
+💪 Kekuatan 69% (Sedang)
 ✓ trend H1 & harian turun
 ✓ momentum jual (RSI H1 41)
-❌ Batal bila candle H1 close di atas 1.29351.
+❌ Batal bila candle H1 close di atas 1.29356.
 
-🎯 Utama: SELL 1.29142–1.29206
-💪 Kekuatan sinyal: 70% (Kuat) · peluang 46% | RR 1:1.1
-SL 1.29351 | TP1 1.28979 | TP2 1.28577 | s/d 06.07 WIB
+🎯 Utama: SELL 1.29141–1.29207
+💪 Kekuatan sinyal: 69% (Sedang) | RR 1:1.07
+SL 1.29356 | TP1 1.28979 | TP2 1.28577 | s/d 07.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 1.28999–1.29063
-💪 Kekuatan sinyal: 31% (Lemah) · peluang 49% | RR 1:1.5
-SL 1.28854 | TP1 1.29296 | TP2 1.29500 | s/d 06.07 WIB
+🎯 Alternatif: BUY 1.28998–1.29064
+💪 Kekuatan sinyal: 32% (Lemah) · peluang 49% | RR 1:1.5
+SL 1.28849 | TP1 1.29304 | TP2 1.29500 | s/d 07.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (22.22): 1.29135
-+1 jam (23.07): 1.29133
-+4 jam (02.07): 1.29132
-+24 jam (22.07): 1.29173
++15 mnt (23.22): 1.29135
++1 jam (00.07): 1.29133
++4 jam (03.07): 1.29132
++24 jam (23.07): 1.29173
 
 🕒 Jadwal
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
+23.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.07–22.07 NO TRADE: Pasar tutup
+05.07–23.07 NO TRADE: Pasar tutup
 
 🧱 Level: R 1.30285 · R 1.30093 · R 1.29734 · P 1.29562 · R 1.29500 · R 1.29174 · S 1.29031 · S 1.28979 · S 1.28577 · S 1.28500
-❌ Invalidasi: Candle H1 close di atas 1.29351
+❌ Invalidasi: Candle H1 close di atas 1.29356
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · GBPUSD · Bukan nasihat keuangan, selalu pakai SL.
