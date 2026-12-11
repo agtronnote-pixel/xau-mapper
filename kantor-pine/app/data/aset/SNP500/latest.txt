@@ -1,38 +1,37 @@
-📊 MAPPING SNP500 — Sab, 12 Des 2026, 02.07 WIB
-Harga: 7028.75 | Bias: SIDEWAYS (33%)
+📊 MAPPING SNP500 — Sab, 12 Des 2026, 03.07 WIB
+Harga: 7028.75 | Bias: SIDEWAYS (44%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal lemah (43%). Pantau zona SELL 7044.01–7055.99, jangan paksa entry.
-💪 Kekuatan 43% (Lemah) · Peluang TP1 duluan 53% (64 sampel backtest)
+Sinyal sedang (58%). Pantau zona SELL 7043.79–7056.21, jangan paksa entry.
+💪 Kekuatan 58% (Sedang) · Peluang TP1 duluan 47% (71 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ berita cenderung negatif untuk emas
-✕ Penghambat: momentum beli (RSI H1 56)
-❌ Batal bila candle H1 close di atas 7082.93.
+❌ Batal bila candle H1 close di atas 7084.16.
 
-🎯 Range: SELL 7044.01–7055.99
-💪 Kekuatan sinyal: 43% (Lemah) · peluang 53% | RR 1:1.05
-SL 7082.93 | TP1 7015.50 | TP2 6990.50 | s/d 10.07 WIB
+🎯 Range: SELL 7043.79–7056.21
+💪 Kekuatan sinyal: 58% (Sedang) · peluang 47% | RR 1:1.01
+SL 7084.16 | TP1 7015.50 | TP2 6990.50 | s/d 11.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: BUY 7009.51–7021.49
-💪 Kekuatan sinyal: 41% (Lemah) · peluang 53% | RR 1:1.05
-SL 6982.57 | TP1 7050.00 | TP2 7083.25 | s/d 10.07 WIB
+🎯 Range: BUY 7009.29–7021.71
+💪 Kekuatan sinyal: 41% (Lemah) · peluang 53% | RR 1:1.01
+SL 6981.34 | TP1 7050.00 | TP2 7083.25 | s/d 11.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (02.22): 7028.72
-+1 jam (03.07): 7028.71
-+4 jam (06.07): 7028.76
-+24 jam (02.07): 7029.03
++15 mnt (03.22): 7028.64
++1 jam (04.07): 7028.59
++4 jam (07.07): 7028.79
++24 jam (03.07): 7029.79
 
 🕒 Jadwal
-02.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 40%
-05.07–02.07 NO TRADE: Pasar tutup
+03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 40%
+05.07–03.07 NO TRADE: Pasar tutup
 
 🧱 Level: R 7302.00 · R 7273.75 · R 7234.00 · R 7217.00 · R 7196.00 · P 7125.25 · R 7083.25 · R 7050.00 · R 7033.50 · S 7025.00 · S 7015.50 · S 7000.00 · S 6990.50 · S 6948.50
-❌ Invalidasi: Candle H1 close di atas 7082.93
-⚠️ Harga spot & candle berbeda 78.75 — cek sumber data · Agent tanpa data cukup: Clara
+❌ Invalidasi: Candle H1 close di atas 7084.16
+⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · SNP500 · Bukan nasihat keuangan, selalu pakai SL.
