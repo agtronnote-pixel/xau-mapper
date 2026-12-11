@@ -1,38 +1,38 @@
-📊 MAPPING USA100 — Sab, 12 Des 2026, 03.43 WIB
+📊 MAPPING USA100 — Sab, 12 Des 2026, 04.07 WIB
 Harga: 25827.75 | Bias: SIDEWAYS (34%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal lemah (45%). Pantau zona SELL 25847.16–25915.84, jangan paksa entry.
+Sinyal lemah (45%). Pantau zona SELL 25847.03–25915.97, jangan paksa entry.
 💪 Kekuatan 45% (Lemah) · Peluang TP1 duluan 55% (88 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ berita cenderung negatif untuk emas
 ✕ Penghambat: momentum beli (RSI H1 57)
-❌ Batal bila candle H1 close di atas 26070.35.
+❌ Batal bila candle H1 close di atas 26071.09.
 
-🎯 Range: SELL 25847.16–25915.84
-💪 Kekuatan sinyal: 45% (Lemah) · peluang 55% | RR 1:1.29
-SL 26070.35 | TP1 25638.25 | TP2 25524.17 | s/d 11.43 WIB
+🎯 Range: SELL 25847.03–25915.97
+💪 Kekuatan sinyal: 45% (Lemah) · peluang 55% | RR 1:1.28
+SL 26071.09 | TP1 25638.25 | TP2 25524.17 | s/d 12.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: BUY 25690.41–25759.09
+🎯 Range: BUY 25690.28–25759.22
 💪 Kekuatan sinyal: 41% (Lemah) · peluang 55% | RR 1:1.25
-SL 25535.90 | TP1 25961.00 | TP2 26198.75 | s/d 11.43 WIB
+SL 25535.16 | TP1 25961.00 | TP2 26198.75 | s/d 12.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (03.58): 25827.69
-+1 jam (04.43): 25827.11
-+4 jam (07.43): 25825.58
-+24 jam (03.43): 25833.07
++15 mnt (04.22): 25827.69
++1 jam (05.07): 25827.18
++4 jam (08.07): 25825.79
++24 jam (04.07): 25832.56
 
 🕒 Jadwal
-03.43–05.13 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 42%
-05.13–03.43 NO TRADE: Pasar tutup
+04.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 42%
+05.07–04.07 NO TRADE: Pasar tutup
 
 🧱 Level: R 27058.00 · R 26700.67 · R 26520.75 · P 26291.08 · R 26198.75 · R 25961.00 · R 25881.50 · S 25800.00 · S 25724.75 · S 25638.25 · S 25524.17
-❌ Invalidasi: Candle H1 close di atas 26070.35
-⚠️ Harga spot & candle berbeda 506.75 — cek sumber data · Agent tanpa data cukup: Clara
+❌ Invalidasi: Candle H1 close di atas 26071.09
+⚠️ Harga spot & candle berbeda 515.75 — cek sumber data · Agent tanpa data cukup: Clara
 
 — Kantor Pine · USA100 · Bukan nasihat keuangan, selalu pakai SL.

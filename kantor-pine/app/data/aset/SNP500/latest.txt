@@ -1,37 +1,37 @@
-📊 MAPPING SNP500 — Sab, 12 Des 2026, 03.43 WIB
-Harga: 7028.75 | Bias: SIDEWAYS (44%)
+📊 MAPPING SNP500 — Sab, 12 Des 2026, 04.07 WIB
+Harga: 7028.75 | Bias: SIDEWAYS (49%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (57%). Pantau zona SELL 7043.79–7056.21, jangan paksa entry.
-💪 Kekuatan 57% (Sedang) · Peluang TP1 duluan 47% (71 sampel backtest)
+Sinyal sedang (64%). Pantau zona SELL 7043.7–7056.3, jangan paksa entry.
+💪 Kekuatan 64% (Sedang) · Peluang TP1 duluan 39% (64 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ berita cenderung negatif untuk emas
-❌ Batal bila candle H1 close di atas 7084.16.
+❌ Batal bila candle H1 close di atas 7084.63.
 
-🎯 Range: SELL 7043.79–7056.21
-💪 Kekuatan sinyal: 57% (Sedang) · peluang 47% | RR 1:1.01
-SL 7084.16 | TP1 7015.50 | TP2 6990.50 | s/d 11.43 WIB
+🎯 Range: SELL 7043.70–7056.30
+💪 Kekuatan sinyal: 64% (Sedang) · peluang 39% | RR 1:1.44
+SL 7084.63 | TP1 7000.00 | TP2 6948.50 | s/d 12.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: BUY 7009.29–7021.71
-💪 Kekuatan sinyal: 41% (Lemah) · peluang 53% | RR 1:1.01
-SL 6981.34 | TP1 7050.00 | TP2 7083.25 | s/d 11.43 WIB
+🎯 Range: BUY 7009.20–7021.80
+💪 Kekuatan sinyal: 40% (Lemah) · peluang 53% | RR 1:1.96
+SL 6980.87 | TP1 7083.25 | TP2 7125.25 | s/d 12.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (03.58): 7028.64
-+1 jam (04.43): 7028.59
-+4 jam (07.43): 7028.78
-+24 jam (03.43): 7029.75
++15 mnt (04.22): 7028.62
++1 jam (05.07): 7028.56
++4 jam (08.07): 7028.79
++24 jam (04.07): 7029.94
 
 🕒 Jadwal
-03.43–05.13 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 40%
-05.13–03.43 NO TRADE: Pasar tutup
+04.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 40%
+05.07–04.07 NO TRADE: Pasar tutup
 
 🧱 Level: R 7302.00 · R 7273.75 · R 7234.00 · R 7217.00 · R 7196.00 · P 7125.25 · R 7083.25 · R 7050.00 · R 7033.50 · S 7025.00 · S 7015.50 · S 7000.00 · S 6990.50 · S 6948.50
-❌ Invalidasi: Candle H1 close di atas 7084.16
+❌ Invalidasi: Candle H1 close di atas 7084.63
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · SNP500 · Bukan nasihat keuangan, selalu pakai SL.
