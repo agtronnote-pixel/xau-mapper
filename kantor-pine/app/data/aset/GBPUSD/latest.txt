@@ -1,5 +1,5 @@
 📊 MAPPING GBPUSD — Sen, 14 Des 2026, 05.00 WIB
-Harga: 1.29134 | Bias: SIDEWAYS (34%)
+Harga: 1.29134 | Bias: SIDEWAYS (33%)
 
 ➡️ KEPUTUSAN: TUNGGU
 Pasar buka Senin, 14 Des, 05.00 WIB. Sinyal lemah (47%). Pantau zona BUY 1.29006–1.29056, jangan paksa entry.
@@ -20,7 +20,7 @@ Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Range: SELL 1.29149–1.29199
-💪 Kekuatan sinyal: 42% (Lemah) | RR 1:1.03
+💪 Kekuatan sinyal: 41% (Lemah) | RR 1:1.03
 SL 1.29313 | TP1 1.29031 | TP2 1.28879 | s/d 13.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
@@ -42,6 +42,6 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 
 🧱 Level: R 1.30080 · R 1.29734 · R 1.29633 · R 1.29500 · P 1.29306 · R 1.29174 · S 1.29031 · S 1.28979 · S 1.28879 · S 1.28500
 ❌ Invalidasi: Candle H1 close di bawah 1.28892
-⚠️ Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Clara
+⚠️ Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Kabar, Clara
 
 — Kantor Pine · GBPUSD · Bukan nasihat keuangan, selalu pakai SL.

@@ -29,7 +29,7 @@ if barstate.islast and not drawn
         drawLine(1.28892, color.red, "SL BUY", true)
         drawLine(1.29174, color.blue, "TP1 BUY", true)
         drawLine(1.29306, color.blue, "TP2 BUY", true)
-        box.new(bar_index - 20, 1.29199 + offset, bar_index + 40, 1.29149 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Range 42%", text_color=color.red, text_size=size.small)
+        box.new(bar_index - 20, 1.29199 + offset, bar_index + 40, 1.29149 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Range 41%", text_color=color.red, text_size=size.small)
         drawLine(1.29313, color.red, "SL SELL", true)
         drawLine(1.29031, color.blue, "TP1 SELL", true)
         drawLine(1.28879, color.blue, "TP2 SELL", true)
