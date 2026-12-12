@@ -1,36 +1,36 @@
-📊 MAPPING XMRUSD — Sab, 12 Des 2026, 17.08 WIB
-Harga: 337.10 | Bias: BEARISH (40%)
+📊 MAPPING XMRUSD — Sab, 12 Des 2026, 17.58 WIB
+Harga: 336.54 | Bias: BEARISH (41%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 339.59–342.4 saat harga menyentuh zona.
+SELL di 339.59–342.39 saat harga menyentuh zona.
 💪 Kekuatan 60% (Sedang) · Peluang TP1 duluan 54% (125 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ berita cenderung negatif untuk emas
-❌ Batal bila candle H1 close di atas 348.72.
+❌ Batal bila candle H1 close di atas 348.7.
 
-🎯 Utama: SELL 339.59–342.40
+🎯 Utama: SELL 339.59–342.39
 💪 Kekuatan sinyal: 60% (Sedang) · peluang 54% | RR 1:1.04
-SL 348.72 | TP1 332.97 | TP2 322.23 | s/d 01.08 WIB
+SL 348.70 | TP1 332.97 | TP2 322.23 | s/d 01.58 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 331.57–334.38
+🎯 Alternatif: BUY 331.57–334.37
 💪 Kekuatan sinyal: 39% (Lemah) · peluang 49% | RR 1:1.04
-SL 325.25 | TP1 340.99 | TP2 346.06 | s/d 01.08 WIB
+SL 325.26 | TP1 340.99 | TP2 346.06 | s/d 01.58 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (17.23): 337.11
-+1 jam (18.08): 337.06
-+4 jam (21.08): 337.05
-+24 jam (17.08): 335.96
++15 mnt (18.13): 336.55
++1 jam (18.58): 336.50
++4 jam (21.58): 336.49
++24 jam (17.58): 335.36
 
 🕒 Jadwal
-17.08–17.08 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 44%
+17.58–17.58 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 44%
 
 🧱 Level: R 353.43 · R 346.06 · R 340.99 · P 336.27 · S 332.97 · S 329.56 · S 322.23 · S 319.17
-❌ Invalidasi: Candle H1 close di atas 348.72
+❌ Invalidasi: Candle H1 close di atas 348.7
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · XMRUSD · Bukan nasihat keuangan, selalu pakai SL.
