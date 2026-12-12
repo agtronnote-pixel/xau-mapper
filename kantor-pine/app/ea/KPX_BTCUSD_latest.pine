@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping BTCUSD 202612122007", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (BTCUSD) dari mapping 2026-12-12T13:07:43.052Z (harga 47776.11).
+indicator("KPX Mapping BTCUSD 202612122107", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (BTCUSD) dari mapping 2026-12-12T14:07:41.577Z (harga 47921.63).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -14,29 +14,30 @@ var bool drawn = false
 if barstate.islast and not drawn
     drawn := true
     if showLevels
+        drawLine(48250.00, color.red, "R Angka bulat", false)
         drawLine(48000.00, color.red, "R Angka bulat", false)
-        drawLine(47857.14, color.red, "R Swing high H1", false)
-        drawLine(47744.34, color.green, "S R1 harian", false)
+        drawLine(47857.14, color.green, "S Swing high H1", false)
+        drawLine(47719.62, color.green, "S R1 harian", false)
         drawLine(47646.74, color.green, "S Swing high H1", false)
+        drawLine(47555.08, color.green, "S Swing low H1", false)
         drawLine(47441.16, color.green, "S High kemarin (PDH)", false)
         drawLine(47066.84, color.green, "S Swing high H1", false)
-        drawLine(46696.79, color.gray, "P Pivot harian", false)
+        drawLine(46684.42, color.gray, "P Pivot harian", false)
         drawLine(46407.29, color.green, "S Swing low H1", false)
-        drawLine(46211.53, color.green, "S Swing low H1", false)
-        drawLine(45952.41, color.green, "S S1 harian", false)
+        drawLine(45927.69, color.green, "S S1 harian", false)
         drawLine(45649.23, color.green, "S Low kemarin (PDL)", false)
     if showPlans
-        box.new(bar_index - 20, 47700.01 + offset, bar_index + 40, 47593.47 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 72%", text_color=color.green, text_size=size.small)
-        drawLine(47353.77, color.red, "SL BUY", true)
-        drawLine(48000.00, color.blue, "TP1 BUY", true)
-        drawLine(48525.65, color.blue, "TP2 BUY", true)
-        box.new(bar_index - 20, 47910.41 + offset, bar_index + 40, 47803.87 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 29%", text_color=color.red, text_size=size.small)
-        drawLine(48150.11, color.red, "SL SELL", true)
-        drawLine(47441.16, color.blue, "TP1 SELL", true)
-        drawLine(47066.84, color.blue, "TP2 SELL", true)
+        box.new(bar_index - 20, 47911.02 + offset, bar_index + 40, 47803.26 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 80%", text_color=color.green, text_size=size.small)
+        drawLine(47560.81, color.red, "SL BUY", true)
+        drawLine(48250.00, color.blue, "TP1 BUY", true)
+        drawLine(48746.13, color.blue, "TP2 BUY", true)
+        box.new(bar_index - 20, 48053.88 + offset, bar_index + 40, 47946.12 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 21%", text_color=color.red, text_size=size.small)
+        drawLine(48296.33, color.red, "SL SELL", true)
+        drawLine(47646.74, color.blue, "TP1 SELL", true)
+        drawLine(47441.16, color.blue, "TP2 SELL", true)
 
-inZone0 = close >= 47593.47 + offset and close <= 47700.01 + offset
+inZone0 = close >= 47803.26 + offset and close <= 47911.02 + offset
 alertcondition(inZone0 and not inZone0[1], "KPX BUY Utama: masuk zona", "BTCUSD masuk zona BUY {{close}} - EA entry")
-inZone1 = close >= 47803.87 + offset and close <= 47910.41 + offset
+inZone1 = close >= 47946.12 + offset and close <= 48053.88 + offset
 alertcondition(inZone1 and not inZone1[1], "KPX SELL Alternatif: masuk zona", "BTCUSD masuk zona SELL {{close}} - EA entry")
 plot(na, "KPX")
