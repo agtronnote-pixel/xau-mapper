@@ -1,9 +1,9 @@
 📊 MAPPING SNP500 — Sen, 14 Des 2026, 06.00 WIB
-Harga: 7028.75 | Bias: SIDEWAYS (33%)
+Harga: 7028.75 | Bias: SIDEWAYS (38%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Pasar buka Senin, 14 Des, 06.00 WIB. Sinyal lemah (48%). Pantau zona SELL 7043.58–7056.43, jangan paksa entry.
-💪 Kekuatan 48% (Lemah) · Peluang TP1 duluan 53% (64 sampel backtest)
+Pasar buka Senin, 14 Des, 06.00 WIB. Sinyal sedang (54%). Pantau zona SELL 7043.58–7056.43, jangan paksa entry.
+💪 Kekuatan 54% (Sedang) · Peluang TP1 duluan 47% (71 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ berita cenderung negatif untuk emas
 ❌ Batal bila candle H1 close di atas 7085.34.
@@ -14,22 +14,22 @@ Pasar buka Senin, 14 Des, 06.00 WIB. Sinyal lemah (48%). Pantau zona SELL 7043.5
 • Gap turun — Harga buka di bawah 7012.69: Jangan kejar. Bila harga kembali naik di atas 7012.69 di sesi Asia → peluang BUY menutup gap ke 7028.75. Bila bertahan di bawah → tunggu pullback ke harga pembukaan untuk SELL.
 
 🎯 Range: SELL 7043.58–7056.43
-💪 Kekuatan sinyal: 48% (Lemah) · peluang 53% | RR 1:1.24
-SL 7085.34 | TP1 7006.25 | TP2 6944.00 | s/d 14.00 WIB
+💪 Kekuatan sinyal: 54% (Sedang) · peluang 47% | RR 1:1.42
+SL 7085.34 | TP1 7000.00 | TP2 6944.00 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Range: BUY 7009.08–7021.93
-💪 Kekuatan sinyal: 43% (Lemah) · peluang 53% | RR 1:1.47
-SL 6980.17 | TP1 7067.50 | TP2 7128.75 | s/d 14.00 WIB
+💪 Kekuatan sinyal: 38% (Lemah) · peluang 47% | RR 1:1.33
+SL 6980.17 | TP1 7062.67 | TP2 7083.25 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.15): 7028.66
-+1 jam (07.00): 7028.61
-+4 jam (10.00): 7028.78
-+24 jam (06.00): 7029.61
++15 mnt (06.15): 7028.62
++1 jam (07.00): 7028.57
++4 jam (10.00): 7028.79
++24 jam (06.00): 7029.91
 
 🕒 Jadwal
 06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
@@ -40,7 +40,7 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 00.00–05.00 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 40%
 05.00–06.00 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
 
-🧱 Level: R 7273.75 · R 7234.00 · R 7196.00 · R 7144.50 · R 7128.75 · R 7083.25 · P 7067.50 · R 7050.00 · R 7031.75 · S 7015.50 · S 7006.25 · S 6990.50
+🧱 Level: R 7273.75 · R 7234.00 · R 7196.00 · R 7128.75 · R 7083.25 · P 7062.67 · R 7050.00 · R 7031.75 · S 7015.50 · S 7000.00 · S 6990.50
 ❌ Invalidasi: Candle H1 close di atas 7085.34
 ⚠️ Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Clara
 

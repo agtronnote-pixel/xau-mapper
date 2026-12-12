@@ -1,12 +1,12 @@
 📊 MAPPING USA100 — Sen, 14 Des 2026, 06.00 WIB
-Harga: 25827.75 | Bias: SIDEWAYS (25%)
+Harga: 25827.75 | Bias: SIDEWAYS (26%)
 
 ➡️ KEPUTUSAN: TUNGGU
 Pasar buka Senin, 14 Des, 06.00 WIB. Sinyal lemah (40%). Pantau zona BUY 25690.45–25759.05, jangan paksa entry.
 💪 Kekuatan 40% (Lemah) · Peluang TP1 duluan 55% (88 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ berita cenderung negatif untuk emas
-✕ Penghambat: momentum beli (RSI H1 57)
+✕ Penghambat: momentum beli (RSI H1 56)
 ❌ Batal bila candle H1 close di bawah 25536.12.
 
 🔔 Gap pembukaan (tutup 25827.75)
@@ -16,21 +16,21 @@ Pasar buka Senin, 14 Des, 06.00 WIB. Sinyal lemah (40%). Pantau zona BUY 25690.4
 
 🎯 Range: BUY 25690.45–25759.05
 💪 Kekuatan sinyal: 40% (Lemah) · peluang 55% | RR 1:1.25
-SL 25536.12 | TP1 25961.00 | TP2 26169.00 | s/d 14.00 WIB
+SL 25536.12 | TP1 25961.00 | TP2 26160.50 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Range: SELL 25865.70–25934.30
-💪 Kekuatan sinyal: 37% (Lemah) · peluang 45% | RR 1:1.39
+💪 Kekuatan sinyal: 38% (Lemah) · peluang 45% | RR 1:1.39
 SL 26088.63 | TP1 25638.25 | TP2 25334.11 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.15): 25827.70
-+1 jam (07.00): 25827.30
-+4 jam (10.00): 25826.22
-+24 jam (06.00): 25831.51
++15 mnt (06.15): 25827.69
++1 jam (07.00): 25827.13
++4 jam (10.00): 25825.64
++24 jam (06.00): 25832.92
 
 🕒 Jadwal
 06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
@@ -41,8 +41,8 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 00.00–05.00 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 42%
 05.00–06.00 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
 
-🧱 Level: R 27030.75 · R 26699.75 · R 26520.75 · P 26169.00 · R 25961.00 · R 25900.00 · S 25817.25 · S 25724.75 · S 25638.25
+🧱 Level: R 27030.75 · R 26682.75 · R 26520.75 · P 26160.50 · R 25961.00 · R 25900.00 · S 25800.25 · S 25724.75 · S 25638.25
 ❌ Invalidasi: Candle H1 close di bawah 25536.12
-⚠️ Harga spot & candle berbeda 520.25 — cek sumber data · Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Clara
+⚠️ Harga spot & candle berbeda 494.75 — cek sumber data · Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Clara
 
 — Kantor Pine · USA100 · Bukan nasihat keuangan, selalu pakai SL.

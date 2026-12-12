@@ -5,12 +5,12 @@
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: SIDEWAYS - Keyakinan 33%
-   Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 14 Des, 06.00 WIB dari harga penutupan 7028.75. SNP500 bergerak dalam range (1/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Range di 7043.5
-   Rencana 0: SELL 7043.58-7056.43 SL 7085.34 TP1 7006.25 TP2 6944.00 - Kekuatan sinyal 48% (Lemah)
+/* Bias: SIDEWAYS - Keyakinan 38%
+   Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 14 Des, 06.00 WIB dari harga penutupan 7028.75. SNP500 bergerak dalam range (2/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Range di 7043.5
+   Rencana 0: SELL 7043.58-7056.43 SL 7085.34 TP1 7000.00 TP2 6944.00 - Kekuatan sinyal 54% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: BUY 7009.08-7021.93 SL 6980.17 TP1 7067.50 TP2 7128.75 - Kekuatan sinyal 43% (Lemah)
+   Rencana 1: BUY 7009.08-7021.93 SL 6980.17 TP1 7062.67 TP2 7083.25 - Kekuatan sinyal 38% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
    Invalidasi: Candle H1 close di atas 7085.34
@@ -51,14 +51,14 @@ int      P_TYPE[] = {1, 0};   // 0=BUY 1=SELL
 double   P_ELO[]  = {7043.58, 7009.08};
 double   P_EHI[]  = {7056.43, 7021.93};
 double   P_SL[]   = {7085.34, 6980.17};
-double   P_TP1[]  = {7006.25, 7067.50};
-double   P_TP2[]  = {6944.00, 7128.75};
+double   P_TP1[]  = {7000.00, 7062.67};
+double   P_TP2[]  = {6944.00, 7083.25};
 datetime P_EXP[]  = {D'2026.12.14 07:00:00', D'2026.12.14 07:00:00'};
 string   P_NAME[] = {"SELL Range", "BUY Range"};
-int      P_STR[]  = {48, 43};   // kekuatan sinyal %
-int      P_PEL[]  = {53, 53};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
+int      P_STR[]  = {54, 38};   // kekuatan sinyal %
+int      P_PEL[]  = {47, 47};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.12.11 22:00:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 7083.25;
+double   REF_PRICE  = 7068.75;
 double   OFFSET_MAX = 70.29;
 datetime NT_START[] = {D'2026.12.13 23:00:00', D'2026.12.14 22:00:00'};
 datetime NT_END[]   = {D'2026.12.14 00:00:00', D'2026.12.14 23:00:00'};
