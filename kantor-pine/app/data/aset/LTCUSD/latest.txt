@@ -1,38 +1,36 @@
-📊 MAPPING LTCUSD — Sab, 12 Des 2026, 14.07 WIB
-Harga: 38.590 | Bias: SIDEWAYS (38%)
+📊 MAPPING LTCUSD — Sab, 12 Des 2026, 15.07 WIB
+Harga: 38.310 | Bias: SIDEWAYS (40%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (53%). Pantau zona BUY 38.283–38.583, jangan paksa entry.
+Sinyal sedang (53%). Pantau zona SELL 38.656–38.924, jangan paksa entry.
 💪 Kekuatan 53% (Sedang) · Peluang TP1 duluan 56% (35 sampel backtest)
 ✓ struktur lower high/lower low
 ✓ berita cenderung negatif untuk emas
-✕ Penghambat: trend belum jelas
-✕ Penghambat: momentum beli (RSI H1 57)
-❌ Batal bila candle H1 close di bawah 37.61.
+❌ Batal bila candle H1 close di atas 39.527.
 
-🎯 Range: BUY 38.283–38.583
-💪 Kekuatan sinyal: 53% (Sedang) · peluang 56% | RR 1:1.5
-SL 37.610 | TP1 39.668 | TP2 40.700 | s/d 22.07 WIB
+🎯 Range: SELL 38.656–38.924
+💪 Kekuatan sinyal: 53% (Sedang) · peluang 56% | RR 1:1.02
+SL 39.527 | TP1 38.040 | TP2 37.120 | s/d 23.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: SELL 38.640–38.940
-💪 Kekuatan sinyal: 49% (Lemah) · peluang 35% | RR 1:1.26
-SL 39.613 | TP1 37.750 | TP2 37.120 | s/d 22.07 WIB
+🎯 Range: BUY 37.906–38.174
+💪 Kekuatan sinyal: 45% (Lemah) · peluang 35% | RR 1:1.02
+SL 37.303 | TP1 38.790 | TP2 40.700 | s/d 23.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (14.22): 38.587
-+1 jam (15.07): 38.587
-+4 jam (18.07): 38.579
-+24 jam (14.07): 38.526
++15 mnt (15.22): 38.305
++1 jam (16.07): 38.306
++4 jam (19.07): 38.293
++24 jam (15.07): 38.211
 
 🕒 Jadwal
-14.07–14.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 47%
+15.07–15.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 47%
 
-🧱 Level: R 40.987 · R 40.700 · R 38.790 · P 38.433 · S 38.040 · S 37.750 · S 37.120 · S 36.600 · S 36.370 · S 36.167 · S 35.880
-❌ Invalidasi: Candle H1 close di bawah 37.61
+🧱 Level: R 40.987 · R 40.700 · R 38.790 · P 38.433 · S 38.250 · S 38.040 · S 37.750 · S 37.120 · S 36.600 · S 36.370 · S 36.167 · S 35.880
+❌ Invalidasi: Candle H1 close di atas 39.527
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · LTCUSD · Bukan nasihat keuangan, selalu pakai SL.
