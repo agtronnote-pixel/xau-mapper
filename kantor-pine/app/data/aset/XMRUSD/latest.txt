@@ -1,36 +1,37 @@
-📊 MAPPING XMRUSD — Sab, 12 Des 2026, 22.08 WIB
-Harga: 336.73 | Bias: BEARISH (47%)
+📊 MAPPING XMRUSD — Sab, 12 Des 2026, 23.07 WIB
+Harga: 338.74 | Bias: BEARISH (44%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 339.64–342.34 saat harga menyentuh zona.
-💪 Kekuatan 67% (Sedang) · Peluang TP1 duluan 54% (130 sampel backtest)
+SELL di 339.56–342.42 saat harga menyentuh zona.
+💪 Kekuatan 60% (Sedang) · Peluang TP1 duluan 54% (130 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ struktur lower high/lower low
-❌ Batal bila candle H1 close di atas 348.42.
+✕ Penghambat: momentum beli (RSI H1 53)
+❌ Batal bila candle H1 close di atas 348.84.
 
-🎯 Utama: SELL 339.64–342.34
-💪 Kekuatan sinyal: 67% (Sedang) · peluang 54% | RR 1:1.08
-SL 348.42 | TP1 332.97 | TP2 327.53 | s/d 06.08 WIB
+🎯 Utama: SELL 339.56–342.42
+💪 Kekuatan sinyal: 60% (Sedang) · peluang 54% | RR 1:1.02
+SL 348.84 | TP1 332.97 | TP2 327.53 | s/d 07.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 331.62–334.32
-💪 Kekuatan sinyal: 32% (Lemah) · peluang 50% | RR 1:1.08
-SL 325.54 | TP1 340.99 | TP2 346.06 | s/d 06.08 WIB
+🎯 Alternatif: BUY 334.84–337.70
+💪 Kekuatan sinyal: 39% (Lemah) · peluang 50% | RR 1:1.25
+SL 328.42 | TP1 346.06 | TP2 353.43 | s/d 07.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (22.23): 336.76
-+1 jam (23.08): 336.71
-+4 jam (02.08): 336.77
-+24 jam (22.08): 335.14
++15 mnt (23.22): 338.76
++1 jam (00.07): 338.73
++4 jam (03.07): 338.77
++24 jam (23.07): 337.59
 
 🕒 Jadwal
-22.08–22.08 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 44%
+23.07–23.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 44%
 
 🧱 Level: R 353.43 · R 346.06 · R 340.99 · P 336.27 · S 332.97 · S 329.56 · S 327.53 · S 322.23 · S 319.17
-❌ Invalidasi: Candle H1 close di atas 348.42
+❌ Invalidasi: Candle H1 close di atas 348.84
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · XMRUSD · Bukan nasihat keuangan, selalu pakai SL.
