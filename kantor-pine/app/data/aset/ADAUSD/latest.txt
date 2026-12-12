@@ -1,38 +1,37 @@
-📊 MAPPING ADAUSD — Sab, 12 Des 2026, 12.07 WIB
-Harga: 0.12650 | Bias: SIDEWAYS (38%)
+📊 MAPPING ADAUSD — Sab, 12 Des 2026, 13.07 WIB
+Harga: 0.12570 | Bias: BEARISH (40%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sistem belum punya keunggulan teruji di ADAUSD (uji backtest -0.21R per trade). Pakai sebagai peta level saja — zona BUY 0.12566–0.12614.
-💪 Kekuatan 52% (Sedang) · Peluang TP1 duluan 44% (17 sampel backtest)
+Sistem belum punya keunggulan teruji di ADAUSD (uji backtest -0.21R per trade). Pakai sebagai peta level saja — zona SELL 0.12639–0.12681.
+💪 Kekuatan 53% (Sedang) · Peluang TP1 duluan 44% (17 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ berita cenderung negatif untuk emas
-✕ Penghambat: momentum beli (RSI H1 56)
-✕ Penghambat: struktur range
-❌ Batal bila candle H1 close di bawah 0.12457.
+✕ Penghambat: struktur higher high/higher low
+❌ Batal bila candle H1 close di atas 0.12777.
 
-🎯 Range: BUY 0.12566–0.12614
-💪 Kekuatan sinyal: 52% (Sedang) · peluang 44% | RR 1:1.58
-SL 0.12457 | TP1 0.12800 | TP2 0.12989 | s/d 20.07 WIB
+🎯 Utama: SELL 0.12639–0.12681
+💪 Kekuatan sinyal: 53% (Sedang) · peluang 44% | RR 1:1.56
+SL 0.12777 | TP1 0.12477 | TP2 0.12293 | s/d 21.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: SELL 0.12699–0.12747
-💪 Kekuatan sinyal: 49% (Lemah) · peluang 52% | RR 1:1
-SL 0.12856 | TP1 0.12590 | TP2 0.12477 | s/d 20.07 WIB
+🎯 Alternatif: BUY 0.12456–0.12498
+💪 Kekuatan sinyal: 50% (Sedang) · peluang 44% | RR 1:1.56
+SL 0.12360 | TP1 0.12660 | TP2 0.12723 | s/d 21.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (12.22): 0.12649
-+1 jam (13.07): 0.12650
-+4 jam (16.07): 0.12649
-+24 jam (12.07): 0.12645
++15 mnt (13.22): 0.12569
++1 jam (14.07): 0.12570
++4 jam (17.07): 0.12568
++24 jam (13.07): 0.12563
 
 🕒 Jadwal
-12.07–12.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 47%
+13.07–13.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 47%
 
-🧱 Level: R 0.12800 · R 0.12723 · R 0.12660 · S 0.12590 · P 0.12477 · S 0.12293 · S 0.12230
-❌ Invalidasi: Candle H1 close di bawah 0.12457
+🧱 Level: R 0.12723 · R 0.12660 · R 0.12590 · P 0.12477 · S 0.12450 · S 0.12293 · S 0.12230
+❌ Invalidasi: Candle H1 close di atas 0.12777
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · ADAUSD · Bukan nasihat keuangan, selalu pakai SL.

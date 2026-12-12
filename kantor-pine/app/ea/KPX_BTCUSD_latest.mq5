@@ -1,35 +1,35 @@
 //+------------------------------------------------------------------+
-//| KPX_BTCUSD_202612121207.mq5                                      |
+//| KPX_BTCUSD_202612121307.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 12 Des 2026, 12.07 WIB - BTCUSD 47642.05                |
+//| Mapping: 12 Des 2026, 13.07 WIB - BTCUSD 47485.71                |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: SIDEWAYS - Keyakinan 41%
-   Ringkasan: BTCUSD bergerak dalam range (2/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Range di 47355.83-47526.49 (kekuatan sinyal 54% - Sedang).
-   Rencana 0: BUY 47355.83-47526.49 SL 46971.84 TP1 48000.00 TP2 48849.12 - Kekuatan sinyal 54% (Sedang)
+/* Bias: SIDEWAYS - Keyakinan 36%
+   Ringkasan: BTCUSD bergerak dalam range (1/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Range di 47180.87-47319.13 (kekuatan sinyal 53% - Sedang).
+   Rencana 0: BUY 47180.87-47319.13 SL 46869.77 TP1 47646.74 TP2 48390.69 - Kekuatan sinyal 53% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: SELL 47659.01-47829.67 SL 48213.66 TP1 47141.31 TP2 46696.79 - Kekuatan sinyal 46% (Lemah)
+   Rencana 1: SELL 47577.61-47715.87 SL 48026.97 TP1 47250.00 TP2 46696.79 - Kekuatan sinyal 46% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di bawah 46971.84
+   Invalidasi: Candle H1 close di bawah 46869.77
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping BTCUSD 202612121207"
+#property description "Eksekusi otomatis mapping BTCUSD 202612121307"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
 input double InpRiskPercent   = 0.5;   // Risiko per transaksi (% balance), 0 = lot tetap
 input double InpFixedLot      = 0.01;  // Lot tetap (dipakai bila risiko = 0)
 input double InpMaxRiskMult   = 2.0;   // Tolak entry bila lot minimum berisiko > N x risiko yang diatur (modal terlalu kecil)
-input double InpMaxSpread     = 71.46;  // Spread maksimal (harga)
+input double InpMaxSpread     = 71.23;  // Spread maksimal (harga)
 input bool   InpOnePosition   = true;  // Hanya 1 posisi terbuka sekaligus
 input group "Entry"
 input bool   InpConfirmCandle = false; // Tunggu candle konfirmasi di zona (false = entry saat harga menyentuh zona, sama dengan backtest)
 input ENUM_TIMEFRAMES InpConfirmTF = PERIOD_M15; // Timeframe candle konfirmasi
-input double InpZoneTolerance = 42.67;  // Toleransi di luar zona entry (harga)
+input double InpZoneTolerance = 34.57;  // Toleransi di luar zona entry (harga)
 input bool   InpAutoOffset    = true;  // Hitung selisih harga broker vs mapping otomatis
 input double InpPriceOffset   = 0.00;  // Selisih manual (dipakai bila otomatis mati/gagal)
 input bool   InpSemuaSinyal   = false; // true = jalankan SEMUA rencana: abaikan filter kekuatan, peluang, keunggulan aset & batas risiko lot (untuk akun demo)
@@ -38,7 +38,7 @@ input int    InpMinStrength   = 55;    // Kekuatan sinyal minimal (%) untuk entr
 input group "Manajemen posisi"
 input double InpPartialPct    = 50;    // % lot ditutup saat TP1
 input bool   InpMoveToBE      = true;  // Geser SL ke entry setelah TP1
-input double InpBEBuffer      = 8.53;  // Buffer break-even (harga)
+input double InpBEBuffer      = 6.91;  // Buffer break-even (harga)
 input bool   InpCloseAtEnd    = false; // Tutup semua posisi saat mapping berakhir
 input group "Keamanan"
 input bool   InpAllowReal     = false; // Izinkan trading di akun RIIL (default: hanya akun demo)
@@ -48,22 +48,22 @@ input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
 int      P_TYPE[] = {0, 1};   // 0=BUY 1=SELL
-double   P_ELO[]  = {47355.83, 47659.01};
-double   P_EHI[]  = {47526.49, 47829.67};
-double   P_SL[]   = {46971.84, 48213.66};
-double   P_TP1[]  = {48000.00, 47141.31};
-double   P_TP2[]  = {48849.12, 46696.79};
-datetime P_EXP[]  = {D'2026.12.12 13:07:00', D'2026.12.12 13:07:00'};
+double   P_ELO[]  = {47180.87, 47577.61};
+double   P_EHI[]  = {47319.13, 47715.87};
+double   P_SL[]   = {46869.77, 48026.97};
+double   P_TP1[]  = {47646.74, 47250.00};
+double   P_TP2[]  = {48390.69, 46696.79};
+datetime P_EXP[]  = {D'2026.12.12 14:07:00', D'2026.12.12 14:07:00'};
 string   P_NAME[] = {"BUY Range", "SELL Range"};
-int      P_STR[]  = {54, 46};   // kekuatan sinyal %
+int      P_STR[]  = {53, 46};   // kekuatan sinyal %
 int      P_PEL[]  = {43, 46};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.12 05:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 47634.56;
-double   OFFSET_MAX = 476.42;
+datetime REF_TIME   = D'2026.12.12 06:07:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 47511.81;
+double   OFFSET_MAX = 474.86;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.12 05:07:00';
-datetime MAP_END    = D'2026.12.13 05:07:00';
+datetime MAP_START  = D'2026.12.12 06:07:00';
+datetime MAP_END    = D'2026.12.13 06:07:00';
 
 CTrade   trade;
 string   GVP;
