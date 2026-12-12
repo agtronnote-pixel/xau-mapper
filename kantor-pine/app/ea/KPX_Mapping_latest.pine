@@ -14,29 +14,30 @@ var bool drawn = false
 if barstate.islast and not drawn
     drawn := true
     if showLevels
-        drawLine(3859.49, color.red, "R Swing high H1", false)
-        drawLine(3836.29, color.red, "R Swing high H1", false)
-        drawLine(3804.29, color.red, "R Swing high H1", false)
-        drawLine(3768.04, color.red, "R R1 harian", false)
-        drawLine(3754.99, color.red, "R Swing low H1", false)
-        drawLine(3741.39, color.red, "R High kemarin (PDH)", false)
+        drawLine(3859.78, color.red, "R Swing high H1", false)
+        drawLine(3836.58, color.red, "R Swing high H1", false)
+        drawLine(3804.58, color.red, "R Swing high H1", false)
+        drawLine(3768.13, color.red, "R R1 harian", false)
+        drawLine(3755.28, color.red, "R Swing low H1", false)
+        drawLine(3750.00, color.red, "R Angka bulat", false)
+        drawLine(3741.68, color.red, "R High kemarin (PDH)", false)
         drawLine(3725.00, color.green, "S Angka bulat", false)
-        drawLine(3704.31, color.gray, "P Pivot harian", false)
-        drawLine(3682.59, color.green, "S Swing low H1", false)
-        drawLine(3667.24, color.green, "S S1 harian", false)
-        drawLine(3640.59, color.green, "S Low kemarin (PDL)", false)
+        drawLine(3704.51, color.gray, "P Pivot harian", false)
+        drawLine(3682.88, color.green, "S Swing low H1", false)
+        drawLine(3667.33, color.green, "S S1 harian", false)
+        drawLine(3640.88, color.green, "S Low kemarin (PDL)", false)
     if showPlans
-        box.new(bar_index - 20, 3745.42 + offset, bar_index + 40, 3737.36 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Range 47%", text_color=color.red, text_size=size.small)
-        drawLine(3763.57, color.red, "SL SELL", true)
-        drawLine(3704.31, color.blue, "TP1 SELL", true)
-        drawLine(3682.59, color.blue, "TP2 SELL", true)
-        box.new(bar_index - 20, 3729.03 + offset, bar_index + 40, 3720.97 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Range 46%", text_color=color.green, text_size=size.small)
-        drawLine(3702.82, color.red, "SL BUY", true)
-        drawLine(3754.99, color.blue, "TP1 BUY", true)
-        drawLine(3768.04, color.blue, "TP2 BUY", true)
+        box.new(bar_index - 20, 3745.73 + offset, bar_index + 40, 3737.63 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Range 47%", text_color=color.red, text_size=size.small)
+        drawLine(3763.96, color.red, "SL SELL", true)
+        drawLine(3704.51, color.blue, "TP1 SELL", true)
+        drawLine(3682.88, color.blue, "TP2 SELL", true)
+        box.new(bar_index - 20, 3729.05 + offset, bar_index + 40, 3720.95 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Range 45%", text_color=color.green, text_size=size.small)
+        drawLine(3702.72, color.red, "SL BUY", true)
+        drawLine(3750.00, color.blue, "TP1 BUY", true)
+        drawLine(3768.13, color.blue, "TP2 BUY", true)
 
-inZone0 = close >= 3737.36 + offset and close <= 3745.42 + offset
+inZone0 = close >= 3737.63 + offset and close <= 3745.73 + offset
 alertcondition(inZone0 and not inZone0[1], "KPX SELL Range: masuk zona", "XAUUSD masuk zona SELL {{close}} - EA entry")
-inZone1 = close >= 3720.97 + offset and close <= 3729.03 + offset
+inZone1 = close >= 3720.95 + offset and close <= 3729.05 + offset
 alertcondition(inZone1 and not inZone1[1], "KPX BUY Range: masuk zona", "XAUUSD masuk zona BUY {{close}} - EA entry")
 plot(na, "KPX")

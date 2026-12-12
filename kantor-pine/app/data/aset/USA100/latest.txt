@@ -28,9 +28,9 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 
 📈 Proyeksi
 +15 mnt (06.15): 25827.69
-+1 jam (07.00): 25827.13
-+4 jam (10.00): 25825.64
-+24 jam (06.00): 25832.92
++1 jam (07.00): 25827.15
++4 jam (10.00): 25825.71
++24 jam (06.00): 25832.77
 
 🕒 Jadwal
 06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
