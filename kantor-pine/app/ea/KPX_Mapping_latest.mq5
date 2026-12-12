@@ -7,13 +7,13 @@
 //+------------------------------------------------------------------+
 /* Bias: SIDEWAYS - Keyakinan 34%
    Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 14 Des, 06.00 WIB dari harga penutupan 3731.42. XAUUSD bergerak dalam range (1/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Range di 3737.6
-   Rencana 0: SELL 3737.63-3745.73 SL 3763.96 TP1 3704.51 TP2 3682.88 - Kekuatan sinyal 47% (Lemah)
+   Rencana 0: SELL 3737.67-3745.79 SL 3764.04 TP1 3704.54 TP2 3682.93 - Kekuatan sinyal 47% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: BUY 3720.95-3729.05 SL 3702.72 TP1 3750.00 TP2 3768.13 - Kekuatan sinyal 45% (Lemah)
+   Rencana 1: BUY 3720.94-3729.06 SL 3702.69 TP1 3750.00 TP2 3768.15 - Kekuatan sinyal 45% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di atas 3763.96
+   Invalidasi: Candle H1 close di atas 3764.04
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
@@ -48,15 +48,15 @@ input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
 int      P_TYPE[] = {1, 0};   // 0=BUY 1=SELL
-double   P_ELO[]  = {3737.63, 3720.95};
-double   P_EHI[]  = {3745.73, 3729.05};
-double   P_SL[]   = {3763.96, 3702.72};
-double   P_TP1[]  = {3704.51, 3750.00};
-double   P_TP2[]  = {3682.88, 3768.13};
+double   P_ELO[]  = {3737.67, 3720.94};
+double   P_EHI[]  = {3745.79, 3729.06};
+double   P_SL[]   = {3764.04, 3702.69};
+double   P_TP1[]  = {3704.54, 3750.00};
+double   P_TP2[]  = {3682.93, 3768.15};
 datetime P_EXP[]  = {D'2026.12.14 07:00:00', D'2026.12.14 07:00:00'};
 string   P_NAME[] = {"SELL Range", "BUY Range"};
 int      P_STR[]  = {47, 45};   // kekuatan sinyal %
-int      P_PEL[]  = {49, 49};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
+int      P_PEL[]  = {48, 48};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.12.11 22:00:00';   // waktu harga acuan mapping (GMT)
 double   REF_PRICE  = 3730.96;
 double   OFFSET_MAX = 30;

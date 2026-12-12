@@ -2,8 +2,8 @@
 Harga: 25827.75 | Bias: SIDEWAYS (26%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Pasar buka Senin, 14 Des, 06.00 WIB. Sinyal lemah (40%). Pantau zona BUY 25690.45–25759.05, jangan paksa entry.
-💪 Kekuatan 40% (Lemah) · Peluang TP1 duluan 55% (88 sampel backtest)
+Pasar buka Senin, 14 Des, 06.00 WIB. Sinyal lemah (39%). Pantau zona BUY 25690.45–25759.05, jangan paksa entry.
+💪 Kekuatan 39% (Lemah) · Peluang TP1 duluan 45% (196 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ berita cenderung negatif untuk emas
 ✕ Penghambat: momentum beli (RSI H1 56)
@@ -15,7 +15,7 @@ Pasar buka Senin, 14 Des, 06.00 WIB. Sinyal lemah (40%). Pantau zona BUY 25690.4
 • Gap turun — Harga buka di bawah 25742.01: Jangan kejar. Bila harga kembali naik di atas 25742.01 di sesi Asia → peluang BUY menutup gap ke 25827.75. Bila bertahan di bawah → tunggu pullback ke harga pembukaan untuk SELL.
 
 🎯 Range: BUY 25690.45–25759.05
-💪 Kekuatan sinyal: 40% (Lemah) · peluang 55% | RR 1:1.25
+💪 Kekuatan sinyal: 39% (Lemah) · peluang 45% | RR 1:1.25
 SL 25536.12 | TP1 25961.00 | TP2 26160.50 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
@@ -27,10 +27,10 @@ Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.15): 25827.69
-+1 jam (07.00): 25827.15
-+4 jam (10.00): 25825.71
-+24 jam (06.00): 25832.77
++15 mnt (06.15): 25827.64
++1 jam (07.00): 25827.01
++4 jam (10.00): 25825.25
++24 jam (06.00): 25833.81
 
 🕒 Jadwal
 06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
