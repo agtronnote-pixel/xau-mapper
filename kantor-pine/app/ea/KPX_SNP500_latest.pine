@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping SNP500 202612140600", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (SNP500) dari mapping 2026-12-13T23:00:00.000Z (harga 7068.75).
+indicator("KPX Mapping SNP500 202612140607", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (SNP500) dari mapping 2026-12-13T23:07:50.729Z (harga 7068.75).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -26,18 +26,5 @@ if barstate.islast and not drawn
         drawLine(7031.75, color.green, "S Swing low H1", false)
         drawLine(7015.50, color.green, "S Swing low H1", false)
         drawLine(6990.50, color.green, "S Low kemarin (PDL)", false)
-    if showPlans
-        box.new(bar_index - 20, 7089.68 + offset, bar_index + 40, 7076.83 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Range 49%", text_color=color.red, text_size=size.small)
-        drawLine(7118.59, color.red, "SL SELL", true)
-        drawLine(7031.75, color.blue, "TP1 SELL", true)
-        drawLine(6990.50, color.blue, "TP2 SELL", true)
-        box.new(bar_index - 20, 7056.43 + offset, bar_index + 40, 7043.58 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Range 43%", text_color=color.green, text_size=size.small)
-        drawLine(7014.67, color.red, "SL BUY", true)
-        drawLine(7100.00, color.blue, "TP1 BUY", true)
-        drawLine(7128.75, color.blue, "TP2 BUY", true)
 
-inZone0 = close >= 7076.83 + offset and close <= 7089.68 + offset
-alertcondition(inZone0 and not inZone0[1], "KPX SELL Range: masuk zona", "SNP500 masuk zona SELL {{close}} - EA entry")
-inZone1 = close >= 7043.58 + offset and close <= 7056.43 + offset
-alertcondition(inZone1 and not inZone1[1], "KPX BUY Range: masuk zona", "SNP500 masuk zona BUY {{close}} - EA entry")
 plot(na, "KPX")

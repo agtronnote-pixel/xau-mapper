@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping XAUUSD 202612140600", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (XAUUSD) dari mapping 2026-12-13T23:00:00.000Z (harga 3731.42).
+indicator("KPX Mapping XAUUSD 202612140607", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (XAUUSD) dari mapping 2026-12-13T23:07:31.602Z (harga 3729.88).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -14,23 +14,23 @@ var bool drawn = false
 if barstate.islast and not drawn
     drawn := true
     if showLevels
-        drawLine(3858.25, color.red, "R Swing high H1", false)
         drawLine(3835.05, color.red, "R Swing high H1", false)
         drawLine(3803.05, color.red, "R Swing high H1", false)
         drawLine(3760.82, color.red, "R R1 harian", false)
         drawLine(3753.75, color.red, "R Swing low H1", false)
         drawLine(3740.15, color.red, "R High kemarin (PDH)", false)
+        drawLine(3732.05, color.red, "R Swing high H1", false)
         drawLine(3725.00, color.green, "S Angka bulat", false)
         drawLine(3700.08, color.gray, "P Pivot harian", false)
         drawLine(3681.35, color.green, "S Swing low H1", false)
         drawLine(3660.02, color.green, "S S1 harian", false)
         drawLine(3639.35, color.green, "S Low kemarin (PDL)", false)
     if showPlans
-        box.new(bar_index - 20, 3743.95 + offset, bar_index + 40, 3736.35 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Range 48%", text_color=color.red, text_size=size.small)
+        box.new(bar_index - 20, 3743.95 + offset, bar_index + 40, 3736.35 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Range 55%", text_color=color.red, text_size=size.small)
         drawLine(3761.04, color.red, "SL SELL", true)
         drawLine(3700.08, color.blue, "TP1 SELL", true)
         drawLine(3681.35, color.blue, "TP2 SELL", true)
-        box.new(bar_index - 20, 3728.80 + offset, bar_index + 40, 3721.20 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Range 46%", text_color=color.green, text_size=size.small)
+        box.new(bar_index - 20, 3728.80 + offset, bar_index + 40, 3721.20 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Range 49%", text_color=color.green, text_size=size.small)
         drawLine(3704.11, color.red, "SL BUY", true)
         drawLine(3753.75, color.blue, "TP1 BUY", true)
         drawLine(3803.05, color.blue, "TP2 BUY", true)

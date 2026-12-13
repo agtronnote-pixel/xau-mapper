@@ -1,28 +1,29 @@
-📊 MAPPING GBPUSD — Sen, 14 Des 2026, 05.07 WIB
+📊 MAPPING GBPUSD — Sen, 14 Des 2026, 06.07 WIB
 Harga: 1.29134 | Bias: SIDEWAYS (39%)
 
 ➡️ KEPUTUSAN: JANGAN TRADING
 Data harga basi — tunggu sampai data kembali normal.
 ✓ struktur higher high/higher low
 ✕ Penghambat: trend H1 & harian turun
+✕ Penghambat: berita cenderung negatif untuk emas
 
 📈 Proyeksi
-+15 mnt (05.22): 1.29134
-+1 jam (06.07): 1.29134
-+4 jam (09.07): 1.29136
-+24 jam (05.07): 1.29124
++15 mnt (06.22): 1.29134
++1 jam (07.07): 1.29134
++4 jam (10.07): 1.29135
++24 jam (06.07): 1.29127
 
 🕒 Jadwal
-05.07–06.07 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
 06.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+05.07–06.07 WAIT: Likuiditas rendah
 
 🧱 Level: R 1.30080 · R 1.29734 · R 1.29633 · R 1.29500 · P 1.29306 · R 1.29174 · S 1.29031 · S 1.28979 · S 1.28879 · S 1.28500
 ❌ Invalidasi: Tidak ada skenario aktif
-⚠️ Data harga basi (2828 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Kabar, Clara
+⚠️ Data harga basi (2888 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
 
 — Kantor Pine · GBPUSD · Bukan nasihat keuangan, selalu pakai SL.
