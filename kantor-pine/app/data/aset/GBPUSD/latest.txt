@@ -34,7 +34,7 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 🕒 Jadwal
 05.00–06.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
 06.00–07.00 WAIT: Likuiditas rendah
-07.00–15.00 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 49%
+07.00–15.00 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
 15.00–20.00 ENTRY: Sesi London: entry saat zona tersentuh
 20.00–22.00 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.00–00.00 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
