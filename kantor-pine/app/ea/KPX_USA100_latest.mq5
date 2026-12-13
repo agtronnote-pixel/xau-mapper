@@ -1,19 +1,19 @@
 //+------------------------------------------------------------------+
 //| KPX_USA100_202612140600.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 14 Des 2026, 06.00 WIB - USA100 25827.75                |
+//| Mapping: 14 Des 2026, 06.00 WIB - USA100 26322.50                |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: SIDEWAYS - Keyakinan 26%
-   Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 14 Des, 06.00 WIB dari harga penutupan 25827.75. USA100 bergerak dalam range (1/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Range di 25690.
-   Rencana 0: BUY 25690.45-25759.05 SL 25536.12 TP1 25961.00 TP2 26160.50 - Kekuatan sinyal 39% (Lemah)
+/* Bias: SIDEWAYS - Keyakinan 35%
+   Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 14 Des, 06.00 WIB dari harga penutupan 26322.5. USA100 bergerak dalam range (2/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Range di 26126.2
+   Rencana 0: BUY 26126.20-26194.80 SL 25971.87 TP1 26400.00 TP2 26520.75 - Kekuatan sinyal 50% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: SELL 25865.70-25934.30 SL 26088.63 TP1 25638.25 TP2 25334.11 - Kekuatan sinyal 38% (Lemah)
+   Rencana 1: SELL 26365.70-26434.30 SL 26588.63 TP1 26160.50 TP2 25961.00 - Kekuatan sinyal 41% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di bawah 25536.12
+   Invalidasi: Candle H1 close di bawah 25971.87
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
@@ -24,7 +24,7 @@ input group "Risiko"
 input double InpRiskPercent   = 0.5;   // Risiko per transaksi (% balance), 0 = lot tetap
 input double InpFixedLot      = 0.01;  // Lot tetap (dipakai bila risiko = 0)
 input double InpMaxRiskMult   = 2.0;   // Tolak entry bila lot minimum berisiko > N x risiko yang diatur (modal terlalu kecil)
-input double InpMaxSpread     = 7.75;  // Spread maksimal (harga)
+input double InpMaxSpread     = 7.90;  // Spread maksimal (harga)
 input bool   InpOnePosition   = true;  // Hanya 1 posisi terbuka sekaligus
 input group "Entry"
 input bool   InpConfirmCandle = false; // Tunggu candle konfirmasi di zona (false = entry saat harga menyentuh zona, sama dengan backtest)
@@ -48,18 +48,18 @@ input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
 int      P_TYPE[] = {0, 1};   // 0=BUY 1=SELL
-double   P_ELO[]  = {25690.45, 25865.70};
-double   P_EHI[]  = {25759.05, 25934.30};
-double   P_SL[]   = {25536.12, 26088.63};
-double   P_TP1[]  = {25961.00, 25638.25};
-double   P_TP2[]  = {26160.50, 25334.11};
+double   P_ELO[]  = {26126.20, 26365.70};
+double   P_EHI[]  = {26194.80, 26434.30};
+double   P_SL[]   = {25971.87, 26588.63};
+double   P_TP1[]  = {26400.00, 26160.50};
+double   P_TP2[]  = {26520.75, 25961.00};
 datetime P_EXP[]  = {D'2026.12.14 07:00:00', D'2026.12.14 07:00:00'};
 string   P_NAME[] = {"BUY Range", "SELL Range"};
-int      P_STR[]  = {39, 38};   // kekuatan sinyal %
-int      P_PEL[]  = {45, 45};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
+int      P_STR[]  = {50, 41};   // kekuatan sinyal %
+int      P_PEL[]  = {55, 55};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.12.11 22:00:00';   // waktu harga acuan mapping (GMT)
 double   REF_PRICE  = 26322.50;
-double   OFFSET_MAX = 258.28;
+double   OFFSET_MAX = 263.23;
 datetime NT_START[] = {D'2026.12.13 23:00:00', D'2026.12.14 22:00:00'};
 datetime NT_END[]   = {D'2026.12.14 00:00:00', D'2026.12.14 23:00:00'};
 datetime MAP_START  = D'2026.12.13 23:00:00';
