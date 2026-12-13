@@ -56,7 +56,7 @@ double   P_TP2[]  = {6990.50, 7128.75};
 datetime P_EXP[]  = {D'2026.12.14 07:00:00', D'2026.12.14 07:00:00'};
 string   P_NAME[] = {"SELL Range", "BUY Range"};
 int      P_STR[]  = {49, 43};   // kekuatan sinyal %
-int      P_PEL[]  = {53, 53};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
+int      P_PEL[]  = {51, 51};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.12.11 22:00:00';   // waktu harga acuan mapping (GMT)
 double   REF_PRICE  = 7068.75;
 double   OFFSET_MAX = 70.69;

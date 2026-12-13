@@ -1,160 +1,160 @@
 {
  "versi": 3,
  "aset": "XAUUSD",
- "dibuat": "2026-12-12T15:07:37.079Z",
- "periode": "2026-10-09 – 2026-12-10",
- "sampel_jam": 1051,
+ "dibuat": "2026-12-13T12:07:38.985Z",
+ "periode": "2026-10-12 – 2026-12-10",
+ "sampel_jam": 1035,
  "bobot": {
-  "trend": 0.26,
+  "trend": 0.254,
   "momentum": 0.206,
-  "structure": 0.321,
-  "macro": 0.132,
+  "structure": 0.324,
+  "macro": 0.135,
   "news": 0.041,
   "claude": 0.041
  },
  "ic": {
   "trend": {
-   "ic": 0.035,
-   "n": 630
+   "ic": 0.03,
+   "n": 621
   },
   "momentum": {
-   "ic": 0.065,
-   "n": 630
+   "ic": 0.068,
+   "n": 621
   },
   "structure": {
-   "ic": 0.078,
-   "n": 630
+   "ic": 0.083,
+   "n": 621
   },
   "macro": {
-   "ic": 0.088,
-   "n": 630
+   "ic": 0.096,
+   "n": 621
   }
  },
  "kekuatan": [
   {
    "dari": 5,
    "sampai": 40,
-   "n": 180,
-   "peluang": 0.447,
-   "ekspektasi_R": 0.058
+   "n": 178,
+   "peluang": 0.457,
+   "ekspektasi_R": 0.111
   },
   {
    "dari": 40,
    "sampai": 50,
-   "n": 61,
-   "peluang": 0.479,
-   "ekspektasi_R": 0.05
+   "n": 59,
+   "peluang": 0.507,
+   "ekspektasi_R": 0.137
   },
   {
    "dari": 50,
    "sampai": 60,
-   "n": 51,
-   "peluang": 0.459,
-   "ekspektasi_R": 0.011
+   "n": 58,
+   "peluang": 0.456,
+   "ekspektasi_R": 0.001
   },
   {
    "dari": 60,
    "sampai": 70,
-   "n": 51,
-   "peluang": 0.459,
-   "ekspektasi_R": -0.08
+   "n": 52,
+   "peluang": 0.452,
+   "ekspektasi_R": -0.097
   },
   {
    "dari": 70,
    "sampai": 96,
-   "n": 127,
-   "peluang": 0.482,
-   "ekspektasi_R": 0.23
+   "n": 125,
+   "peluang": 0.496,
+   "ekspektasi_R": 0.258
   }
  ],
  "sesi": {
   "asia": {
    "n": 208,
-   "peluang": 0.445,
-   "ekspektasi_R": 0.042
+   "peluang": 0.45,
+   "ekspektasi_R": 0.064
   },
   "london": {
    "n": 74,
    "peluang": 0.512,
-   "ekspektasi_R": 0.203
+   "ekspektasi_R": 0.202
   },
   "overlap": {
-   "n": 76,
-   "peluang": 0.43,
-   "ekspektasi_R": 0.043
+   "n": 75,
+   "peluang": 0.447,
+   "ekspektasi_R": 0.089
   },
   "ny": {
-   "n": 59,
-   "peluang": 0.464,
-   "ekspektasi_R": 0.081
+   "n": 61,
+   "peluang": 0.465,
+   "ekspektasi_R": 0.092
   },
   "sepi": {
-   "n": 53,
-   "peluang": 0.508,
-   "ekspektasi_R": 0.142
+   "n": 54,
+   "peluang": 0.547,
+   "ekspektasi_R": 0.271
   }
  },
  "proyeksi": {
   "15": {
    "k": 0.003,
-   "q80": 0.248,
-   "n": 1051
+   "q80": 0.247,
+   "n": 1035
   },
   "30": {
-   "k": 0.026,
-   "q80": 0.342,
-   "n": 1051
+   "k": 0.027,
+   "q80": 0.331,
+   "n": 1035
   },
   "60": {
-   "k": 0.088,
-   "q80": 0.712,
-   "n": 1051
+   "k": 0.089,
+   "q80": 0.717,
+   "n": 1035
   },
   "120": {
-   "k": 0.197,
-   "q80": 1.07,
-   "n": 1051
+   "k": 0.2,
+   "q80": 1.083,
+   "n": 1035
   },
   "240": {
-   "k": 0.426,
-   "q80": 1.588,
-   "n": 1051
+   "k": 0.438,
+   "q80": 1.605,
+   "n": 1035
   },
   "480": {
-   "k": 0.848,
-   "q80": 2.339,
-   "n": 1051
+   "k": 0.884,
+   "q80": 2.348,
+   "n": 1035
   },
   "720": {
-   "k": 1.086,
-   "q80": 3.142,
-   "n": 1051
+   "k": 1.13,
+   "q80": 3.178,
+   "n": 1035
   },
   "1440": {
-   "k": 1.886,
-   "q80": 4.729,
-   "n": 1051
+   "k": 1.941,
+   "q80": 4.771,
+   "n": 1035
   }
  },
  "arah": {
-  "h1": 0.515,
-  "h4": 0.557,
-  "n": 785
+  "h1": 0.514,
+  "h4": 0.555,
+  "n": 773
  },
  "rencana": {
-  "rencana": 629,
-  "tersentuh": 470,
-  "tp1": 216,
-  "sl": 254,
-  "winrate": 0.46,
-  "ekspektasi_R": 0.084,
+  "rencana": 626,
+  "tersentuh": 472,
+  "tp1": 222,
+  "sl": 250,
+  "winrate": 0.47,
+  "ekspektasi_R": 0.117,
   "oos": {
-   "rencana": 245,
-   "tersentuh": 188,
-   "tp1": 87,
-   "sl": 101,
-   "winrate": 0.463,
-   "ekspektasi_R": 0.055
+   "rencana": 244,
+   "tersentuh": 187,
+   "tp1": 90,
+   "sl": 97,
+   "winrate": 0.481,
+   "ekspektasi_R": 0.096
   }
  },
  "catatan": "Bobot dipelajari dari 60% data awal; angka \"oos\" diuji pada 40% data terakhir yang tidak dipakai kalibrasi. Entry dihitung saat harga menyentuh zona (tanpa syarat candle konfirmasi); bila SL & TP tersentuh di candle yang sama dianggap SL."

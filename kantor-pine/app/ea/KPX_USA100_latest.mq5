@@ -5,12 +5,12 @@
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: SIDEWAYS - Keyakinan 35%
+/* Bias: SIDEWAYS - Keyakinan 37%
    Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 14 Des, 06.00 WIB dari harga penutupan 26322.5. USA100 bergerak dalam range (2/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Range di 26126.2
-   Rencana 0: BUY 26126.20-26194.80 SL 25971.87 TP1 26400.00 TP2 26520.75 - Kekuatan sinyal 50% (Sedang)
+   Rencana 0: BUY 26126.20-26194.80 SL 25971.87 TP1 26400.00 TP2 26520.75 - Kekuatan sinyal 51% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: SELL 26365.70-26434.30 SL 26588.63 TP1 26160.50 TP2 25961.00 - Kekuatan sinyal 41% (Lemah)
+   Rencana 1: SELL 26365.70-26434.30 SL 26588.63 TP1 26160.50 TP2 25961.00 - Kekuatan sinyal 40% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
    Invalidasi: Candle H1 close di bawah 25971.87
@@ -55,8 +55,8 @@ double   P_TP1[]  = {26400.00, 26160.50};
 double   P_TP2[]  = {26520.75, 25961.00};
 datetime P_EXP[]  = {D'2026.12.14 07:00:00', D'2026.12.14 07:00:00'};
 string   P_NAME[] = {"BUY Range", "SELL Range"};
-int      P_STR[]  = {50, 41};   // kekuatan sinyal %
-int      P_PEL[]  = {55, 55};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
+int      P_STR[]  = {51, 40};   // kekuatan sinyal %
+int      P_PEL[]  = {56, 55};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.12.11 22:00:00';   // waktu harga acuan mapping (GMT)
 double   REF_PRICE  = 26322.50;
 double   OFFSET_MAX = 263.23;
