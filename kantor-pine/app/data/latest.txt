@@ -1,43 +1,43 @@
-📊 MAPPING XAUUSD — Sen, 14 Des 2026, 17.07 WIB
-Harga: 3690.63 | Bias: BEARISH (67%)
+📊 MAPPING XAUUSD — Sen, 14 Des 2026, 18.07 WIB
+Harga: 3680.56 | Bias: BEARISH (70%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal kuat (80%). Pantau zona SELL 3699.3–3705.04, jangan paksa entry.
-💪 Kekuatan 80% (Kuat) · Peluang TP1 duluan 49% (122 sampel backtest)
+Sinyal kuat (85%). Pantau zona SELL 3699.22–3705.26, jangan paksa entry.
+💪 Kekuatan 85% (Kuat) · Peluang TP1 duluan 49% (122 sampel backtest)
 ✓ trend H1 & harian turun
-✓ struktur lower high/lower low
-✓ momentum jual (RSI H1 41)
-❌ Batal bila candle H1 close di atas 3717.94.
+✓ momentum jual (RSI H1 35)
+✓ struktur range
+❌ Batal bila candle H1 close di atas 3718.86.
 
-🎯 Utama: SELL 3699.30–3705.04
-💪 Kekuatan sinyal: 80% (Kuat) · peluang 49% | RR 1:1.19
-SL 3717.94 | TP1 3683.44 | TP2 3675.00 | s/d 01.07 WIB
+🎯 Utama: SELL 3699.22–3705.26
+💪 Kekuatan sinyal: 85% (Kuat) · peluang 49% | RR 1:1.64
+SL 3718.86 | TP1 3675.00 | TP2 3662.18 | s/d 02.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 3684.87–3690.61
-💪 Kekuatan sinyal: 23% (Lemah) · peluang 46% | RR 1:1.83
-SL 3671.97 | TP1 3716.64 | TP2 3725.00 | s/d 01.07 WIB
+🎯 Alternatif: BUY 3671.98–3678.02
+💪 Kekuatan sinyal: 19% (Lemah) · peluang 46% | RR 1:1.64
+SL 3658.38 | TP1 3702.24 | TP2 3716.71 | s/d 02.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (17.22): 3690.62
-+1 jam (18.07): 3690.04
-+4 jam (21.07): 3687.70
-+24 jam (17.07): 3677.17
++15 mnt (18.22): 3680.54
++1 jam (19.07): 3679.83
++4 jam (22.07): 3676.94
++24 jam (18.07): 3663.96
 
 🕒 Jadwal
-17.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 51%
+18.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 51%
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 47%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 47%
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 49%
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 45%
-15.07–17.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 51%
+15.07–18.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 51%
 
-🧱 Level: R 3837.14 · R 3762.91 · R 3749.64 · R 3742.24 · R 3725.00 · R 3716.64 · P 3702.17 · S 3687.74 · S 3683.44 · S 3675.00 · S 3662.11 · S 3641.44
-❌ Invalidasi: Candle H1 close di atas 3717.94
+🧱 Level: R 3837.21 · R 3762.98 · R 3757.31 · R 3749.71 · R 3742.31 · R 3716.71 · P 3702.24 · R 3683.51 · S 3675.00 · S 3662.18 · S 3650.00 · S 3641.51
+❌ Invalidasi: Candle H1 close di atas 3718.86
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · XAUUSD · Bukan nasihat keuangan, selalu pakai SL.
