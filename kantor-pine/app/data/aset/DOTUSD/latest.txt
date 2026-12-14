@@ -1,44 +1,45 @@
-📊 MAPPING DOTUSD — Sel, 15 Des 2026, 05.07 WIB
-Harga: 0.53600 | Bias: BEARISH (55%)
+📊 MAPPING DOTUSD — Sel, 15 Des 2026, 06.07 WIB
+Harga: 0.53700 | Bias: BEARISH (55%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 0.53656–0.53944 saat harga menyentuh zona.
+SELL di 0.53841–0.54159 saat harga menyentuh zona.
 💪 Kekuatan 74% (Kuat) · Peluang TP1 duluan 67% (20 sampel backtest)
 ✓ trend H1 & harian turun
-✓ momentum jual (RSI H1 33)
+✓ momentum jual (RSI H1 35)
 ✓ struktur range
-❌ Batal bila candle H1 close di atas 0.54593.
+❌ Batal bila candle H1 close di atas 0.54873.
 ⚠️ Hindari entry ±45 menit di sekitar Core PPI m/m (20.30 WIB) dan PPI m/m (20.30 WIB).
 
-🎯 Utama: SELL 0.53656–0.53944
-💪 Kekuatan sinyal: 74% (Kuat) · peluang 67% | RR 1:1.01
-SL 0.54593 | TP1 0.53000 | TP2 0.51421 | s/d 13.07 WIB
+🎯 Utama: SELL 0.53841–0.54159
+💪 Kekuatan sinyal: 74% (Kuat) · peluang 67% | RR 1:1.15
+SL 0.54873 | TP1 0.53000 | TP2 0.51381 | s/d 14.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 0.52856–0.53144
-💪 Kekuatan sinyal: 14% (Lemah) · peluang 35% | RR 1:1.01
-SL 0.52207 | TP1 0.53800 | TP2 0.54200 | s/d 13.07 WIB
+🎯 Alternatif: BUY 0.53341–0.53659
+💪 Kekuatan sinyal: 15% (Lemah) · peluang 35% | RR 1:1.15
+SL 0.52627 | TP1 0.54500 | TP2 0.55200 | s/d 14.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (05.22): 0.53592
-+1 jam (06.07): 0.53581
-+4 jam (09.07): 0.53516
-+24 jam (05.07): 0.53163
++15 mnt (06.22): 0.53692
++1 jam (07.07): 0.53679
++4 jam (10.07): 0.53608
++24 jam (06.07): 0.53221
 
 🕒 Jadwal
-05.07–07.07 WAIT: Likuiditas rendah
+06.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–21.37 NO TRADE: Sekitar rilis Core PPI m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+05.07–06.07 WAIT: Likuiditas rendah
 
 🧱 Level: R 0.57500 · R 0.56800 · R 0.56600 · R 0.56400 · R 0.56200 · R 0.55500 · P 0.55200 · R 0.54500 · R 0.54200 · R 0.54000 · R 0.53800 · S 0.53500 · S 0.53000
-❌ Invalidasi: Candle H1 close di atas 0.54593
+❌ Invalidasi: Candle H1 close di atas 0.54873
 ⚠️ Rilis berdampak tinggi: Core PPI m/m 20.30 WIB, PPI m/m 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · DOTUSD · Bukan nasihat keuangan, selalu pakai SL.
