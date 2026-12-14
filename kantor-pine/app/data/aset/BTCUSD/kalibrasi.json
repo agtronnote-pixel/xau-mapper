@@ -1,32 +1,32 @@
 {
  "versi": 3,
  "aset": "BTCUSD",
- "dibuat": "2026-12-13T12:08:48.634Z",
- "periode": "2026-10-19 – 2026-12-12",
+ "dibuat": "2026-12-14T09:08:07.461Z",
+ "periode": "2026-10-20 – 2026-12-13",
  "sampel_jam": 1296,
  "bobot": {
-  "trend": 0.302,
-  "momentum": 0.189,
-  "structure": 0.23,
-  "macro": 0.175,
+  "trend": 0.295,
+  "momentum": 0.2,
+  "structure": 0.223,
+  "macro": 0.178,
   "news": 0.052,
   "claude": 0.052
  },
  "ic": {
   "trend": {
-   "ic": 0.01,
+   "ic": 0.002,
    "n": 777
   },
   "momentum": {
-   "ic": -0.023,
+   "ic": -0.012,
    "n": 777
   },
   "structure": {
-   "ic": -0.065,
+   "ic": -0.072,
    "n": 777
   },
   "macro": {
-   "ic": 0.102,
+   "ic": 0.105,
    "n": 777
   }
  },
@@ -35,43 +35,43 @@
    "dari": 5,
    "sampai": 40,
    "n": 323,
-   "peluang": 0.444,
-   "ekspektasi_R": 0.06
+   "peluang": 0.438,
+   "ekspektasi_R": 0.045
   },
   {
    "dari": 40,
    "sampai": 50,
-   "n": 104,
-   "peluang": 0.491,
-   "ekspektasi_R": 0.051
+   "n": 106,
+   "peluang": 0.466,
+   "ekspektasi_R": 0.003
   },
   {
    "dari": 50,
    "sampai": 60,
-   "n": 94,
-   "peluang": 0.442,
-   "ekspektasi_R": 0.053
+   "n": 98,
+   "peluang": 0.444,
+   "ekspektasi_R": 0.08
   },
   {
    "dari": 60,
    "sampai": 70,
-   "n": 111,
-   "peluang": 0.471,
-   "ekspektasi_R": 0.169
+   "n": 106,
+   "peluang": 0.474,
+   "ekspektasi_R": 0.176
   },
   {
    "dari": 70,
    "sampai": 96,
-   "n": 219,
-   "peluang": 0.498,
-   "ekspektasi_R": 0.302
+   "n": 223,
+   "peluang": 0.489,
+   "ekspektasi_R": 0.279
   }
  ],
  "sesi": {
   "asia": {
-   "n": 253,
-   "peluang": 0.464,
-   "ekspektasi_R": 0.079
+   "n": 247,
+   "peluang": 0.463,
+   "ekspektasi_R": 0.081
   },
   "london": {
    "n": 107,
@@ -79,87 +79,87 @@
    "ekspektasi_R": 0.242
   },
   "overlap": {
-   "n": 113,
-   "peluang": 0.488,
-   "ekspektasi_R": 0.249
+   "n": 111,
+   "peluang": 0.479,
+   "ekspektasi_R": 0.236
   },
   "ny": {
-   "n": 87,
-   "peluang": 0.423,
-   "ekspektasi_R": 0.016
+   "n": 85,
+   "peluang": 0.411,
+   "ekspektasi_R": -0.002
   },
   "sepi": {
-   "n": 87,
-   "peluang": 0.433,
-   "ekspektasi_R": 0.073
+   "n": 86,
+   "peluang": 0.427,
+   "ekspektasi_R": 0.063
   },
   "akhir-pekan": {
-   "n": 204,
-   "peluang": 0.477,
-   "ekspektasi_R": 0.161
+   "n": 220,
+   "peluang": 0.461,
+   "ekspektasi_R": 0.119
   }
  },
  "proyeksi": {
   "15": {
-   "k": 0.03,
-   "q80": 0.23,
+   "k": 0.022,
+   "q80": 0.231,
    "n": 1296
   },
   "30": {
-   "k": 0.024,
-   "q80": 0.315,
+   "k": 0.012,
+   "q80": 0.333,
    "n": 1296
   },
   "60": {
-   "k": 0.088,
-   "q80": 0.747,
+   "k": 0.087,
+   "q80": 0.753,
    "n": 1296
   },
   "120": {
-   "k": 0.166,
-   "q80": 1.089,
+   "k": 0.164,
+   "q80": 1.097,
    "n": 1296
   },
   "240": {
-   "k": 0.286,
-   "q80": 1.602,
+   "k": 0.281,
+   "q80": 1.612,
    "n": 1296
   },
   "480": {
-   "k": 0.527,
-   "q80": 2.425,
+   "k": 0.537,
+   "q80": 2.415,
    "n": 1296
   },
   "720": {
-   "k": 0.748,
-   "q80": 3.087,
+   "k": 0.762,
+   "q80": 3.078,
    "n": 1296
   },
   "1440": {
-   "k": 1.274,
-   "q80": 4.705,
+   "k": 1.224,
+   "q80": 4.69,
    "n": 1296
   }
  },
  "arah": {
-  "h1": 0.523,
-  "h4": 0.51,
-  "n": 1037
+  "h1": 0.522,
+  "h4": 0.508,
+  "n": 1026
  },
  "rencana": {
-  "rencana": 1048,
-  "tersentuh": 851,
-  "tp1": 396,
-  "sl": 455,
-  "winrate": 0.465,
-  "ekspektasi_R": 0.135,
+  "rencana": 1058,
+  "tersentuh": 856,
+  "tp1": 392,
+  "sl": 464,
+  "winrate": 0.458,
+  "ekspektasi_R": 0.121,
   "oos": {
-   "rencana": 444,
-   "tersentuh": 356,
-   "tp1": 161,
-   "sl": 195,
-   "winrate": 0.452,
-   "ekspektasi_R": 0.077
+   "rencana": 443,
+   "tersentuh": 358,
+   "tp1": 159,
+   "sl": 199,
+   "winrate": 0.444,
+   "ekspektasi_R": 0.054
   }
  },
  "catatan": "Bobot dipelajari dari 60% data awal; angka \"oos\" diuji pada 40% data terakhir yang tidak dipakai kalibrasi. Entry dihitung saat harga menyentuh zona (tanpa syarat candle konfirmasi); bila SL & TP tersentuh di candle yang sama dianggap SL."

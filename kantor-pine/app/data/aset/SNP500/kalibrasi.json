@@ -1,92 +1,92 @@
 {
  "versi": 3,
  "aset": "SNP500",
- "dibuat": "2026-12-13T12:09:42.763Z",
- "periode": "2026-10-12 – 2026-12-10",
- "sampel_jam": 1034,
+ "dibuat": "2026-12-14T09:08:37.769Z",
+ "periode": "2026-10-12 – 2026-12-11",
+ "sampel_jam": 1051,
  "bobot": {
-  "trend": 0.165,
-  "momentum": 0.227,
-  "structure": 0.35,
+  "trend": 0.193,
+  "momentum": 0.209,
+  "structure": 0.346,
   "macro": 0.134,
-  "news": 0.062,
-  "claude": 0.062
+  "news": 0.059,
+  "claude": 0.059
  },
  "ic": {
   "trend": {
-   "ic": -0.132,
-   "n": 620
+   "ic": -0.104,
+   "n": 630
   },
   "momentum": {
-   "ic": -0.022,
-   "n": 620
+   "ic": -0.029,
+   "n": 630
   },
   "structure": {
-   "ic": -0.017,
-   "n": 620
+   "ic": -0.006,
+   "n": 630
   },
   "macro": {
-   "ic": -0.028,
-   "n": 620
+   "ic": -0.013,
+   "n": 630
   }
  },
  "kekuatan": [
   {
    "dari": 5,
    "sampai": 40,
-   "n": 156,
-   "peluang": 0.47,
-   "ekspektasi_R": 0.114
+   "n": 158,
+   "peluang": 0.476,
+   "ekspektasi_R": 0.125
   },
   {
    "dari": 40,
    "sampai": 50,
-   "n": 65,
-   "peluang": 0.507,
-   "ekspektasi_R": 0.186
+   "n": 70,
+   "peluang": 0.537,
+   "ekspektasi_R": 0.286
   },
   {
    "dari": 50,
    "sampai": 60,
-   "n": 71,
-   "peluang": 0.469,
-   "ekspektasi_R": 0.139
+   "n": 70,
+   "peluang": 0.438,
+   "ekspektasi_R": 0.04
   },
   {
    "dari": 60,
    "sampai": 70,
-   "n": 64,
-   "peluang": 0.392,
-   "ekspektasi_R": -0.109
+   "n": 62,
+   "peluang": 0.403,
+   "ekspektasi_R": -0.089
   },
   {
    "dari": 70,
    "sampai": 96,
-   "n": 120,
-   "peluang": 0.423,
-   "ekspektasi_R": 0.021
+   "n": 124,
+   "peluang": 0.418,
+   "ekspektasi_R": 0.011
   }
  ],
  "sesi": {
   "asia": {
-   "n": 142,
-   "peluang": 0.461,
-   "ekspektasi_R": 0.065
+   "n": 145,
+   "peluang": 0.477,
+   "ekspektasi_R": 0.104
   },
   "london": {
    "n": 90,
-   "peluang": 0.45,
-   "ekspektasi_R": 0.149
+   "peluang": 0.44,
+   "ekspektasi_R": 0.133
   },
   "overlap": {
-   "n": 119,
-   "peluang": 0.488,
-   "ekspektasi_R": 0.217
+   "n": 121,
+   "peluang": 0.489,
+   "ekspektasi_R": 0.213
   },
   "ny": {
-   "n": 82,
-   "peluang": 0.402,
-   "ekspektasi_R": -0.1
+   "n": 85,
+   "peluang": 0.4,
+   "ekspektasi_R": -0.112
   },
   "sepi": {
    "n": 43,
@@ -96,65 +96,65 @@
  },
  "proyeksi": {
   "15": {
-   "k": 0.031,
-   "q80": 0.319,
-   "n": 1034
+   "k": 0.032,
+   "q80": 0.318,
+   "n": 1051
   },
   "30": {
-   "k": 0.057,
-   "q80": 0.402,
-   "n": 1034
+   "k": 0.056,
+   "q80": 0.407,
+   "n": 1051
   },
   "60": {
-   "k": 0.045,
-   "q80": 0.778,
-   "n": 1034
+   "k": 0.034,
+   "q80": 0.784,
+   "n": 1051
   },
   "120": {
-   "k": 0.072,
-   "q80": 1.105,
-   "n": 1034
+   "k": 0.046,
+   "q80": 1.096,
+   "n": 1051
   },
   "240": {
-   "k": -0.015,
-   "q80": 1.666,
-   "n": 1034
+   "k": -0.042,
+   "q80": 1.649,
+   "n": 1051
   },
   "480": {
-   "k": -0.31,
-   "q80": 2.587,
-   "n": 1034
+   "k": -0.336,
+   "q80": 2.551,
+   "n": 1051
   },
   "720": {
-   "k": -0.53,
-   "q80": 3.117,
-   "n": 1034
+   "k": -0.563,
+   "q80": 3.036,
+   "n": 1051
   },
   "1440": {
-   "k": -0.221,
-   "q80": 4.515,
-   "n": 1034
+   "k": -0.266,
+   "q80": 4.47,
+   "n": 1051
   }
  },
  "arah": {
-  "h1": 0.513,
-  "h4": 0.499,
-  "n": 711
+  "h1": 0.524,
+  "h4": 0.503,
+  "n": 737
  },
  "rencana": {
-  "rencana": 661,
-  "tersentuh": 476,
-  "tp1": 213,
-  "sl": 263,
-  "winrate": 0.447,
-  "ekspektasi_R": 0.074,
+  "rencana": 672,
+  "tersentuh": 484,
+  "tp1": 218,
+  "sl": 266,
+  "winrate": 0.45,
+  "ekspektasi_R": 0.079,
   "oos": {
-   "rencana": 277,
+   "rencana": 279,
    "tersentuh": 206,
-   "tp1": 90,
-   "sl": 116,
-   "winrate": 0.437,
-   "ekspektasi_R": 0.06
+   "tp1": 87,
+   "sl": 119,
+   "winrate": 0.422,
+   "ekspektasi_R": 0.038
   }
  },
  "catatan": "Bobot dipelajari dari 60% data awal; angka \"oos\" diuji pada 40% data terakhir yang tidak dipakai kalibrasi. Entry dihitung saat harga menyentuh zona (tanpa syarat candle konfirmasi); bila SL & TP tersentuh di candle yang sama dianggap SL."
