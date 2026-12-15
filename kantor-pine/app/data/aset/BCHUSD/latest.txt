@@ -1,46 +1,44 @@
-📊 MAPPING BCHUSD — Sel, 15 Des 2026, 21.07 WIB
-Harga: 181.90 | Bias: BEARISH (50%)
+📊 MAPPING BCHUSD — Sel, 15 Des 2026, 22.07 WIB
+Harga: 180.20 | Bias: BEARISH (49%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (69%). Pantau zona SELL 181.94–182.66, jangan paksa entry.
+Sinyal sedang (69%). Pantau zona SELL 180.63–181.37, jangan paksa entry.
 💪 Kekuatan 69% (Sedang) · Peluang TP1 duluan 39% (90 sampel backtest)
 ✓ trend H1 & harian turun
-✓ struktur lower high/lower low
 ✓ dolar & yield riil menguat
-✕ Penghambat: momentum beli (RSI H1 50)
-❌ Batal bila candle H1 close di atas 184.29.
-⚠️ Hindari entry ±45 menit di sekitar Core PPI m/m (20.30 WIB) dan PPI m/m (20.30 WIB).
+✓ berita cenderung negatif untuk emas
+❌ Batal bila candle H1 close di atas 183.05.
+⚠️ Hindari entry ±45 menit di sekitar Core Retail Sales m/m (20.30 WIB) dan Retail Sales m/m (20.30 WIB).
 
-🎯 Utama: SELL 181.94–182.66
-💪 Kekuatan sinyal: 69% (Sedang) · peluang 39% | RR 1:1.81
-SL 184.29 | TP1 178.70 | TP2 177.50 | s/d 05.07 WIB
+🎯 Utama: SELL 180.63–181.37
+💪 Kekuatan sinyal: 69% (Sedang) · peluang 39% | RR 1:1.12
+SL 183.05 | TP1 178.70 | TP2 177.50 | s/d 06.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 180.64–181.36
-💪 Kekuatan sinyal: 24% (Lemah) · peluang 46% | RR 1:1.5
-SL 179.01 | TP1 183.99 | TP2 185.00 | s/d 05.07 WIB
+🎯 Alternatif: BUY 178.33–179.07
+💪 Kekuatan sinyal: 21% (Lemah) · peluang 46% | RR 1:1.12
+SL 176.65 | TP1 181.00 | TP2 182.30 | s/d 06.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (21.22): 181.90
-+1 jam (22.07): 181.89
-+4 jam (01.07): 181.83
-+24 jam (21.07): 181.47
++15 mnt (22.22): 180.20
++1 jam (23.07): 180.19
++4 jam (02.07): 180.14
++24 jam (22.07): 179.79
 
 🕒 Jadwal
-21.07–21.37 NO TRADE: Sekitar rilis Core PPI m/m (20.30 WIB)
-21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 50%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 50%
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 48%
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 46%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 55%
-20.07–21.07 NO TRADE: Sekitar rilis Core Retail Sales m/m (20.30 WIB)
+20.07–21.37 NO TRADE: Sekitar rilis Core Retail Sales m/m (20.30 WIB)
+21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 50%
 
-🧱 Level: R 188.10 · R 186.90 · R 185.00 · P 182.80 · R 182.30 · S 181.00 · S 178.70 · S 177.50 · S 177.00
-❌ Invalidasi: Candle H1 close di atas 184.29
-⚠️ Rilis berdampak tinggi: Core PPI m/m 20.30 WIB, PPI m/m 20.30 WIB · Agent tanpa data cukup: Clara
+🧱 Level: R 188.10 · R 186.90 · R 185.00 · R 183.40 · P 182.80 · R 182.30 · R 181.00 · S 180.00 · S 178.70 · S 177.50 · S 177.00
+❌ Invalidasi: Candle H1 close di atas 183.05
+⚠️ Rilis berdampak tinggi: Core Retail Sales m/m 20.30 WIB, Retail Sales m/m 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · BCHUSD · Bukan nasihat keuangan, selalu pakai SL.
