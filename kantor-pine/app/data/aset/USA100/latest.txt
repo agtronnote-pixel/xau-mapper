@@ -1,46 +1,46 @@
-📊 MAPPING USA100 — Sel, 15 Des 2026, 12.07 WIB
-Harga: 26388.75 | Bias: BEARISH (40%)
+📊 MAPPING USA100 — Sel, 15 Des 2026, 13.08 WIB
+Harga: 26458.00 | Bias: SIDEWAYS (30%)
 
-➡️ KEPUTUSAN: SELL
-SELL di 26401.77–26474.23 saat harga menyentuh zona.
-💪 Kekuatan 59% (Sedang) · Peluang TP1 duluan 57% (87 sampel backtest)
-✓ struktur lower high/lower low
-✓ dolar & yield riil menguat
-✓ berita cenderung negatif untuk emas
-❌ Batal bila candle H1 close di atas 26637.27.
+➡️ KEPUTUSAN: TUNGGU
+Sinyal lemah (46%). Pantau zona BUY 26263.03–26328.97, jangan paksa entry.
+💪 Kekuatan 46% (Lemah) · Peluang TP1 duluan 53% (85 sampel backtest)
+✓ Tidak ada faktor dominan — pasar cenderung datar
+✕ Penghambat: dolar & yield riil menguat
+✕ Penghambat: berita cenderung negatif untuk emas
+❌ Batal bila candle H1 close di bawah 26114.66.
 ⚠️ Hindari entry ±45 menit di sekitar Core PPI m/m (20.30 WIB) dan PPI m/m (20.30 WIB).
 
-🎯 Utama: SELL 26401.77–26474.23
-💪 Kekuatan sinyal: 59% (Sedang) · peluang 57% | RR 1:1.3
-SL 26637.27 | TP1 26179.25 | TP2 25840.19 | s/d 20.07 WIB
+🎯 Range: BUY 26263.03–26328.97
+💪 Kekuatan sinyal: 46% (Lemah) · peluang 53% | RR 1:1.33
+SL 26114.66 | TP1 26537.00 | TP2 26698.75 | s/d 21.08 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 26259.77–26332.23
-💪 Kekuatan sinyal: 32% (Lemah) · peluang 46% | RR 1:1.21
-SL 26096.73 | TP1 26537.00 | TP2 26696.75 | s/d 20.07 WIB
+🎯 Range: SELL 26504.03–26569.97
+💪 Kekuatan sinyal: 45% (Lemah) · peluang 53% | RR 1:1.33
+SL 26718.34 | TP1 26296.00 | TP2 26179.25 | s/d 21.08 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (12.22): 26388.60
-+1 jam (13.07): 26387.12
-+4 jam (16.07): 26383.43
-+24 jam (12.07): 26406.04
++15 mnt (13.23): 26458.01
++1 jam (14.08): 26458.05
++4 jam (17.08): 26458.14
++24 jam (13.08): 26457.27
 
 🕒 Jadwal
-12.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 51%
-15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
-20.07–21.37 NO TRADE: Sekitar rilis Core PPI m/m (20.30 WIB)
-21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 56%
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 56%
-00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 43%
-05.07–06.07 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
-06.07–07.07 WAIT: Likuiditas rendah
-07.07–12.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 51%
+13.08–15.08 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 50%
+15.08–20.08 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
+20.08–21.38 NO TRADE: Sekitar rilis Core PPI m/m (20.30 WIB)
+21.38–22.08 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 56%
+22.08–00.08 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 56%
+00.08–05.08 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 42%
+05.08–06.08 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
+06.08–07.08 WAIT: Likuiditas rendah
+07.08–13.08 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 50%
 
-🧱 Level: R 26767.50 · R 26696.75 · R 26537.00 · P 26438.00 · S 26296.00 · S 26247.25 · S 26179.25 · S 26108.50
-❌ Invalidasi: Candle H1 close di atas 26637.27
+🧱 Level: R 26770.50 · R 26698.75 · R 26600.00 · R 26537.00 · P 26439.00 · S 26296.00 · S 26247.00 · S 26179.25 · S 26107.50
+❌ Invalidasi: Candle H1 close di bawah 26114.66
 ⚠️ Rilis berdampak tinggi: Core PPI m/m 20.30 WIB, PPI m/m 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · USA100 · Bukan nasihat keuangan, selalu pakai SL.
