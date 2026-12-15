@@ -1,35 +1,35 @@
-📊 MAPPING GBPUSD — Rab, 16 Des 2026, 01.07 WIB
-Harga: 1.28479 | Bias: SIDEWAYS (32%)
+📊 MAPPING GBPUSD — Rab, 16 Des 2026, 02.07 WIB
+Harga: 1.28479 | Bias: BEARISH (40%)
 
-➡️ KEPUTUSAN: TUNGGU
-Sinyal lemah (47%). Pantau zona SELL 1.28557–1.28615, jangan paksa entry.
-💪 Kekuatan 47% (Lemah)
-✓ momentum beli (RSI H1 56)
-✕ Penghambat: trend H1 & harian turun
-✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di atas 1.28745.
+➡️ KEPUTUSAN: SELL
+SELL di 1.28556–1.28616 saat harga menyentuh zona.
+💪 Kekuatan 58% (Sedang) · Peluang TP1 duluan 52% (15 sampel backtest)
+✓ trend H1 & harian turun
+✓ dolar & yield riil menguat
+✓ berita cenderung negatif untuk emas
+❌ Batal bila candle H1 close di atas 1.28753.
 ⚠️ Hindari entry ±45 menit di sekitar GBP CPI y/y (14.00 WIB) dan Core Retail Sales m/m (20.30 WIB).
 
-🎯 Range: SELL 1.28557–1.28615
-💪 Kekuatan sinyal: 47% (Lemah) | RR 1:1.03
-SL 1.28745 | TP1 1.28422 | TP2 1.28190 | s/d 09.07 WIB
+🎯 Utama: SELL 1.28556–1.28616
+💪 Kekuatan sinyal: 58% (Sedang) · peluang 52% | RR 1:1.26
+SL 1.28753 | TP1 1.28375 | TP2 1.28190 | s/d 10.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: BUY 1.28393–1.28451
-💪 Kekuatan sinyal: 42% (Lemah) | RR 1:1.03
-SL 1.28263 | TP1 1.28586 | TP2 1.28711 | s/d 09.07 WIB
+🎯 Alternatif: BUY 1.28392–1.28452
+💪 Kekuatan sinyal: 34% (Lemah) · peluang 49% | RR 1:1.73
+SL 1.28255 | TP1 1.28711 | TP2 1.28914 | s/d 10.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (01.22): 1.28478
-+1 jam (02.07): 1.28479
-+4 jam (05.07): 1.28479
-+24 jam (01.07): 1.28475
++15 mnt (02.22): 1.28479
++1 jam (03.07): 1.28477
++4 jam (06.07): 1.28474
++24 jam (02.07): 1.28496
 
 🕒 Jadwal
-01.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+02.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–13.37 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 50%
 13.37–15.07 NO TRADE: Sekitar rilis GBP CPI y/y (14.00 WIB)
@@ -37,10 +37,10 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 20.07–21.37 NO TRADE: Sekitar rilis Core Retail Sales m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
-00.07–01.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+00.07–02.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 
 🧱 Level: R 1.29232 · R 1.29000 · R 1.28914 · P 1.28711 · R 1.28586 · R 1.28482 · S 1.28422 · S 1.28375 · S 1.28190 · S 1.28139 · S 1.28000
-❌ Invalidasi: Candle H1 close di atas 1.28745
+❌ Invalidasi: Candle H1 close di atas 1.28753
 ⚠️ Rilis berdampak tinggi: GBP CPI y/y 14.00 WIB, Core Retail Sales m/m 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · GBPUSD · Bukan nasihat keuangan, selalu pakai SL.
