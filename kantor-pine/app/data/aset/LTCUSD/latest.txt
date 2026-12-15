@@ -1,46 +1,46 @@
-📊 MAPPING LTCUSD — Rab, 16 Des 2026, 03.07 WIB
-Harga: 40.480 | Bias: BULLISH (42%)
+📊 MAPPING LTCUSD — Rab, 16 Des 2026, 04.07 WIB
+Harga: 40.190 | Bias: SIDEWAYS (39%)
 
-➡️ KEPUTUSAN: BUY
-BUY di 40.123–40.377 saat harga menyentuh zona.
-💪 Kekuatan 56% (Sedang) · Peluang TP1 duluan 64% (26 sampel backtest)
-✓ momentum beli (RSI H1 64)
+➡️ KEPUTUSAN: TUNGGU
+Sinyal sedang (53%). Pantau zona BUY 39.733–39.993, jangan paksa entry.
+💪 Kekuatan 53% (Sedang) · Peluang TP1 duluan 64% (26 sampel backtest)
 ✓ struktur range
+✓ momentum beli (RSI H1 59)
 ✕ Penghambat: dolar & yield riil menguat
 ✕ Penghambat: berita cenderung negatif untuk emas
-❌ Batal bila candle H1 close di bawah 39.552.
+❌ Batal bila candle H1 close di bawah 39.149.
 ⚠️ Hindari entry ±45 menit di sekitar Core Retail Sales m/m (20.30 WIB) dan Retail Sales m/m (20.30 WIB).
 
-🎯 Utama: BUY 40.123–40.377
-💪 Kekuatan sinyal: 56% (Sedang) · peluang 64% | RR 1:1.03
-SL 39.552 | TP1 40.970 | TP2 42.344 | s/d 11.07 WIB
+🎯 Range: BUY 39.733–39.993
+💪 Kekuatan sinyal: 53% (Sedang) · peluang 64% | RR 1:1.22
+SL 39.149 | TP1 40.737 | TP2 42.005 | s/d 12.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: SELL 40.610–40.864
-💪 Kekuatan sinyal: 33% (Lemah) · peluang 42% | RR 1:1.25
-SL 41.436 | TP1 39.863 | TP2 38.990 | s/d 11.07 WIB
+🎯 Range: SELL 40.370–40.630
+💪 Kekuatan sinyal: 38% (Lemah) · peluang 42% | RR 1:1.5
+SL 41.214 | TP1 39.429 | TP2 38.990 | s/d 12.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (03.22): 40.486
-+1 jam (04.07): 40.491
-+4 jam (07.07): 40.525
-+24 jam (03.07): 40.707
++15 mnt (04.22): 40.193
++1 jam (05.07): 40.196
++4 jam (08.07): 40.214
++24 jam (04.07): 40.309
 
 🕒 Jadwal
-03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 52%
+04.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 52%
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 46%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 42%
 20.07–21.37 NO TRADE: Sekitar rilis Core Retail Sales m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 51%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 51%
-00.07–03.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 52%
+00.07–04.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 52%
 
-🧱 Level: R 40.970 · R 40.737 · R 40.500 · S 40.250 · P 39.863 · S 38.990 · S 38.757 · S 38.430
-❌ Invalidasi: Candle H1 close di bawah 39.552
+🧱 Level: R 40.970 · R 40.737 · R 40.500 · R 40.250 · P 39.863 · S 38.990 · S 38.757 · S 38.430
+❌ Invalidasi: Candle H1 close di bawah 39.149
 ⚠️ Rilis berdampak tinggi: Core Retail Sales m/m 20.30 WIB, Retail Sales m/m 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · LTCUSD · Bukan nasihat keuangan, selalu pakai SL.
