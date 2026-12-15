@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping GBPUSD 202612151107", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (GBPUSD) dari mapping 2026-12-15T04:07:39.405Z (harga 1.28479).
+indicator("KPX Mapping GBPUSD 202612151157", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (GBPUSD) dari mapping 2026-12-15T04:57:24.632Z (harga 1.28479).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -25,7 +25,7 @@ if barstate.islast and not drawn
         drawLine(1.28190, color.green, "S S1 harian", false)
         drawLine(1.28000, color.green, "S Angka bulat", false)
     if showPlans
-        box.new(bar_index - 20, 1.28608 + offset, bar_index + 40, 1.28564 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 67%", text_color=color.red, text_size=size.small)
+        box.new(bar_index - 20, 1.28608 + offset, bar_index + 40, 1.28564 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 68%", text_color=color.red, text_size=size.small)
         drawLine(1.28707, color.red, "SL SELL", true)
         drawLine(1.28422, color.blue, "TP1 SELL", true)
         drawLine(1.28190, color.blue, "TP2 SELL", true)
