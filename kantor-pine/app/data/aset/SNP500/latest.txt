@@ -1,35 +1,21 @@
-📊 MAPPING SNP500 — Rab, 16 Des 2026, 11.07 WIB
-Harga: 6946.25 | Bias: BEARISH (51%)
+📊 MAPPING SNP500 — Rab, 16 Des 2026, 12.07 WIB
+Harga: 6941.75 | Bias: BEARISH (62%)
 
-➡️ KEPUTUSAN: TUNGGU
-Sinyal kuat (71%). Pantau zona SELL 6950.28–6964.73, jangan paksa entry.
-💪 Kekuatan 71% (Kuat) · Peluang TP1 duluan 41% (126 sampel backtest)
-✓ trend H1 & harian turun
+➡️ KEPUTUSAN: JANGAN TRADING
+Data harga basi — tunggu sampai data kembali normal.
 ✓ struktur lower high/lower low
-✓ dolar & yield riil menguat
-❌ Batal bila candle H1 close di atas 6997.24.
+✓ trend H1 & harian turun
+✓ momentum jual (RSI H1 29)
 ⚠️ Hindari entry ±45 menit di sekitar Core Retail Sales m/m (20.30 WIB) dan Retail Sales m/m (20.30 WIB).
 
-🎯 Utama: SELL 6950.28–6964.73
-💪 Kekuatan sinyal: 71% (Kuat) · peluang 41% | RR 1:1.31
-SL 6997.24 | TP1 6905.50 | TP2 6838.30 | s/d 19.07 WIB
-Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
-Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-
-🎯 Alternatif: BUY 6915.03–6929.48
-💪 Kekuatan sinyal: 21% (Lemah) · peluang 47% | RR 1:1.47
-SL 6882.52 | TP1 6980.75 | TP2 7015.75 | s/d 19.07 WIB
-Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
-Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-
 📈 Proyeksi
-+15 mnt (11.22): 6945.86
-+1 jam (12.07): 6945.64
-+4 jam (15.07): 6947.02
-+24 jam (11.07): 6950.32
++15 mnt (12.22): 6941.17
++1 jam (13.07): 6940.84
++4 jam (16.07): 6942.89
++24 jam (12.07): 6947.78
 
 🕒 Jadwal
-11.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
+12.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 43%
 20.07–21.37 NO TRADE: Sekitar rilis Core Retail Sales m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 49%
@@ -37,10 +23,10 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 38%
 05.07–06.07 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
 06.07–07.07 WAIT: Likuiditas rendah
-07.07–11.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
+07.07–12.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
 
-🧱 Level: R 7126.00 · R 7114.00 · R 7074.00 · R 7058.75 · P 7015.75 · R 6980.75 · R 6957.50 · S 6922.25 · S 6905.50
-❌ Invalidasi: Candle H1 close di atas 6997.24
-⚠️ Rilis berdampak tinggi: Core Retail Sales m/m 20.30 WIB, Retail Sales m/m 20.30 WIB · Agent tanpa data cukup: Clara
+🧱 Level: R 7126.00 · R 7089.00 · R 7074.00 · R 7058.75 · R 7038.75 · P 7015.75 · R 6980.75 · R 6957.50 · S 6925.00 · S 6905.50
+❌ Invalidasi: Tidak ada skenario aktif
+⚠️ Data harga basi (188 menit tanpa pembaruan) — tidak ada rencana entry · Rilis berdampak tinggi: Core Retail Sales m/m 20.30 WIB, Retail Sales m/m 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · SNP500 · Bukan nasihat keuangan, selalu pakai SL.
