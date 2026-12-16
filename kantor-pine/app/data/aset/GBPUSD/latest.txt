@@ -1,45 +1,46 @@
-📊 MAPPING GBPUSD — Rab, 16 Des 2026, 17.07 WIB
-Harga: 1.28391 | Bias: BEARISH (49%)
+📊 MAPPING GBPUSD — Rab, 16 Des 2026, 18.07 WIB
+Harga: 1.28391 | Bias: BEARISH (48%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 1.2846–1.28504 saat harga menyentuh zona.
+SELL di 1.28457–1.28507 saat harga menyentuh zona.
 💪 Kekuatan 67% (Sedang)
-✓ momentum jual (RSI H1 30)
 ✓ trend H1 & harian turun
+✓ momentum jual (RSI H1 25)
 ✓ struktur lower high/lower low
-❌ Batal bila candle H1 close di atas 1.28604.
+✕ Penghambat: RSI H1 25 jenuh jual — rawan pantulan
+❌ Batal bila candle H1 close di atas 1.28619.
 ⚠️ Hindari entry ±45 menit di sekitar Core Retail Sales m/m (20.30 WIB) dan Retail Sales m/m (20.30 WIB).
 
-🎯 Utama: SELL 1.28460–1.28504
+🎯 Utama: SELL 1.28457–1.28507
 💪 Kekuatan sinyal: 67% (Sedang) | RR 1:1.5
-SL 1.28604 | TP1 1.28299 | TP2 1.28168 | s/d 01.07 WIB
+SL 1.28619 | TP1 1.28276 | TP2 1.28139 | s/d 02.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 1.28146–1.28190
-💪 Kekuatan sinyal: 11% (Lemah) · peluang 43% | RR 1:1.5
-SL 1.28046 | TP1 1.28351 | TP2 1.28482 | s/d 01.07 WIB
+🎯 Alternatif: BUY 1.28114–1.28164
+💪 Kekuatan sinyal: 12% (Lemah) · peluang 43% | RR 1:1.5
+SL 1.28002 | TP1 1.28345 | TP2 1.28482 | s/d 02.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (17.22): 1.28393
-+1 jam (18.07): 1.28387
-+4 jam (21.07): 1.28379
-+24 jam (17.07): 1.28418
++15 mnt (18.22): 1.28393
++1 jam (19.07): 1.28387
++4 jam (22.07): 1.28378
++24 jam (18.07): 1.28420
 
 🕒 Jadwal
-17.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
+18.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–21.37 NO TRADE: Sekitar rilis Core Retail Sales m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 49%
-15.07–17.07 ENTRY: Sesi London: entry saat zona tersentuh
+15.07–18.07 ENTRY: Sesi London: entry saat zona tersentuh
 
-🧱 Level: R 1.29000 · R 1.28665 · R 1.28637 · R 1.28551 · R 1.28482 · P 1.28402 · S 1.28168 · S 1.28139 · S 1.28000
-❌ Invalidasi: Candle H1 close di atas 1.28604
-⚠️ Harga spot & candle berbeda 0.00542 — cek sumber data · Rilis berdampak tinggi: Core Retail Sales m/m 20.30 WIB, Retail Sales m/m 20.30 WIB · Agent tanpa data cukup: Clara
+🧱 Level: R 1.29000 · R 1.28637 · R 1.28551 · R 1.28482 · P 1.28402 · S 1.28139 · S 1.28000
+❌ Invalidasi: Candle H1 close di atas 1.28619
+⚠️ Harga spot & candle berbeda 0.00741 — cek sumber data · Rilis berdampak tinggi: Core Retail Sales m/m 20.30 WIB, Retail Sales m/m 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · GBPUSD · Bukan nasihat keuangan, selalu pakai SL.
