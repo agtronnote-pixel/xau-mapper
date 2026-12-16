@@ -1,11 +1,11 @@
 //+------------------------------------------------------------------+
-//| KPX_SOLUSD_202612161907.mq5                                      |
+//| KPX_SOLUSD_202612161915.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 16 Des 2026, 19.07 WIB - SOLUSD 55.310                  |
+//| Mapping: 16 Des 2026, 19.15 WIB - SOLUSD 55.340                  |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: BEARISH - Keyakinan 57%
+/* Bias: BEARISH - Keyakinan 58%
    Ringkasan: SOLUSD cenderung turun (4/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 55.735-55.965 (kekuatan sinyal 75% - Kuat).
    Rencana 0: SELL 55.735-55.965 SL 56.484 TP1 55.000 TP2 54.650 - Kekuatan sinyal 75% (Kuat)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping SOLUSD 202612161907"
+#property description "Eksekusi otomatis mapping SOLUSD 202612161915"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {55.965, 55.115};
 double   P_SL[]   = {56.484, 54.366};
 double   P_TP1[]  = {55.000, 55.850};
 double   P_TP2[]  = {54.650, 56.190};
-datetime P_EXP[]  = {D'2026.12.16 20:07:00', D'2026.12.16 20:07:00'};
+datetime P_EXP[]  = {D'2026.12.16 20:15:00', D'2026.12.16 20:15:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
 int      P_STR[]  = {75, 16};   // kekuatan sinyal %
 int      P_PEL[]  = {48, 43};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.16 12:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 55.350;
+datetime REF_TIME   = D'2026.12.16 12:15:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 55.320;
 double   OFFSET_MAX = 0.553;
-datetime NT_START[] = {D'2026.12.16 13:07:00'};
-datetime NT_END[]   = {D'2026.12.16 14:37:00'};
-datetime MAP_START  = D'2026.12.16 12:07:00';
-datetime MAP_END    = D'2026.12.17 12:07:00';
+datetime NT_START[] = {D'2026.12.16 12:45:00'};
+datetime NT_END[]   = {D'2026.12.16 14:15:00'};
+datetime MAP_START  = D'2026.12.16 12:15:00';
+datetime MAP_END    = D'2026.12.17 12:15:00';
 
 CTrade   trade;
 string   GVP;
