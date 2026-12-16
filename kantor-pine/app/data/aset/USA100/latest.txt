@@ -1,45 +1,46 @@
-📊 MAPPING USA100 — Rab, 16 Des 2026, 07.07 WIB
-Harga: 26457.50 | Bias: BEARISH (42%)
+📊 MAPPING USA100 — Rab, 16 Des 2026, 08.01 WIB
+Harga: 25950.00 | Bias: BEARISH (57%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (62%). Pantau zona SELL 26491.22–26556.78, jangan paksa entry.
-💪 Kekuatan 62% (Sedang) · Peluang TP1 duluan 42% (75 sampel backtest)
+Sinyal kuat (79%). Pantau zona SELL 25967.54–26034.46, jangan paksa entry.
+💪 Kekuatan 79% (Kuat) · Peluang TP1 duluan 46% (143 sampel backtest)
 ✓ trend H1 & harian turun
-✓ momentum jual (RSI H1 36)
-✓ dolar & yield riil menguat
-❌ Batal bila candle H1 close di atas 26704.28.
+✓ momentum jual (RSI H1 35)
+✓ struktur range
+❌ Batal bila candle H1 close di atas 26185.03.
 ⚠️ Hindari entry ±45 menit di sekitar Core Retail Sales m/m (20.30 WIB) dan Retail Sales m/m (20.30 WIB).
 
-🎯 Utama: SELL 26491.22–26556.78
-💪 Kekuatan sinyal: 62% (Sedang) · peluang 42% | RR 1:1.02
-SL 26704.28 | TP1 26340.75 | TP2 26211.75 | s/d 15.07 WIB
+🎯 Utama: SELL 25967.54–26034.46
+💪 Kekuatan sinyal: 79% (Kuat) · peluang 46% | RR 1:1.5
+SL 26185.03 | TP1 25724.96 | TP2 25448.91 | s/d 16.01 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 26389.72–26455.28
-💪 Kekuatan sinyal: 17% (Lemah) · peluang 47% | RR 1:1.91
-SL 26242.22 | TP1 26767.50 | TP2 26963.34 | s/d 15.07 WIB
+🎯 Alternatif: BUY 25866.54–25933.46
+💪 Kekuatan sinyal: 13% (Lemah) · peluang 47% | RR 1:1.09
+SL 25715.97 | TP1 26100.00 | TP2 26211.50 | s/d 16.01 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (07.22): 26456.59
-+1 jam (08.07): 26454.33
-+4 jam (11.07): 26447.71
-+24 jam (07.07): 26507.24
++15 mnt (08.16): 25949.03
++1 jam (09.01): 25946.61
++4 jam (12.01): 25939.52
++24 jam (08.01): 26003.25
 
 🕒 Jadwal
-07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 50%
-15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
-20.07–21.37 NO TRADE: Sekitar rilis Core Retail Sales m/m (20.30 WIB)
-21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 56%
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 56%
-00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 42%
-05.07–06.07 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
-06.07–07.07 WAIT: Likuiditas rendah
+08.01–15.01 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 50%
+15.01–20.01 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
+20.01–21.31 NO TRADE: Sekitar rilis Core Retail Sales m/m (20.30 WIB)
+21.31–22.01 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 56%
+22.01–00.01 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 56%
+00.01–05.01 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 42%
+05.01–06.01 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
+06.01–07.01 WAIT: Likuiditas rendah
+07.01–08.01 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 50%
 
-🧱 Level: R 26767.50 · R 26579.00 · R 26524.00 · S 26422.50 · S 26340.75 · P 26211.75 · S 26001.00 · S 25844.50
-❌ Invalidasi: Candle H1 close di atas 26704.28
-⚠️ Harga spot & candle berbeda 489.75 — cek sumber data · Rilis berdampak tinggi: Core Retail Sales m/m 20.30 WIB, Retail Sales m/m 20.30 WIB · Agent tanpa data cukup: Clara
+🧱 Level: R 26770.50 · R 26579.00 · R 26524.00 · R 26422.00 · R 26340.75 · P 26211.50 · R 26100.00 · R 26001.00 · S 25900.00 · S 25844.00
+❌ Invalidasi: Candle H1 close di atas 26185.03
+⚠️ Rilis berdampak tinggi: Core Retail Sales m/m 20.30 WIB, Retail Sales m/m 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · USA100 · Bukan nasihat keuangan, selalu pakai SL.
