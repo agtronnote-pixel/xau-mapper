@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//| KPX_BCHUSD_202612170407.mq5                                      |
+//| KPX_BCHUSD_202612170439.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 17 Des 2026, 04.07 WIB - BCHUSD 175.80                  |
+//| Mapping: 17 Des 2026, 04.39 WIB - BCHUSD 175.90                  |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping BCHUSD 202612170407"
+#property description "Eksekusi otomatis mapping BCHUSD 202612170439"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {176.86, 175.46};
 double   P_SL[]   = {178.93, 172.47};
 double   P_TP1[]  = {173.00, 178.40};
 double   P_TP2[]  = {168.81, 179.90};
-datetime P_EXP[]  = {D'2026.12.17 05:07:00', D'2026.12.17 05:07:00'};
+datetime P_EXP[]  = {D'2026.12.17 05:39:00', D'2026.12.17 05:39:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
 int      P_STR[]  = {87, 15};   // kekuatan sinyal %
 int      P_PEL[]  = {56, 45};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.16 21:07:00';   // waktu harga acuan mapping (GMT)
+datetime REF_TIME   = D'2026.12.16 21:39:00';   // waktu harga acuan mapping (GMT)
 double   REF_PRICE  = 175.90;
 double   OFFSET_MAX = 1.76;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.16 21:07:00';
-datetime MAP_END    = D'2026.12.17 21:07:00';
+datetime MAP_START  = D'2026.12.16 21:39:00';
+datetime MAP_END    = D'2026.12.17 21:39:00';
 
 CTrade   trade;
 string   GVP;
