@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping XAUUSD 202612172207", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (XAUUSD) dari mapping 2026-12-17T15:07:30.464Z (harga 3669.33).
+indicator("KPX Mapping XAUUSD 202612172307", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (XAUUSD) dari mapping 2026-12-17T16:07:23.948Z (harga 3672.67).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -14,26 +14,26 @@ var bool drawn = false
 if barstate.islast and not drawn
     drawn := true
     if showLevels
-        drawLine(3707.68, color.red, "R High kemarin (PDH)", false)
-        drawLine(3698.68, color.red, "R Swing high H1", false)
-        drawLine(3684.48, color.red, "R Swing high H1", false)
-        drawLine(3676.28, color.red, "R Swing high H1", false)
-        drawLine(3670.98, color.red, "R Swing low H1", false)
-        drawLine(3659.80, color.gray, "P Pivot harian", false)
-        drawLine(3651.48, color.green, "S Swing low H1", false)
-        drawLine(3613.18, color.green, "S Low kemarin (PDL)", false)
+        drawLine(3707.71, color.red, "R High kemarin (PDH)", false)
+        drawLine(3698.71, color.red, "R Swing high H1", false)
+        drawLine(3684.51, color.red, "R Swing high H1", false)
+        drawLine(3676.31, color.red, "R Swing high H1", false)
+        drawLine(3671.01, color.green, "S Swing low H1", false)
+        drawLine(3659.82, color.gray, "P Pivot harian", false)
+        drawLine(3651.51, color.green, "S Swing low H1", false)
+        drawLine(3613.21, color.green, "S Low kemarin (PDL)", false)
     if showPlans
-        box.new(bar_index - 20, 3679.07 + offset, bar_index + 40, 3673.49 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 68%", text_color=color.red, text_size=size.small)
-        drawLine(3691.63, color.red, "SL SELL", true)
-        drawLine(3659.80, color.blue, "TP1 SELL", true)
-        drawLine(3651.48, color.blue, "TP2 SELL", true)
-        box.new(bar_index - 20, 3662.59 + offset, bar_index + 40, 3657.01 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 32%", text_color=color.green, text_size=size.small)
-        drawLine(3644.45, color.red, "SL BUY", true)
-        drawLine(3676.28, color.blue, "TP1 BUY", true)
-        drawLine(3684.48, color.blue, "TP2 BUY", true)
+        box.new(bar_index - 20, 3679.03 + offset, bar_index + 40, 3673.59 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Range 61%", text_color=color.red, text_size=size.small)
+        drawLine(3691.29, color.red, "SL SELL", true)
+        drawLine(3659.82, color.blue, "TP1 SELL", true)
+        drawLine(3651.51, color.blue, "TP2 SELL", true)
+        box.new(bar_index - 20, 3662.54 + offset, bar_index + 40, 3657.10 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Range 39%", text_color=color.green, text_size=size.small)
+        drawLine(3644.84, color.red, "SL BUY", true)
+        drawLine(3676.31, color.blue, "TP1 BUY", true)
+        drawLine(3684.51, color.blue, "TP2 BUY", true)
 
-inZone0 = close >= 3673.49 + offset and close <= 3679.07 + offset
-alertcondition(inZone0 and not inZone0[1], "KPX SELL Utama: masuk zona", "XAUUSD masuk zona SELL {{close}} - EA entry")
-inZone1 = close >= 3657.01 + offset and close <= 3662.59 + offset
-alertcondition(inZone1 and not inZone1[1], "KPX BUY Alternatif: masuk zona", "XAUUSD masuk zona BUY {{close}} - EA entry")
+inZone0 = close >= 3673.59 + offset and close <= 3679.03 + offset
+alertcondition(inZone0 and not inZone0[1], "KPX SELL Range: masuk zona", "XAUUSD masuk zona SELL {{close}} - EA entry")
+inZone1 = close >= 3657.10 + offset and close <= 3662.54 + offset
+alertcondition(inZone1 and not inZone1[1], "KPX BUY Range: masuk zona", "XAUUSD masuk zona BUY {{close}} - EA entry")
 plot(na, "KPX")
