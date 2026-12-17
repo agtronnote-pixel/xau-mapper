@@ -1,42 +1,42 @@
-📊 MAPPING DOTUSD — Kam, 17 Des 2026, 16.07 WIB
+📊 MAPPING DOTUSD — Kam, 17 Des 2026, 16.37 WIB
 Harga: 0.55800 | Bias: BULLISH (53%)
 
 ➡️ KEPUTUSAN: BUY
 BUY di 0.55356–0.55644 saat harga menyentuh zona.
-💪 Kekuatan 66% (Sedang)
-✓ momentum beli (RSI H1 66)
-✓ trend belum jelas
+💪 Kekuatan 67% (Sedang)
+✓ momentum beli (RSI H1 67)
+✓ trend H1 & harian naik
 ✓ struktur range
 ✕ Penghambat: dolar & yield riil menguat
 ✕ Penghambat: berita cenderung negatif untuk emas
 ❌ Batal bila candle H1 close di bawah 0.54707.
 
 🎯 Utama: BUY 0.55356–0.55644
-💪 Kekuatan sinyal: 66% (Sedang) | RR 1:1.26
-SL 0.54707 | TP1 0.56500 | TP2 0.57879 | s/d 00.07 WIB
+💪 Kekuatan sinyal: 67% (Sedang) | RR 1:1.26
+SL 0.54707 | TP1 0.56500 | TP2 0.57879 | s/d 00.37 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: SELL 0.55856–0.56144
 💪 Kekuatan sinyal: 34% (Lemah) · peluang 33% | RR 1:1.5
-SL 0.56793 | TP1 0.54811 | TP2 0.53800 | s/d 00.07 WIB
+SL 0.56793 | TP1 0.54811 | TP2 0.53800 | s/d 00.37 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (16.22): 0.55801
-+1 jam (17.07): 0.55807
-+4 jam (20.07): 0.55833
-+24 jam (16.07): 0.56002
++15 mnt (16.52): 0.55801
++1 jam (17.37): 0.55807
++4 jam (20.37): 0.55834
++24 jam (16.37): 0.56008
 
 🕒 Jadwal
-16.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
+16.37–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 38%
-15.07–16.07 ENTRY: Sesi London: entry saat zona tersentuh
+15.07–16.37 ENTRY: Sesi London: entry saat zona tersentuh
 
 🧱 Level: R 0.56500 · R 0.56000 · S 0.55500 · S 0.55233 · S 0.53800 · P 0.53567 · S 0.52400 · S 0.51900 · S 0.51633
 ❌ Invalidasi: Candle H1 close di bawah 0.54707
