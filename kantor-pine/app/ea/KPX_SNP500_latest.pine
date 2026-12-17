@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping SNP500 202612170914", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (SNP500) dari mapping 2026-12-17T02:14:50.836Z (harga 7044.00).
+indicator("KPX Mapping SNP500 202612171008", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (SNP500) dari mapping 2026-12-17T03:08:05.694Z (harga 7044.00).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -24,17 +24,17 @@ if barstate.islast and not drawn
         drawLine(6956.00, color.green, "S S1 harian", false)
         drawLine(6922.25, color.green, "S Low kemarin (PDL)", false)
     if showPlans
-        box.new(bar_index - 20, 7023.96 + offset, bar_index + 40, 7011.54 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 55%", text_color=color.green, text_size=size.small)
-        drawLine(6983.61, color.red, "SL BUY", true)
+        box.new(bar_index - 20, 7023.99 + offset, bar_index + 40, 7011.51 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 57%", text_color=color.green, text_size=size.small)
+        drawLine(6983.42, color.red, "SL BUY", true)
         drawLine(7058.50, color.blue, "TP1 BUY", true)
         drawLine(7092.25, color.blue, "TP2 BUY", true)
-        box.new(bar_index - 20, 7064.71 + offset, bar_index + 40, 7052.29 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 45%", text_color=color.red, text_size=size.small)
-        drawLine(7092.64, color.red, "SL SELL", true)
+        box.new(bar_index - 20, 7064.74 + offset, bar_index + 40, 7052.26 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 43%", text_color=color.red, text_size=size.small)
+        drawLine(7092.83, color.red, "SL SELL", true)
         drawLine(7017.75, color.blue, "TP1 SELL", true)
         drawLine(6992.75, color.blue, "TP2 SELL", true)
 
-inZone0 = close >= 7011.54 + offset and close <= 7023.96 + offset
+inZone0 = close >= 7011.51 + offset and close <= 7023.99 + offset
 alertcondition(inZone0 and not inZone0[1], "KPX BUY Utama: masuk zona", "SNP500 masuk zona BUY {{close}} - EA entry")
-inZone1 = close >= 7052.29 + offset and close <= 7064.71 + offset
+inZone1 = close >= 7052.26 + offset and close <= 7064.74 + offset
 alertcondition(inZone1 and not inZone1[1], "KPX SELL Alternatif: masuk zona", "SNP500 masuk zona SELL {{close}} - EA entry")
 plot(na, "KPX")
