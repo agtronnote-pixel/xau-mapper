@@ -1,45 +1,46 @@
-📊 MAPPING GBPUSD — Kam, 17 Des 2026, 17.07 WIB
-Harga: 1.27621 | Bias: SIDEWAYS (38%)
+📊 MAPPING GBPUSD — Kam, 17 Des 2026, 18.07 WIB
+Harga: 1.27621 | Bias: SIDEWAYS (39%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (50%). Pantau zona BUY 1.27551–1.27591, jangan paksa entry.
-💪 Kekuatan 50% (Sedang) · Peluang TP1 duluan 50% (16 sampel backtest)
+Sinyal sedang (51%). Pantau zona BUY 1.27551–1.27591, jangan paksa entry.
+💪 Kekuatan 51% (Sedang) · Peluang TP1 duluan 50% (16 sampel backtest)
 ✓ struktur higher high/higher low
+✓ momentum beli (RSI H1 56)
 ✕ Penghambat: trend H1 & harian turun
 ✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di bawah 1.27462.
+❌ Batal bila candle H1 close di bawah 1.27461.
 ⚠️ Hindari entry ±45 menit di sekitar GBP Monetary Policy Summary (19.00 WIB) dan GBP MPC Official Bank Rate Votes (19.00 WIB).
 
 🎯 Range: BUY 1.27551–1.27591
-💪 Kekuatan sinyal: 50% (Sedang) · peluang 50% | RR 1:1.83
-SL 1.27462 | TP1 1.27771 | TP2 1.27877 | s/d 01.07 WIB
+💪 Kekuatan sinyal: 51% (Sedang) · peluang 50% | RR 1:1.82
+SL 1.27461 | TP1 1.27771 | TP2 1.27877 | s/d 02.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Range: SELL 1.27751–1.27791
-💪 Kekuatan sinyal: 45% (Lemah) | RR 1:1.83
-SL 1.27880 | TP1 1.27571 | TP2 1.27500 | s/d 01.07 WIB
+💪 Kekuatan sinyal: 44% (Lemah) | RR 1:1.82
+SL 1.27881 | TP1 1.27571 | TP2 1.27500 | s/d 02.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (17.22): 1.27621
-+1 jam (18.07): 1.27621
-+4 jam (21.07): 1.27622
-+24 jam (17.07): 1.27619
++15 mnt (18.22): 1.27621
++1 jam (19.07): 1.27622
++4 jam (22.07): 1.27623
++24 jam (18.07): 1.27618
 
 🕒 Jadwal
-17.07–18.37 ENTRY: Sesi London: entry saat zona tersentuh
+18.07–18.37 ENTRY: Sesi London: entry saat zona tersentuh
 18.37–20.07 NO TRADE: Sekitar rilis GBP Monetary Policy Summary (19.00 WIB)
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 50%
-15.07–17.07 ENTRY: Sesi London: entry saat zona tersentuh
+15.07–18.07 ENTRY: Sesi London: entry saat zona tersentuh
 
 🧱 Level: R 1.28551 · R 1.28316 · R 1.28139 · R 1.28000 · R 1.27877 · P 1.27802 · R 1.27771 · S 1.27608 · S 1.27571 · S 1.27500 · S 1.27387 · S 1.27288 · S 1.27053 · S 1.27000
-❌ Invalidasi: Candle H1 close di bawah 1.27462
+❌ Invalidasi: Candle H1 close di bawah 1.27461
 ⚠️ Rilis berdampak tinggi: GBP Monetary Policy Summary 19.00 WIB, GBP MPC Official Bank Rate Votes 19.00 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · GBPUSD · Bukan nasihat keuangan, selalu pakai SL.
