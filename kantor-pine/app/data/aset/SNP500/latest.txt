@@ -1,39 +1,50 @@
-📊 MAPPING SNP500 — Sab, 19 Des 2026, 04.07 WIB
-Harga: 7233.50 | Bias: BULLISH (44%)
+📊 MAPPING SNP500 — Sen, 21 Des 2026, 06.00 WIB
+Harga: 7233.50 | Bias: BULLISH (37%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (60%). Pantau zona BUY 7219.92–7230.08, jangan paksa entry.
-💪 Kekuatan 60% (Sedang) · Peluang TP1 duluan 42% (72 sampel backtest)
-✓ momentum beli (RSI H1 77)
+Pasar buka Senin, 21 Des, 06.00 WIB. Sinyal sedang (52%). Pantau zona BUY 7219.98–7230.02, jangan paksa entry.
+💪 Kekuatan 52% (Sedang) · Peluang TP1 duluan 39% (65 sampel backtest)
+✓ momentum beli (RSI H1 79)
 ✓ trend H1 & harian naik
+✓ berita cenderung positif untuk emas
 ✕ Penghambat: dolar & yield riil menguat
-✕ Penghambat: RSI H1 77 jenuh beli — rawan koreksi
-❌ Batal bila candle H1 close di bawah 7197.07.
+✕ Penghambat: RSI H1 79 jenuh beli — rawan koreksi
+❌ Batal bila candle H1 close di bawah 7197.38.
 
-🎯 Utama: BUY 7219.92–7230.08
-💪 Kekuatan sinyal: 60% (Sedang) · peluang 42% | RR 1:1.85
-SL 7197.07 | TP1 7276.75 | TP2 7339.75 | s/d 12.07 WIB
+🔔 Gap pembukaan (tutup 7233.50)
+• Gap naik — Harga buka di atas 7246.05: Jangan kejar. Bila harga kembali turun di bawah 7246.05 di sesi Asia → peluang SELL menutup gap ke 7233.5. Bila bertahan di atas → tunggu pullback ke harga pembukaan untuk BUY.
+• Tanpa gap / gap kecil — Harga buka di 7220.95–7246.05: Ikuti rencana utama setelah 60 menit pertama.
+• Gap turun — Harga buka di bawah 7220.95: Jangan kejar. Bila harga kembali naik di atas 7220.95 di sesi Asia → peluang BUY menutup gap ke 7233.5. Bila bertahan di bawah → tunggu pullback ke harga pembukaan untuk SELL.
+
+🎯 Utama: BUY 7219.98–7230.02
+💪 Kekuatan sinyal: 52% (Sedang) · peluang 39% | RR 1:1.47
+SL 7197.38 | TP1 7265.58 | TP2 7324.67 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: SELL 7244.92–7255.08
-💪 Kekuatan sinyal: 28% (Lemah) · peluang 44% | RR 1:1.13
-SL 7277.93 | TP1 7218.50 | TP2 7200.00 | s/d 12.07 WIB
+🎯 Alternatif: SELL 7244.98–7255.02
+💪 Kekuatan sinyal: 25% (Lemah) · peluang 44% | RR 1:1.14
+SL 7277.62 | TP1 7218.50 | TP2 7200.00 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (04.22): 7233.60
-+1 jam (05.07): 7233.99
-+4 jam (08.07): 7234.35
-+24 jam (04.07): 7235.24
++15 mnt (06.15): 7233.59
++1 jam (07.00): 7233.95
++4 jam (10.00): 7234.29
++24 jam (06.00): 7235.10
 
 🕒 Jadwal
-04.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 38%
-05.07–04.07 NO TRADE: Pasar tutup
+06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
+07.00–15.00 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
+15.00–20.00 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 42%
+20.00–22.00 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 48%
+22.00–00.00 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 48%
+00.00–05.00 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 38%
+05.00–06.00 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
 
-🧱 Level: R 7383.75 · R 7339.75 · R 7276.75 · R 7250.00 · R 7236.00 · S 7225.00 · S 7218.50 · S 7200.00 · P 7184.50 · S 7100.50 · S 7092.25 · S 7078.25 · S 7058.50 · S 7029.25
-❌ Invalidasi: Candle H1 close di bawah 7197.07
-⚠️ Harga spot & candle berbeda 133.00 — cek sumber data · Agent tanpa data cukup: Clara
+🧱 Level: R 7430.83 · R 7383.75 · P 7324.67 · R 7276.75 · R 7265.58 · R 7250.00 · R 7236.00 · S 7225.00 · S 7218.50 · S 7200.00 · S 7100.50 · S 7078.25 · S 7058.50 · S 7029.25
+❌ Invalidasi: Candle H1 close di bawah 7197.38
+⚠️ Harga spot & candle berbeda 138.25 — cek sumber data · Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Clara
 
 — Kantor Pine · SNP500 · Bukan nasihat keuangan, selalu pakai SL.
