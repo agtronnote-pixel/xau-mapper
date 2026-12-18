@@ -3,7 +3,7 @@ Harga: 1.27890 | Bias: BEARISH (53%)
 
 ➡️ KEPUTUSAN: SELL
 Pasar buka Senin, 21 Des, 05.00 WIB. SELL di 1.27972–1.28028 saat harga menyentuh zona.
-💪 Kekuatan 69% (Sedang)
+💪 Kekuatan 70% (Kuat)
 ✓ trend H1 & harian turun
 ✓ momentum jual (RSI H1 44)
 ✓ dolar & yield riil menguat
@@ -16,7 +16,7 @@ Pasar buka Senin, 21 Des, 05.00 WIB. SELL di 1.27972–1.28028 saat harga menyen
 • Gap turun — Harga buka di bawah 1.27819: Jangan kejar. Bila harga kembali naik di atas 1.27819 di sesi Asia → peluang BUY menutup gap ke 1.2789. Bila bertahan di bawah → tunggu pullback ke harga pembukaan untuk SELL.
 
 🎯 Utama: SELL 1.27972–1.28028
-💪 Kekuatan sinyal: 69% (Sedang) | RR 1:1.13
+💪 Kekuatan sinyal: 70% (Kuat) | RR 1:1.13
 SL 1.28156 | TP1 1.27824 | TP2 1.27655 | s/d 13.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
