@@ -1,11 +1,11 @@
 //+------------------------------------------------------------------+
-//| KPX_LTCUSD_202612181307.mq5                                      |
+//| KPX_LTCUSD_202612181327.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 18 Des 2026, 13.07 WIB - LTCUSD 40.570                  |
+//| Mapping: 18 Des 2026, 13.27 WIB - LTCUSD 40.630                  |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: SIDEWAYS - Keyakinan 43%
+/* Bias: SIDEWAYS - Keyakinan 42%
    Ringkasan: LTCUSD bergerak dalam range (2/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Range di 40.633-40.867 (kekuatan sinyal 59% - Sedang).
    Rencana 0: SELL 40.633-40.867 SL 41.392 TP1 40.090 TP2 39.680 - Kekuatan sinyal 59% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping LTCUSD 202612181307"
+#property description "Eksekusi otomatis mapping LTCUSD 202612181327"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {40.867, 40.497};
 double   P_SL[]   = {41.392, 39.738};
 double   P_TP1[]  = {40.090, 41.343};
 double   P_TP2[]  = {39.680, 41.840};
-datetime P_EXP[]  = {D'2026.12.18 14:07:00', D'2026.12.18 14:07:00'};
+datetime P_EXP[]  = {D'2026.12.18 14:27:00', D'2026.12.18 14:27:00'};
 string   P_NAME[] = {"SELL Range", "BUY Range"};
 int      P_STR[]  = {59, 42};   // kekuatan sinyal %
 int      P_PEL[]  = {-1, 37};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.18 06:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 40.650;
+datetime REF_TIME   = D'2026.12.18 06:27:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 40.710;
 double   OFFSET_MAX = 0.406;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.18 06:07:00';
-datetime MAP_END    = D'2026.12.19 06:07:00';
+datetime MAP_START  = D'2026.12.18 06:27:00';
+datetime MAP_END    = D'2026.12.19 06:27:00';
 
 CTrade   trade;
 string   GVP;

@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//| KPX_SOLUSD_202612181307.mq5                                      |
+//| KPX_SOLUSD_202612181327.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 18 Des 2026, 13.07 WIB - SOLUSD 55.650                  |
+//| Mapping: 18 Des 2026, 13.27 WIB - SOLUSD 55.840                  |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
@@ -17,14 +17,14 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping SOLUSD 202612181307"
+#property description "Eksekusi otomatis mapping SOLUSD 202612181327"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
 input double InpRiskPercent   = 0.5;   // Risiko per transaksi (% balance), 0 = lot tetap
 input double InpFixedLot      = 0.01;  // Lot tetap (dipakai bila risiko = 0)
 input double InpMaxRiskMult   = 2.0;   // Tolak entry bila lot minimum berisiko > N x risiko yang diatur (modal terlalu kecil)
-input double InpMaxSpread     = 0.083;  // Spread maksimal (harga)
+input double InpMaxSpread     = 0.084;  // Spread maksimal (harga)
 input bool   InpOnePosition   = true;  // Hanya 1 posisi terbuka sekaligus
 input group "Entry"
 input bool   InpConfirmCandle = false; // Tunggu candle konfirmasi di zona (false = entry saat harga menyentuh zona, sama dengan backtest)
@@ -53,17 +53,17 @@ double   P_EHI[]  = {56.144, 55.644};
 double   P_SL[]   = {56.792, 54.708};
 double   P_TP1[]  = {55.140, 56.570};
 double   P_TP2[]  = {54.630, 57.290};
-datetime P_EXP[]  = {D'2026.12.18 14:07:00', D'2026.12.18 14:07:00'};
+datetime P_EXP[]  = {D'2026.12.18 14:27:00', D'2026.12.18 14:27:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
 int      P_STR[]  = {69, 31};   // kekuatan sinyal %
 int      P_PEL[]  = {47, 41};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.18 06:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 55.810;
-double   OFFSET_MAX = 0.556;
+datetime REF_TIME   = D'2026.12.18 06:27:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 55.850;
+double   OFFSET_MAX = 0.558;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.18 06:07:00';
-datetime MAP_END    = D'2026.12.19 06:07:00';
+datetime MAP_START  = D'2026.12.18 06:27:00';
+datetime MAP_END    = D'2026.12.19 06:27:00';
 
 CTrade   trade;
 string   GVP;

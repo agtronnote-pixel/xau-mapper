@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//| KPX_XMRUSD_202612181307.mq5                                      |
+//| KPX_XMRUSD_202612181327.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 18 Des 2026, 13.07 WIB - XMRUSD 360.41                  |
+//| Mapping: 18 Des 2026, 13.27 WIB - XMRUSD 359.80                  |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping XMRUSD 202612181307"
+#property description "Eksekusi otomatis mapping XMRUSD 202612181327"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {353.60, 363.85};
 double   P_SL[]   = {344.84, 369.91};
 double   P_TP1[]  = {362.50, 352.25};
 double   P_TP2[]  = {373.28, 347.70};
-datetime P_EXP[]  = {D'2026.12.18 14:07:00', D'2026.12.18 14:07:00'};
+datetime P_EXP[]  = {D'2026.12.18 14:27:00', D'2026.12.18 14:27:00'};
 string   P_NAME[] = {"BUY Range", "SELL Range"};
 int      P_STR[]  = {55, 46};   // kekuatan sinyal %
 int      P_PEL[]  = {45, 46};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.18 06:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 360.87;
+datetime REF_TIME   = D'2026.12.18 06:27:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 360.68;
 double   OFFSET_MAX = 3.60;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.18 06:07:00';
-datetime MAP_END    = D'2026.12.19 06:07:00';
+datetime MAP_START  = D'2026.12.18 06:27:00';
+datetime MAP_END    = D'2026.12.19 06:27:00';
 
 CTrade   trade;
 string   GVP;
