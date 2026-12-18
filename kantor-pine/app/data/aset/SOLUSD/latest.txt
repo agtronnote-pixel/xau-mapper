@@ -1,37 +1,38 @@
-📊 MAPPING SOLUSD — Sab, 19 Des 2026, 02.07 WIB
-Harga: 58.000 | Bias: BULLISH (45%)
+📊 MAPPING SOLUSD — Sab, 19 Des 2026, 03.07 WIB
+Harga: 57.550 | Bias: BULLISH (44%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (55%). Pantau zona BUY 57.369–57.631, jangan paksa entry.
-💪 Kekuatan 55% (Sedang) · Peluang TP1 duluan 43% (44 sampel backtest)
-✓ momentum beli (RSI H1 67)
+Sinyal sedang (54%). Pantau zona BUY 56.867–57.133, jangan paksa entry.
+💪 Kekuatan 54% (Sedang) · Peluang TP1 duluan 43% (44 sampel backtest)
+✓ momentum beli (RSI H1 63)
 ✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di bawah 56.78.
+✕ Penghambat: berita cenderung negatif untuk emas
+❌ Batal bila candle H1 close di bawah 56.268.
 
-🎯 Utama: BUY 57.369–57.631
-💪 Kekuatan sinyal: 55% (Sedang) · peluang 43% | RR 1:1.6
-SL 56.780 | TP1 58.650 | TP2 59.660 | s/d 10.07 WIB
+🎯 Utama: BUY 56.867–57.133
+💪 Kekuatan sinyal: 54% (Sedang) · peluang 43% | RR 1:1.58
+SL 56.268 | TP1 58.160 | TP2 58.650 | s/d 11.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: SELL 58.029–58.291
-💪 Kekuatan sinyal: 48% (Lemah) · peluang 40% | RR 1:1.5
-SL 58.880 | TP1 57.080 | TP2 56.257 | s/d 10.07 WIB
+🎯 Alternatif: SELL 58.027–58.293
+💪 Kekuatan sinyal: 49% (Lemah) · peluang 40% | RR 1:1.58
+SL 58.892 | TP1 57.000 | TP2 56.257 | s/d 11.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (02.22): 58.000
-+1 jam (03.07): 58.010
-+4 jam (06.07): 58.039
-+24 jam (02.07): 58.128
++15 mnt (03.22): 57.550
++1 jam (04.07): 57.559
++4 jam (07.07): 57.584
++24 jam (03.07): 57.662
 
 🕒 Jadwal
-02.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 39%
-05.07–02.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 45%
+03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 39%
+05.07–03.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 45%
 
-🧱 Level: R 58.650 · R 58.160 · S 57.500 · P 56.257 · S 55.940 · S 55.760 · S 55.540 · S 55.140 · S 54.890 · S 54.660 · S 54.010
-❌ Invalidasi: Candle H1 close di bawah 56.78
+🧱 Level: R 58.650 · R 58.160 · S 57.500 · S 57.000 · P 56.257 · S 55.940 · S 55.760 · S 55.540 · S 55.140 · S 54.890 · S 54.660 · S 54.010
+❌ Invalidasi: Candle H1 close di bawah 56.268
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · SOLUSD · Bukan nasihat keuangan, selalu pakai SL.
