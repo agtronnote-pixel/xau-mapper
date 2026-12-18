@@ -1,39 +1,39 @@
-📊 MAPPING BCHUSD — Sab, 19 Des 2026, 01.07 WIB
-Harga: 178.90 | Bias: BEARISH (60%)
+📊 MAPPING BCHUSD — Sab, 19 Des 2026, 01.46 WIB
+Harga: 179.90 | Bias: BEARISH (59%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 179.53–180.47 saat harga menyentuh zona.
+SELL di 180.43–181.37 saat harga menyentuh zona.
 💪 Kekuatan 76% (Kuat) · Peluang TP1 duluan 55% (214 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ struktur lower high/lower low
 ✓ dolar & yield riil menguat
-✕ Penghambat: momentum beli (RSI H1 52)
-❌ Batal bila candle H1 close di atas 182.57.
+✕ Penghambat: momentum beli (RSI H1 55)
+❌ Batal bila candle H1 close di atas 183.47.
 
-🎯 Utama: SELL 179.53–180.47
-💪 Kekuatan sinyal: 76% (Kuat) · peluang 55% | RR 1:1.25
-SL 182.57 | TP1 176.80 | TP2 174.90 | s/d 09.07 WIB
+🎯 Utama: SELL 180.43–181.37
+💪 Kekuatan sinyal: 76% (Kuat) · peluang 55% | RR 1:1.6
+SL 183.47 | TP1 176.80 | TP2 174.90 | s/d 09.46 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 177.53–178.47
-💪 Kekuatan sinyal: 24% (Lemah) · peluang 45% | RR 1:1.13
-SL 175.43 | TP1 180.90 | TP2 184.30 | s/d 09.07 WIB
+🎯 Alternatif: BUY 178.53–179.47
+💪 Kekuatan sinyal: 26% (Lemah) · peluang 45% | RR 1:1.5
+SL 176.43 | TP1 182.86 | TP2 184.30 | s/d 09.46 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (01.22): 178.89
-+1 jam (02.07): 178.87
-+4 jam (05.07): 178.75
-+24 jam (01.07): 177.88
++15 mnt (02.01): 179.89
++1 jam (02.46): 179.87
++4 jam (05.46): 179.75
++24 jam (01.46): 178.92
 
 🕒 Jadwal
-01.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 49%
-05.07–01.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 44%
+01.46–05.16 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 49%
+05.16–01.46 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 44%
 
-🧱 Level: R 186.90 · R 186.10 · R 184.30 · P 180.90 · R 180.00 · R 179.00 · S 178.00 · S 176.80 · S 175.70 · S 174.90 · S 173.80 · S 171.60
-❌ Invalidasi: Candle H1 close di atas 182.57
+🧱 Level: R 186.90 · R 186.10 · R 184.30 · P 180.90 · R 180.00 · S 179.00 · S 176.80 · S 175.70 · S 174.90 · S 173.80 · S 171.60
+❌ Invalidasi: Candle H1 close di atas 183.47
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · BCHUSD · Bukan nasihat keuangan, selalu pakai SL.
