@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping DOGEUSD 202612190507", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (DOGEUSD) dari mapping 2026-12-18T22:07:42.274Z (harga 0.048160).
+indicator("KPX Mapping DOGEUSD 202612190542", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (DOGEUSD) dari mapping 2026-12-18T22:42:18.458Z (harga 0.047970).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -14,9 +14,8 @@ var bool drawn = false
 if barstate.islast and not drawn
     drawn := true
     if showLevels
-        drawLine(0.048500, color.red, "R Angka bulat", false)
         drawLine(0.048250, color.red, "R Angka bulat", false)
-        drawLine(0.048020, color.green, "S High kemarin (PDH)", false)
+        drawLine(0.048020, color.red, "R High kemarin (PDH)", false)
         drawLine(0.047827, color.green, "S R1 harian", false)
         drawLine(0.046250, color.green, "S Swing high H1", false)
         drawLine(0.045863, color.gray, "P Pivot harian", false)
@@ -26,17 +25,17 @@ if barstate.islast and not drawn
         drawLine(0.043900, color.green, "S Low kemarin (PDL)", false)
         drawLine(0.043707, color.green, "S S1 harian", false)
     if showPlans
-        box.new(bar_index - 20, 0.048140 + offset, bar_index + 40, 0.047900 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 70%", text_color=color.green, text_size=size.small)
-        drawLine(0.047361, color.red, "SL BUY", true)
-        drawLine(0.049009, color.blue, "TP1 BUY", true)
-        drawLine(0.049997, color.blue, "TP2 BUY", true)
-        box.new(bar_index - 20, 0.048620 + offset, bar_index + 40, 0.048380 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 30%", text_color=color.red, text_size=size.small)
-        drawLine(0.049159, color.red, "SL SELL", true)
-        drawLine(0.047827, color.blue, "TP1 SELL", true)
+        box.new(bar_index - 20, 0.047947 + offset, bar_index + 40, 0.047707 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 67%", text_color=color.green, text_size=size.small)
+        drawLine(0.047168, color.red, "SL BUY", true)
+        drawLine(0.048815, color.blue, "TP1 BUY", true)
+        drawLine(0.049804, color.blue, "TP2 BUY", true)
+        box.new(bar_index - 20, 0.048370 + offset, bar_index + 40, 0.048130 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 35%", text_color=color.red, text_size=size.small)
+        drawLine(0.048909, color.red, "SL SELL", true)
+        drawLine(0.047262, color.blue, "TP1 SELL", true)
         drawLine(0.046250, color.blue, "TP2 SELL", true)
 
-inZone0 = close >= 0.047900 + offset and close <= 0.048140 + offset
+inZone0 = close >= 0.047707 + offset and close <= 0.047947 + offset
 alertcondition(inZone0 and not inZone0[1], "KPX BUY Utama: masuk zona", "DOGEUSD masuk zona BUY {{close}} - EA entry")
-inZone1 = close >= 0.048380 + offset and close <= 0.048620 + offset
+inZone1 = close >= 0.048130 + offset and close <= 0.048370 + offset
 alertcondition(inZone1 and not inZone1[1], "KPX SELL Alternatif: masuk zona", "DOGEUSD masuk zona SELL {{close}} - EA entry")
 plot(na, "KPX")
