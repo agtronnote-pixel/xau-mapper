@@ -1,23 +1,23 @@
 //+------------------------------------------------------------------+
-//| KPX_GBPUSD_202612180808.mq5                                      |
+//| KPX_GBPUSD_202612180907.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 18 Des 2026, 08.08 WIB - GBPUSD 1.27890                 |
+//| Mapping: 18 Des 2026, 09.07 WIB - GBPUSD 1.27890                 |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: SIDEWAYS - Keyakinan 40%
-   Ringkasan: GBPUSD bergerak dalam range (1/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Range di 1.27902-1.27984 (kekuatan sinyal 51% - Sedang).
-   Rencana 0: SELL 1.27902-1.27984 SL 1.28170 TP1 1.27709 TP2 1.27500 - Kekuatan sinyal 51% (Sedang)
+/* Bias: BULLISH - Keyakinan 51%
+   Ringkasan: GBPUSD cenderung naik (2/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Utama di 1.2779-1.27872 (kekuatan sinyal 60% - Sedang).
+   Rencana 0: BUY 1.27790-1.27872 SL 1.27605 TP1 1.28198 TP2 1.28500 - Kekuatan sinyal 60% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: BUY 1.27668-1.27750 SL 1.27482 TP1 1.27943 TP2 1.28198 - Kekuatan sinyal 48% (Lemah)
+   Rencana 1: SELL 1.27902-1.27984 SL 1.28169 TP1 1.27709 TP2 1.27500 - Kekuatan sinyal 41% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di atas 1.2817
+   Invalidasi: Candle H1 close di bawah 1.27605
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping GBPUSD 202612180808"
+#property description "Eksekusi otomatis mapping GBPUSD 202612180907"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -47,23 +47,23 @@ input ulong  InpMagic         = 523648585; // Magic number (tetap per aset)
 input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
-int      P_TYPE[] = {1, 0};   // 0=BUY 1=SELL
-double   P_ELO[]  = {1.27902, 1.27668};
-double   P_EHI[]  = {1.27984, 1.27750};
-double   P_SL[]   = {1.28170, 1.27482};
-double   P_TP1[]  = {1.27709, 1.27943};
-double   P_TP2[]  = {1.27500, 1.28198};
-datetime P_EXP[]  = {D'2026.12.18 09:08:00', D'2026.12.18 09:08:00'};
-string   P_NAME[] = {"SELL Range", "BUY Range"};
-int      P_STR[]  = {51, 48};   // kekuatan sinyal %
+int      P_TYPE[] = {0, 1};   // 0=BUY 1=SELL
+double   P_ELO[]  = {1.27790, 1.27902};
+double   P_EHI[]  = {1.27872, 1.27984};
+double   P_SL[]   = {1.27605, 1.28169};
+double   P_TP1[]  = {1.28198, 1.27709};
+double   P_TP2[]  = {1.28500, 1.27500};
+datetime P_EXP[]  = {D'2026.12.18 10:07:00', D'2026.12.18 10:07:00'};
+string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
+int      P_STR[]  = {60, 41};   // kekuatan sinyal %
 int      P_PEL[]  = {-1, -1};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.18 01:08:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 1.27984;
+datetime REF_TIME   = D'2026.12.18 02:07:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 1.28015;
 double   OFFSET_MAX = 0.01279;
-datetime NT_START[] = {D'2026.12.18 22:08:00'};
-datetime NT_END[]   = {D'2026.12.19 01:08:00'};
-datetime MAP_START  = D'2026.12.18 01:08:00';
-datetime MAP_END    = D'2026.12.19 01:08:00';
+datetime NT_START[] = {D'2026.12.18 22:07:00'};
+datetime NT_END[]   = {D'2026.12.19 02:07:00'};
+datetime MAP_START  = D'2026.12.18 02:07:00';
+datetime MAP_END    = D'2026.12.19 02:07:00';
 
 CTrade   trade;
 string   GVP;
