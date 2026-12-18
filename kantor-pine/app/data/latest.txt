@@ -1,38 +1,38 @@
-📊 MAPPING XAUUSD — Sab, 19 Des 2026, 03.07 WIB
-Harga: 3653.06 | Bias: BEARISH (57%)
+📊 MAPPING XAUUSD — Sab, 19 Des 2026, 04.07 WIB
+Harga: 3652.06 | Bias: BEARISH (57%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (67%). Pantau zona SELL 3655.77–3660.97, jangan paksa entry.
+Sinyal sedang (67%). Pantau zona SELL 3655.74–3661.02, jangan paksa entry.
 💪 Kekuatan 67% (Sedang) · Peluang TP1 duluan 43% (53 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
 ✓ berita cenderung negatif untuk emas
-❌ Batal bila candle H1 close di atas 3672.67.
+❌ Batal bila candle H1 close di atas 3672.9.
 
-🎯 Utama: SELL 3655.77–3660.97
-💪 Kekuatan sinyal: 67% (Sedang) · peluang 43% | RR 1:1.09
-SL 3672.67 | TP1 3642.74 | TP2 3625.94 | s/d 11.07 WIB
+🎯 Utama: SELL 3655.74–3661.02
+💪 Kekuatan sinyal: 67% (Sedang) · peluang 43% | RR 1:1.08
+SL 3672.90 | TP1 3642.76 | TP2 3625.96 | s/d 12.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 3640.14–3645.34
-💪 Kekuatan sinyal: 33% (Lemah) · peluang 43% | RR 1:1.09
-SL 3628.44 | TP1 3658.37 | TP2 3669.94 | s/d 11.07 WIB
+🎯 Alternatif: BUY 3640.12–3645.40
+💪 Kekuatan sinyal: 32% (Lemah) · peluang 43% | RR 1:1.08
+SL 3628.24 | TP1 3658.38 | TP2 3669.96 | s/d 12.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (03.22): 3653.09
-+1 jam (04.07): 3652.71
-+4 jam (07.07): 3651.16
-+24 jam (03.07): 3644.34
++15 mnt (04.22): 3652.09
++1 jam (05.07): 3651.70
++4 jam (08.07): 3650.11
++24 jam (04.07): 3643.11
 
 🕒 Jadwal
-03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
-05.07–03.07 NO TRADE: Pasar tutup
+04.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
+05.07–04.07 NO TRADE: Pasar tutup
 
-🧱 Level: R 3726.47 · R 3720.84 · R 3713.54 · P 3689.61 · R 3675.00 · R 3669.94 · R 3662.64 · R 3658.37 · S 3652.74 · S 3642.74 · S 3625.94
-❌ Invalidasi: Candle H1 close di atas 3672.67
+🧱 Level: R 3726.48 · R 3720.86 · R 3713.56 · P 3689.62 · R 3675.00 · R 3669.96 · R 3662.66 · R 3658.38 · R 3652.76 · S 3642.76 · S 3625.96
+❌ Invalidasi: Candle H1 close di atas 3672.9
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · XAUUSD · Bukan nasihat keuangan, selalu pakai SL.
