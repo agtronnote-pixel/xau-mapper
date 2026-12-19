@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//| KPX_DOGEUSD_202612192101.mq5                                     |
+//| KPX_DOGEUSD_202612192107.mq5                                     |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 19 Des 2026, 21.01 WIB - DOGEUSD 0.050080               |
+//| Mapping: 19 Des 2026, 21.07 WIB - DOGEUSD 0.050040               |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping DOGEUSD 202612192101"
+#property description "Eksekusi otomatis mapping DOGEUSD 202612192107"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {0.049895, 0.050735};
 double   P_SL[]   = {0.049147, 0.051253};
 double   P_TP1[]  = {0.050620, 0.049780};
 double   P_TP2[]  = {0.051679, 0.049197};
-datetime P_EXP[]  = {D'2026.12.19 22:01:00', D'2026.12.19 22:01:00'};
+datetime P_EXP[]  = {D'2026.12.19 22:07:00', D'2026.12.19 22:07:00'};
 string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
 int      P_STR[]  = {64, 37};   // kekuatan sinyal %
 int      P_PEL[]  = {-1, 37};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.19 14:01:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 0.050100;
-double   OFFSET_MAX = 0.000501;
+datetime REF_TIME   = D'2026.12.19 14:07:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 0.050080;
+double   OFFSET_MAX = 0.000500;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.19 14:01:00';
-datetime MAP_END    = D'2026.12.20 14:01:00';
+datetime MAP_START  = D'2026.12.19 14:07:00';
+datetime MAP_END    = D'2026.12.20 14:07:00';
 
 CTrade   trade;
 string   GVP;
