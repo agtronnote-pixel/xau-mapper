@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping BCHUSD 202612191507", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (BCHUSD) dari mapping 2026-12-19T08:07:38.212Z (harga 188.00).
+indicator("KPX Mapping BCHUSD 202612191607", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (BCHUSD) dari mapping 2026-12-19T09:07:43.050Z (harga 187.70).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -15,7 +15,7 @@ if barstate.islast and not drawn
     drawn := true
     if showLevels
         drawLine(189.00, color.red, "R Angka bulat", false)
-        drawLine(188.00, color.green, "S Angka bulat", false)
+        drawLine(188.00, color.red, "R Angka bulat", false)
         drawLine(186.90, color.green, "S Swing high H1", false)
         drawLine(186.10, color.green, "S Swing high H1", false)
         drawLine(183.67, color.green, "S R1 harian", false)
@@ -28,11 +28,11 @@ if barstate.islast and not drawn
         drawLine(171.60, color.green, "S Low kemarin (PDL)", false)
     if showPlans
         box.new(bar_index - 20, 187.31 + offset, bar_index + 40, 186.49 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 68%", text_color=color.green, text_size=size.small)
-        drawLine(184.64, color.red, "SL BUY", true)
-        drawLine(190.29, color.blue, "TP1 BUY", true)
-        drawLine(193.68, color.blue, "TP2 BUY", true)
+        drawLine(184.63, color.red, "SL BUY", true)
+        drawLine(190.31, color.blue, "TP1 BUY", true)
+        drawLine(193.71, color.blue, "TP2 BUY", true)
         box.new(bar_index - 20, 189.41 + offset, bar_index + 40, 188.59 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 34%", text_color=color.red, text_size=size.small)
-        drawLine(191.26, color.red, "SL SELL", true)
+        drawLine(191.27, color.red, "SL SELL", true)
         drawLine(186.10, color.blue, "TP1 SELL", true)
         drawLine(183.67, color.blue, "TP2 SELL", true)
 
