@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//| KPX_LTCUSD_202612200107.mq5                                      |
+//| KPX_LTCUSD_202612200116.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 20 Des 2026, 01.07 WIB - LTCUSD 43.080                  |
+//| Mapping: 20 Des 2026, 01.16 WIB - LTCUSD 43.070                  |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping LTCUSD 202612200107"
+#property description "Eksekusi otomatis mapping LTCUSD 202612200116"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {42.926, 43.346};
 double   P_SL[]   = {42.302, 43.778};
 double   P_TP1[]  = {43.870, 42.480};
 double   P_TP2[]  = {44.414, 42.050};
-datetime P_EXP[]  = {D'2026.12.20 02:07:00', D'2026.12.20 02:07:00'};
+datetime P_EXP[]  = {D'2026.12.20 02:16:00', D'2026.12.20 02:16:00'};
 string   P_NAME[] = {"BUY Range", "SELL Range"};
 int      P_STR[]  = {61, 43};   // kekuatan sinyal %
 int      P_PEL[]  = {-1, 42};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.19 18:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 43.100;
+datetime REF_TIME   = D'2026.12.19 18:16:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 43.090;
 double   OFFSET_MAX = 0.431;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.19 18:07:00';
-datetime MAP_END    = D'2026.12.20 18:07:00';
+datetime MAP_START  = D'2026.12.19 18:16:00';
+datetime MAP_END    = D'2026.12.20 18:16:00';
 
 CTrade   trade;
 string   GVP;

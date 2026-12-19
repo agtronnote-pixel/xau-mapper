@@ -1,5 +1,5 @@
-📊 MAPPING DOGEUSD — Min, 20 Des 2026, 01.07 WIB
-Harga: 0.049390 | Bias: BEARISH (50%)
+📊 MAPPING DOGEUSD — Min, 20 Des 2026, 01.16 WIB
+Harga: 0.049350 | Bias: BEARISH (51%)
 
 ➡️ KEPUTUSAN: TUNGGU
 Sistem belum punya keunggulan teruji di DOGEUSD (uji backtest -0.24R per trade). Pakai sebagai peta level saja — zona SELL 0.049401–0.049599.
@@ -8,31 +8,30 @@ Sistem belum punya keunggulan teruji di DOGEUSD (uji backtest -0.24R per trade).
 ✓ momentum jual (RSI H1 54)
 ✓ struktur range
 ✕ Penghambat: trend H1 & harian naik
-✕ Penghambat: berita cenderung positif untuk emas
 ❌ Batal bila candle H1 close di atas 0.050045.
 
 🎯 Utama: SELL 0.049401–0.049599
 💪 Kekuatan sinyal: 66% (Sedang) | RR 1:1.8
-SL 0.050045 | TP1 0.048520 | TP2 0.047253 | s/d 09.07 WIB
+SL 0.050045 | TP1 0.048520 | TP2 0.047253 | s/d 09.16 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: BUY 0.049098–0.049296
 💪 Kekuatan sinyal: 36% (Lemah) · peluang 37% | RR 1:1.07
-SL 0.048652 | TP1 0.049780 | TP2 0.050620 | s/d 09.07 WIB
+SL 0.048652 | TP1 0.049780 | TP2 0.050620 | s/d 09.16 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (01.22): 0.049389
-+1 jam (02.07): 0.049386
-+4 jam (05.07): 0.049372
-+24 jam (01.07): 0.049299
++15 mnt (01.31): 0.049349
++1 jam (02.16): 0.049346
++4 jam (05.16): 0.049332
++24 jam (01.16): 0.049256
 
 🕒 Jadwal
-01.07–01.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 47%
+01.16–01.16 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 47%
 
-🧱 Level: R 0.050620 · R 0.049980 · R 0.049780 · R 0.049500 · S 0.049197 · S 0.048520 · P 0.047253 · S 0.045987 · S 0.045640 · S 0.045310
+🧱 Level: R 0.050620 · R 0.049980 · R 0.049780 · R 0.049500 · S 0.049197 · S 0.049000 · S 0.048520 · P 0.047253 · S 0.045987 · S 0.045640 · S 0.045310
 ❌ Invalidasi: Candle H1 close di atas 0.050045
 ⚠️ Agent tanpa data cukup: Clara
 

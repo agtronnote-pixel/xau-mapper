@@ -1,11 +1,11 @@
 //+------------------------------------------------------------------+
-//| KPX_DOGEUSD_202612200107.mq5                                     |
+//| KPX_DOGEUSD_202612200116.mq5                                     |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 20 Des 2026, 01.07 WIB - DOGEUSD 0.049390               |
+//| Mapping: 20 Des 2026, 01.16 WIB - DOGEUSD 0.049350               |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: BEARISH - Keyakinan 50%
+/* Bias: BEARISH - Keyakinan 51%
    Ringkasan: DOGEUSD cenderung turun (3/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 0.049401-0.049599 (kekuatan sinyal 66% - Sedang).
    Rencana 0: SELL 0.049401-0.049599 SL 0.050045 TP1 0.048520 TP2 0.047253 - Kekuatan sinyal 66% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping DOGEUSD 202612200107"
+#property description "Eksekusi otomatis mapping DOGEUSD 202612200116"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {0.049599, 0.049296};
 double   P_SL[]   = {0.050045, 0.048652};
 double   P_TP1[]  = {0.048520, 0.049780};
 double   P_TP2[]  = {0.047253, 0.050620};
-datetime P_EXP[]  = {D'2026.12.20 02:07:00', D'2026.12.20 02:07:00'};
+datetime P_EXP[]  = {D'2026.12.20 02:16:00', D'2026.12.20 02:16:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
 int      P_STR[]  = {66, 36};   // kekuatan sinyal %
 int      P_PEL[]  = {-1, 37};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.19 18:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 0.049410;
+datetime REF_TIME   = D'2026.12.19 18:16:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 0.049390;
 double   OFFSET_MAX = 0.000494;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.19 18:07:00';
-datetime MAP_END    = D'2026.12.20 18:07:00';
+datetime MAP_START  = D'2026.12.19 18:16:00';
+datetime MAP_END    = D'2026.12.20 18:16:00';
 
 CTrade   trade;
 string   GVP;

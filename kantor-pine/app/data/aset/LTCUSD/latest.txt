@@ -1,5 +1,5 @@
-📊 MAPPING LTCUSD — Min, 20 Des 2026, 01.07 WIB
-Harga: 43.080 | Bias: SIDEWAYS (45%)
+📊 MAPPING LTCUSD — Min, 20 Des 2026, 01.16 WIB
+Harga: 43.070 | Bias: SIDEWAYS (45%)
 
 ➡️ KEPUTUSAN: BUY
 BUY di 42.734–42.926 saat harga menyentuh zona.
@@ -11,24 +11,24 @@ BUY di 42.734–42.926 saat harga menyentuh zona.
 
 🎯 Range: BUY 42.734–42.926
 💪 Kekuatan sinyal: 61% (Sedang) · peluang 39% | RR 1:1.97
-SL 42.302 | TP1 43.870 | TP2 44.414 | s/d 09.07 WIB
+SL 42.302 | TP1 43.870 | TP2 44.414 | s/d 09.16 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Range: SELL 43.154–43.346
 💪 Kekuatan sinyal: 43% (Lemah) · peluang 42% | RR 1:1.46
-SL 43.778 | TP1 42.480 | TP2 42.050 | s/d 09.07 WIB
+SL 43.778 | TP1 42.480 | TP2 42.050 | s/d 09.16 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (01.22): 43.081
-+1 jam (02.07): 43.083
-+4 jam (05.07): 43.094
-+24 jam (01.07): 43.165
++15 mnt (01.31): 43.071
++1 jam (02.16): 43.073
++4 jam (05.16): 43.084
++24 jam (01.16): 43.154
 
 🕒 Jadwal
-01.07–01.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 49%
+01.16–01.16 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 49%
 
 🧱 Level: R 43.870 · R 43.250 · S 43.000 · S 42.830 · S 42.480 · S 42.050 · P 41.470 · S 40.460 · S 40.110
 ❌ Invalidasi: Candle H1 close di bawah 42.302
