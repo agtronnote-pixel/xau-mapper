@@ -1,37 +1,37 @@
-📊 MAPPING DOTUSD — Sab, 19 Des 2026, 07.07 WIB
-Harga: 0.58500 | Bias: SIDEWAYS (39%)
+📊 MAPPING DOTUSD — Sab, 19 Des 2026, 08.07 WIB
+Harga: 0.58400 | Bias: SIDEWAYS (37%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (51%). Pantau zona BUY 0.57813–0.58121, jangan paksa entry.
-💪 Kekuatan 51% (Sedang)
+Sinyal sedang (52%). Pantau zona BUY 0.57807–0.58127, jangan paksa entry.
+💪 Kekuatan 52% (Sedang)
 ✓ dolar & yield riil menguat
 ✓ berita cenderung negatif untuk emas
-✕ Penghambat: momentum beli (RSI H1 57)
-❌ Batal bila candle H1 close di bawah 0.57119.
+✕ Penghambat: momentum beli (RSI H1 60)
+❌ Batal bila candle H1 close di bawah 0.57087.
 
-🎯 Range: BUY 0.57813–0.58121
-💪 Kekuatan sinyal: 51% (Sedang) | RR 1:1.22
-SL 0.57119 | TP1 0.59000 | TP2 0.59833 | s/d 15.07 WIB
+🎯 Range: BUY 0.57807–0.58127
+💪 Kekuatan sinyal: 52% (Sedang) | RR 1:1.17
+SL 0.57087 | TP1 0.59000 | TP2 0.59833 | s/d 16.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: SELL 0.58846–0.59154
-💪 Kekuatan sinyal: 49% (Lemah) · peluang 48% | RR 1:1.22
-SL 0.59848 | TP1 0.57967 | TP2 0.56633 | s/d 15.07 WIB
+🎯 Range: SELL 0.58440–0.58760
+💪 Kekuatan sinyal: 48% (Lemah) · peluang 48% | RR 1:1.5
+SL 0.59480 | TP1 0.57280 | TP2 0.56633 | s/d 16.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (07.22): 0.58500
-+1 jam (08.07): 0.58497
-+4 jam (11.07): 0.58486
-+24 jam (07.07): 0.58432
++15 mnt (08.22): 0.58400
++1 jam (09.07): 0.58399
++4 jam (12.07): 0.58393
++24 jam (08.07): 0.58365
 
 🕒 Jadwal
-07.07–07.07 ENTRY: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 55%
+08.07–08.07 ENTRY: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 55%
 
-🧱 Level: R 0.59833 · R 0.59300 · R 0.59000 · R 0.58600 · P 0.57967 · S 0.56633 · S 0.56300 · S 0.56100
-❌ Invalidasi: Candle H1 close di bawah 0.57119
+🧱 Level: R 0.59833 · R 0.59300 · R 0.59000 · R 0.58600 · P 0.57967 · S 0.56633 · S 0.56100
+❌ Invalidasi: Candle H1 close di bawah 0.57087
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · DOTUSD · Bukan nasihat keuangan, selalu pakai SL.
