@@ -1,36 +1,37 @@
-📊 MAPPING SOLUSD — Sab, 19 Des 2026, 23.07 WIB
-Harga: 60.260 | Bias: SIDEWAYS (41%)
+📊 MAPPING SOLUSD — Min, 20 Des 2026, 00.07 WIB
+Harga: 60.160 | Bias: BULLISH (50%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (53%). Pantau zona BUY 59.897–60.103, jangan paksa entry.
-💪 Kekuatan 53% (Sedang) · Peluang TP1 duluan 43% (39 sampel backtest)
+Sinyal sedang (61%). Pantau zona BUY 59.903–60.097, jangan paksa entry.
+💪 Kekuatan 61% (Sedang) · Peluang TP1 duluan 45% (39 sampel backtest)
 ✓ trend H1 & harian naik
+✓ struktur higher high/higher low
 ✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di bawah 59.434.
+❌ Batal bila candle H1 close di bawah 59.468.
 
-🎯 Range: BUY 59.897–60.103
-💪 Kekuatan sinyal: 53% (Sedang) · peluang 43% | RR 1:1.17
-SL 59.434 | TP1 60.660 | TP2 61.000 | s/d 07.07 WIB
+🎯 Utama: BUY 59.903–60.097
+💪 Kekuatan sinyal: 61% (Sedang) · peluang 45% | RR 1:1.24
+SL 59.468 | TP1 60.660 | TP2 61.596 | s/d 08.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: SELL 60.397–60.603
-💪 Kekuatan sinyal: 47% (Lemah) · peluang 41% | RR 1:1.25
-SL 61.067 | TP1 59.790 | TP2 59.273 | s/d 07.07 WIB
+🎯 Alternatif: SELL 60.403–60.597
+💪 Kekuatan sinyal: 40% (Lemah) · peluang 41% | RR 1:1.33
+SL 61.032 | TP1 59.790 | TP2 59.500 | s/d 08.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (23.22): 60.260
-+1 jam (00.07): 60.263
-+4 jam (03.07): 60.273
-+24 jam (23.07): 60.298
++15 mnt (00.22): 60.160
++1 jam (01.07): 60.167
++4 jam (04.07): 60.188
++24 jam (00.07): 60.240
 
 🕒 Jadwal
-23.07–23.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 46%
+00.07–00.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 46%
 
-🧱 Level: R 61.000 · R 60.660 · R 60.500 · S 60.000 · S 59.790 · S 59.273 · S 58.510 · P 56.967 · S 55.423 · S 54.890 · S 54.660
-❌ Invalidasi: Candle H1 close di bawah 59.434
+🧱 Level: R 60.660 · R 60.500 · S 60.000 · S 59.790 · S 59.500 · S 59.273 · S 58.510 · S 57.090 · P 56.967 · S 55.423 · S 54.890 · S 54.660
+❌ Invalidasi: Candle H1 close di bawah 59.468
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · SOLUSD · Bukan nasihat keuangan, selalu pakai SL.
