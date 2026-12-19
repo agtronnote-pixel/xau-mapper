@@ -3,11 +3,10 @@ Harga: 1.27890 | Bias: BEARISH (54%)
 
 ➡️ KEPUTUSAN: SELL
 Pasar buka Senin, 21 Des, 05.00 WIB. SELL di 1.27972–1.28028 saat harga menyentuh zona.
-💪 Kekuatan 70% (Kuat)
+💪 Kekuatan 71% (Kuat)
 ✓ trend H1 & harian turun
 ✓ momentum jual (RSI H1 44)
 ✓ dolar & yield riil menguat
-✕ Penghambat: berita cenderung positif untuk emas
 ❌ Batal bila candle H1 close di atas 1.28156.
 
 🔔 Gap pembukaan (tutup 1.27890)
@@ -16,27 +15,27 @@ Pasar buka Senin, 21 Des, 05.00 WIB. SELL di 1.27972–1.28028 saat harga menyen
 • Gap turun — Harga buka di bawah 1.27819: Jangan kejar. Bila harga kembali naik di atas 1.27819 di sesi Asia → peluang BUY menutup gap ke 1.2789. Bila bertahan di bawah → tunggu pullback ke harga pembukaan untuk SELL.
 
 🎯 Utama: SELL 1.27972–1.28028
-💪 Kekuatan sinyal: 70% (Kuat) | RR 1:1.13
+💪 Kekuatan sinyal: 71% (Kuat) | RR 1:1.13
 SL 1.28156 | TP1 1.27824 | TP2 1.27655 | s/d 13.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: BUY 1.27796–1.27852
-💪 Kekuatan sinyal: 19% (Lemah) · peluang 42% | RR 1:1.13
+💪 Kekuatan sinyal: 18% (Lemah) · peluang 42% | RR 1:1.13
 SL 1.27668 | TP1 1.28000 | TP2 1.28174 | s/d 13.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
 +15 mnt (05.15): 1.27891
-+1 jam (06.00): 1.27887
-+4 jam (09.00): 1.27880
-+24 jam (05.00): 1.27900
++1 jam (06.00): 1.27886
++4 jam (09.00): 1.27879
++24 jam (05.00): 1.27901
 
 🕒 Jadwal
 05.00–06.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
 06.00–07.00 WAIT: Likuiditas rendah
-07.00–15.00 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 49%
+07.00–15.00 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 50%
 15.00–20.00 ENTRY: Sesi London: entry saat zona tersentuh
 20.00–22.00 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.00–00.00 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
@@ -44,6 +43,6 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 
 🧱 Level: R 1.28500 · R 1.28174 · R 1.28058 · R 1.28000 · S 1.27884 · P 1.27824 · S 1.27751 · S 1.27655 · S 1.27590 · S 1.27474
 ❌ Invalidasi: Candle H1 close di atas 1.28156
-⚠️ Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Clara
+⚠️ Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Kabar, Clara
 
 — Kantor Pine · GBPUSD · Bukan nasihat keuangan, selalu pakai SL.
