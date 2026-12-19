@@ -1,37 +1,37 @@
-📊 MAPPING XMRUSD — Min, 20 Des 2026, 05.00 WIB
-Harga: 381.67 | Bias: BULLISH (51%)
+📊 MAPPING XMRUSD — Min, 20 Des 2026, 05.07 WIB
+Harga: 382.35 | Bias: BULLISH (55%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal kuat (71%). Pantau zona BUY 378.82–381.18, jangan paksa entry.
-💪 Kekuatan 71% (Kuat) · Peluang TP1 duluan 44% (183 sampel backtest)
-✓ momentum beli (RSI H1 65)
+Sinyal kuat (75%). Pantau zona BUY 378.82–381.18, jangan paksa entry.
+💪 Kekuatan 75% (Kuat) · Peluang TP1 duluan 44% (183 sampel backtest)
+✓ momentum beli (RSI H1 66)
 ✓ struktur higher high/higher low
 ✓ trend belum jelas
 ✕ Penghambat: dolar & yield riil menguat
 ❌ Batal bila candle H1 close di bawah 373.51.
 
 🎯 Utama: BUY 378.82–381.18
-💪 Kekuatan sinyal: 71% (Kuat) · peluang 44% | RR 1:1.5
-SL 373.51 | TP1 389.74 | TP2 399.47 | s/d 13.00 WIB
+💪 Kekuatan sinyal: 75% (Kuat) · peluang 44% | RR 1:1.5
+SL 373.51 | TP1 389.74 | TP2 399.47 | s/d 13.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: SELL 383.82–386.18
-💪 Kekuatan sinyal: 32% (Lemah) · peluang 51% | RR 1:1.5
-SL 391.49 | TP1 375.27 | TP2 371.00 | s/d 13.00 WIB
+💪 Kekuatan sinyal: 27% (Lemah) · peluang 51% | RR 1:1.5
+SL 391.49 | TP1 375.27 | TP2 371.00 | s/d 13.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (05.15): 381.62
-+1 jam (06.00): 381.60
-+4 jam (09.00): 381.38
-+24 jam (05.00): 384.19
++15 mnt (05.22): 382.28
++1 jam (06.07): 382.26
++4 jam (09.07): 381.96
++24 jam (05.07): 385.82
 
 🕒 Jadwal
-05.00–05.00 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 45%
+05.07–05.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 45%
 
-🧱 Level: R 385.00 · R 381.86 · S 380.00 · S 371.00 · S 368.17 · P 361.55 · S 358.79 · S 352.25
+🧱 Level: R 385.00 · S 381.86 · S 380.00 · S 371.00 · S 368.17 · P 361.55 · S 358.79 · S 352.25
 ❌ Invalidasi: Candle H1 close di bawah 373.51
 ⚠️ Agent tanpa data cukup: Clara
 

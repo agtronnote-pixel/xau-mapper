@@ -1,5 +1,5 @@
-📊 MAPPING DOTUSD — Min, 20 Des 2026, 05.00 WIB
-Harga: 0.59500 | Bias: SIDEWAYS (38%)
+📊 MAPPING DOTUSD — Min, 20 Des 2026, 05.07 WIB
+Harga: 0.59600 | Bias: SIDEWAYS (38%)
 
 ➡️ KEPUTUSAN: TUNGGU
 Sinyal sedang (52%). Pantau zona SELL 0.59667–0.59867, jangan paksa entry.
@@ -10,24 +10,24 @@ Sinyal sedang (52%). Pantau zona SELL 0.59667–0.59867, jangan paksa entry.
 
 🎯 Range: SELL 0.59667–0.59867
 💪 Kekuatan sinyal: 52% (Sedang) · peluang 46% | RR 1:1.21
-SL 0.60317 | TP1 0.59100 | TP2 0.58600 | s/d 13.00 WIB
+SL 0.60317 | TP1 0.59100 | TP2 0.58600 | s/d 13.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Range: BUY 0.59200–0.59400
 💪 Kekuatan sinyal: 49% (Lemah) · peluang 50% | RR 1:1.45
-SL 0.58750 | TP1 0.60100 | TP2 0.60950 | s/d 13.00 WIB
+SL 0.58750 | TP1 0.60100 | TP2 0.60950 | s/d 13.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (05.15): 0.59500
-+1 jam (06.00): 0.59499
-+4 jam (09.00): 0.59494
-+24 jam (05.00): 0.59469
++15 mnt (05.22): 0.59600
++1 jam (06.07): 0.59599
++4 jam (09.07): 0.59594
++24 jam (05.07): 0.59569
 
 🕒 Jadwal
-05.00–05.00 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 52%
+05.07–05.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 52%
 
 🧱 Level: R 0.60100 · R 0.59767 · S 0.59500 · S 0.59300 · S 0.59100 · S 0.58600 · P 0.57933 · S 0.56567 · S 0.56100
 ❌ Invalidasi: Candle H1 close di atas 0.60317
