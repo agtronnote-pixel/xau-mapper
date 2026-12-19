@@ -1,9 +1,9 @@
 📊 MAPPING XAUUSD — Sen, 21 Des 2026, 06.00 WIB
-Harga: 3657.75 | Bias: BEARISH (47%)
+Harga: 3657.75 | Bias: BEARISH (48%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Pasar buka Senin, 21 Des, 06.00 WIB. Sinyal sedang (59%). Pantau zona SELL 3663–3668.48, jangan paksa entry.
-💪 Kekuatan 59% (Sedang) · Peluang TP1 duluan 48% (57 sampel backtest)
+Pasar buka Senin, 21 Des, 06.00 WIB. Sinyal sedang (60%). Pantau zona SELL 3663–3668.48, jangan paksa entry.
+💪 Kekuatan 60% (Sedang) · Peluang TP1 duluan 43% (53 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
 ✓ berita cenderung negatif untuk emas
@@ -16,22 +16,22 @@ Pasar buka Senin, 21 Des, 06.00 WIB. Sinyal sedang (59%). Pantau zona SELL 3663�
 • Gap turun — Harga buka di bawah 3650.91: Jangan kejar. Bila harga kembali naik di atas 3650.91 di sesi Asia → peluang BUY menutup gap ke 3657.75. Bila bertahan di bawah → tunggu pullback ke harga pembukaan untuk SELL.
 
 🎯 Utama: SELL 3663.00–3668.48
-💪 Kekuatan sinyal: 59% (Sedang) · peluang 48% | RR 1:1.05
+💪 Kekuatan sinyal: 60% (Sedang) · peluang 43% | RR 1:1.05
 SL 3680.79 | TP1 3650.00 | TP2 3626.04 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: BUY 3647.26–3652.74
-💪 Kekuatan sinyal: 31% (Lemah) · peluang 43% | RR 1:1.05
+💪 Kekuatan sinyal: 30% (Lemah) · peluang 43% | RR 1:1.05
 SL 3634.95 | TP1 3665.74 | TP2 3675.00 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
 +15 mnt (06.15): 3657.78
-+1 jam (07.00): 3657.42
-+4 jam (10.00): 3655.98
-+24 jam (06.00): 3649.64
++1 jam (07.00): 3657.39
++4 jam (10.00): 3655.82
++24 jam (06.00): 3648.92
 
 🕒 Jadwal
 06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
