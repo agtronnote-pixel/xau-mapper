@@ -14,11 +14,11 @@ var bool drawn = false
 if barstate.islast and not drawn
     drawn := true
     if showLevels
-        drawLine(7431.67, color.red, "R R1 harian", false)
+        drawLine(7431.00, color.red, "R R1 harian", false)
         drawLine(7383.75, color.red, "R High kemarin (PDH)", false)
-        drawLine(7325.08, color.gray, "P Pivot harian", false)
+        drawLine(7324.75, color.gray, "P Pivot harian", false)
         drawLine(7276.75, color.red, "R Swing high H1", false)
-        drawLine(7266.42, color.red, "R S1 harian", false)
+        drawLine(7265.75, color.red, "R S1 harian", false)
         drawLine(7250.00, color.red, "R Angka bulat", false)
         drawLine(7236.00, color.red, "R Swing low H1", false)
         drawLine(7225.00, color.green, "S Angka bulat", false)
@@ -31,8 +31,8 @@ if barstate.islast and not drawn
     if showPlans
         box.new(bar_index - 20, 7230.02 + offset, bar_index + 40, 7219.98 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 51%", text_color=color.green, text_size=size.small)
         drawLine(7197.38, color.red, "SL BUY", true)
-        drawLine(7266.42, color.blue, "TP1 BUY", true)
-        drawLine(7325.08, color.blue, "TP2 BUY", true)
+        drawLine(7265.75, color.blue, "TP1 BUY", true)
+        drawLine(7324.75, color.blue, "TP2 BUY", true)
         box.new(bar_index - 20, 7255.02 + offset, bar_index + 40, 7244.98 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 26%", text_color=color.red, text_size=size.small)
         drawLine(7277.62, color.red, "SL SELL", true)
         drawLine(7218.50, color.blue, "TP1 SELL", true)

@@ -7,7 +7,7 @@
 //+------------------------------------------------------------------+
 /* Bias: BULLISH - Keyakinan 36%
    Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 21 Des, 06.00 WIB dari harga penutupan 7233.5. SNP500 cenderung naik (3/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Utama di 7219.98-7230.0
-   Rencana 0: BUY 7219.98-7230.02 SL 7197.38 TP1 7266.42 TP2 7325.08 - Kekuatan sinyal 51% (Sedang)
+   Rencana 0: BUY 7219.98-7230.02 SL 7197.38 TP1 7265.75 TP2 7324.75 - Kekuatan sinyal 51% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
    Rencana 1: SELL 7244.98-7255.02 SL 7277.62 TP1 7218.50 TP2 7200.00 - Kekuatan sinyal 26% (Lemah)
@@ -51,14 +51,14 @@ int      P_TYPE[] = {0, 1};   // 0=BUY 1=SELL
 double   P_ELO[]  = {7219.98, 7244.98};
 double   P_EHI[]  = {7230.02, 7255.02};
 double   P_SL[]   = {7197.38, 7277.62};
-double   P_TP1[]  = {7266.42, 7218.50};
-double   P_TP2[]  = {7325.08, 7200.00};
+double   P_TP1[]  = {7265.75, 7218.50};
+double   P_TP2[]  = {7324.75, 7200.00};
 datetime P_EXP[]  = {D'2026.12.21 07:00:00', D'2026.12.21 07:00:00'};
 string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
 int      P_STR[]  = {51, 26};   // kekuatan sinyal %
 int      P_PEL[]  = {39, 44};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.12.18 22:00:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 7373.00;
+double   REF_PRICE  = 7372.00;
 double   OFFSET_MAX = 72.34;
 datetime NT_START[] = {D'2026.12.20 23:00:00', D'2026.12.21 22:00:00'};
 datetime NT_END[]   = {D'2026.12.21 00:00:00', D'2026.12.21 23:00:00'};

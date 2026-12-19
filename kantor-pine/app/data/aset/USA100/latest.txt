@@ -19,7 +19,7 @@ Pasar buka Senin, 21 Des, 06.00 WIB. Sinyal lemah (41%). Pantau zona BUY 27346.2
 
 🎯 Range: BUY 27346.26–27395.74
 💪 Kekuatan sinyal: 41% (Lemah) · peluang 52% | RR 1:1.11
-SL 27234.93 | TP1 27522.00 | TP2 27613.58 | s/d 14.00 WIB
+SL 27234.93 | TP1 27522.00 | TP2 27608.42 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
@@ -30,10 +30,10 @@ Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.15): 27426.42
-+1 jam (07.00): 27426.78
-+4 jam (10.00): 27427.86
-+24 jam (06.00): 27424.96
++15 mnt (06.15): 27426.41
++1 jam (07.00): 27426.80
++4 jam (10.00): 27427.95
++24 jam (06.00): 27424.85
 
 🕒 Jadwal
 06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
@@ -44,8 +44,8 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 00.00–05.00 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 44%
 05.00–06.00 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
 
-🧱 Level: R 28395.83 · R 28153.25 · P 27883.42 · R 27724.25 · R 27613.58 · R 27522.00 · R 27477.00 · S 27371.00 · S 27300.00 · S 27054.00 · S 26902.00 · S 26826.75
+🧱 Level: R 28390.67 · R 28153.25 · P 27880.83 · R 27724.25 · R 27608.42 · R 27522.00 · R 27477.00 · S 27371.00 · S 27300.00 · S 27054.00 · S 26902.00 · S 26826.75
 ❌ Invalidasi: Candle H1 close di bawah 27234.93
-⚠️ Harga spot & candle berbeda 699.50 — cek sumber data · Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Clara
+⚠️ Harga spot & candle berbeda 691.75 — cek sumber data · Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Clara
 
 — Kantor Pine · USA100 · Bukan nasihat keuangan, selalu pakai SL.

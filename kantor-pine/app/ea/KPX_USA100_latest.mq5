@@ -7,7 +7,7 @@
 //+------------------------------------------------------------------+
 /* Bias: SIDEWAYS - Keyakinan 29%
    Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 21 Des, 06.00 WIB dari harga penutupan 27426.5. USA100 bergerak dalam range (2/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Range di 27346.2
-   Rencana 0: BUY 27346.26-27395.74 SL 27234.93 TP1 27522.00 TP2 27613.58 - Kekuatan sinyal 41% (Lemah)
+   Rencana 0: BUY 27346.26-27395.74 SL 27234.93 TP1 27522.00 TP2 27608.42 - Kekuatan sinyal 41% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
    Rencana 1: SELL 27452.26-27501.74 SL 27613.07 TP1 27300.00 TP2 27054.00 - Kekuatan sinyal 36% (Lemah)
@@ -52,13 +52,13 @@ double   P_ELO[]  = {27346.26, 27452.26};
 double   P_EHI[]  = {27395.74, 27501.74};
 double   P_SL[]   = {27234.93, 27613.07};
 double   P_TP1[]  = {27522.00, 27300.00};
-double   P_TP2[]  = {27613.58, 27054.00};
+double   P_TP2[]  = {27608.42, 27054.00};
 datetime P_EXP[]  = {D'2026.12.21 07:00:00', D'2026.12.21 07:00:00'};
 string   P_NAME[] = {"BUY Range", "SELL Range"};
 int      P_STR[]  = {41, 36};   // kekuatan sinyal %
 int      P_PEL[]  = {52, 47};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.12.18 22:00:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 28126.00;
+double   REF_PRICE  = 28118.25;
 double   OFFSET_MAX = 274.26;
 datetime NT_START[] = {D'2026.12.20 23:00:00', D'2026.12.21 22:00:00'};
 datetime NT_END[]   = {D'2026.12.21 00:00:00', D'2026.12.21 23:00:00'};

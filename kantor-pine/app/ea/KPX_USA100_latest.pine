@@ -14,11 +14,11 @@ var bool drawn = false
 if barstate.islast and not drawn
     drawn := true
     if showLevels
-        drawLine(28395.83, color.red, "R R1 harian", false)
+        drawLine(28390.67, color.red, "R R1 harian", false)
         drawLine(28153.25, color.red, "R High kemarin (PDH)", false)
-        drawLine(27883.42, color.gray, "P Pivot harian", false)
+        drawLine(27880.83, color.gray, "P Pivot harian", false)
         drawLine(27724.25, color.red, "R Swing high H1", false)
-        drawLine(27613.58, color.red, "R S1 harian", false)
+        drawLine(27608.42, color.red, "R S1 harian", false)
         drawLine(27522.00, color.red, "R Swing high H1", false)
         drawLine(27477.00, color.red, "R Swing low H1", false)
         drawLine(27371.00, color.green, "S Low kemarin (PDL)", false)
@@ -30,7 +30,7 @@ if barstate.islast and not drawn
         box.new(bar_index - 20, 27395.74 + offset, bar_index + 40, 27346.26 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Range 41%", text_color=color.green, text_size=size.small)
         drawLine(27234.93, color.red, "SL BUY", true)
         drawLine(27522.00, color.blue, "TP1 BUY", true)
-        drawLine(27613.58, color.blue, "TP2 BUY", true)
+        drawLine(27608.42, color.blue, "TP2 BUY", true)
         box.new(bar_index - 20, 27501.74 + offset, bar_index + 40, 27452.26 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Range 36%", text_color=color.red, text_size=size.small)
         drawLine(27613.07, color.red, "SL SELL", true)
         drawLine(27300.00, color.blue, "TP1 SELL", true)
