@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping DOTUSD 202612210207", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (DOTUSD) dari mapping 2026-12-20T19:07:41.113Z (harga 0.59000).
+indicator("KPX Mapping DOTUSD 202612210307", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (DOTUSD) dari mapping 2026-12-20T20:07:40.397Z (harga 0.58900).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -19,7 +19,7 @@ if barstate.islast and not drawn
         drawLine(0.59800, color.red, "R Swing high H1", false)
         drawLine(0.59500, color.red, "R Angka bulat", false)
         drawLine(0.59333, color.gray, "P Pivot harian", false)
-        drawLine(0.59000, color.green, "S Angka bulat", false)
+        drawLine(0.59000, color.red, "R Angka bulat", false)
         drawLine(0.58567, color.green, "S S1 harian", false)
         drawLine(0.58300, color.green, "S Low kemarin (PDL)", false)
     if showPlans
