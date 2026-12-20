@@ -1,35 +1,35 @@
 //+------------------------------------------------------------------+
-//| KPX_DOGEUSD_202612202107.mq5                                     |
+//| KPX_DOGEUSD_202612202207.mq5                                     |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 20 Des 2026, 21.07 WIB - DOGEUSD 0.049950               |
+//| Mapping: 20 Des 2026, 22.07 WIB - DOGEUSD 0.049260               |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: SIDEWAYS - Keyakinan 42%
-   Ringkasan: DOGEUSD bergerak dalam range (2/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Range di 0.050203-0.050377 (kekuatan sinyal 54% - Sedang).
-   Rencana 0: SELL 0.050203-0.050377 SL 0.050768 TP1 0.049780 TP2 0.049260 - Kekuatan sinyal 54% (Sedang)
+/* Bias: BEARISH - Keyakinan 47%
+   Ringkasan: DOGEUSD cenderung turun (2/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 0.049445-0.049675 (kekuatan sinyal 63% - Sedang).
+   Rencana 0: SELL 0.049445-0.049675 SL 0.050192 TP1 0.048500 TP2 0.047910 - Kekuatan sinyal 63% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: BUY 0.049693-0.049867 SL 0.049302 TP1 0.050290 TP2 0.050620 - Kekuatan sinyal 45% (Lemah)
+   Rencana 1: BUY 0.048815-0.049045 SL 0.048298 TP1 0.049780 TP2 0.050290 - Kekuatan sinyal 39% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di atas 0.050768
+   Invalidasi: Candle H1 close di atas 0.050192
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping DOGEUSD 202612202107"
+#property description "Eksekusi otomatis mapping DOGEUSD 202612202207"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
 input double InpRiskPercent   = 0.5;   // Risiko per transaksi (% balance), 0 = lot tetap
 input double InpFixedLot      = 0.01;  // Lot tetap (dipakai bila risiko = 0)
 input double InpMaxRiskMult   = 2.0;   // Tolak entry bila lot minimum berisiko > N x risiko yang diatur (modal terlalu kecil)
-input double InpMaxSpread     = 0.000075;  // Spread maksimal (harga)
+input double InpMaxSpread     = 0.000074;  // Spread maksimal (harga)
 input bool   InpOnePosition   = true;  // Hanya 1 posisi terbuka sekaligus
 input group "Entry"
 input bool   InpConfirmCandle = false; // Tunggu candle konfirmasi di zona (false = entry saat harga menyentuh zona, sama dengan backtest)
 input ENUM_TIMEFRAMES InpConfirmTF = PERIOD_M15; // Timeframe candle konfirmasi
-input double InpZoneTolerance = 0.000043;  // Toleransi di luar zona entry (harga)
+input double InpZoneTolerance = 0.000058;  // Toleransi di luar zona entry (harga)
 input bool   InpAutoOffset    = true;  // Hitung selisih harga broker vs mapping otomatis
 input double InpPriceOffset   = 0.00;  // Selisih manual (dipakai bila otomatis mati/gagal)
 input bool   InpSemuaSinyal   = false; // true = jalankan SEMUA rencana: abaikan filter kekuatan, peluang, keunggulan aset & batas risiko lot (untuk akun demo)
@@ -38,7 +38,7 @@ input int    InpMinStrength   = 101;    // Kekuatan sinyal minimal (%) untuk ent
 input group "Manajemen posisi"
 input double InpPartialPct    = 50;    // % lot ditutup saat TP1
 input bool   InpMoveToBE      = true;  // Geser SL ke entry setelah TP1
-input double InpBEBuffer      = 0.000009;  // Buffer break-even (harga)
+input double InpBEBuffer      = 0.000012;  // Buffer break-even (harga)
 input bool   InpCloseAtEnd    = false; // Tutup semua posisi saat mapping berakhir
 input group "Keamanan"
 input bool   InpAllowReal     = false; // Izinkan trading di akun RIIL (default: hanya akun demo)
@@ -48,22 +48,22 @@ input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
 int      P_TYPE[] = {1, 0};   // 0=BUY 1=SELL
-double   P_ELO[]  = {0.050203, 0.049693};
-double   P_EHI[]  = {0.050377, 0.049867};
-double   P_SL[]   = {0.050768, 0.049302};
-double   P_TP1[]  = {0.049780, 0.050290};
-double   P_TP2[]  = {0.049260, 0.050620};
-datetime P_EXP[]  = {D'2026.12.20 22:07:00', D'2026.12.20 22:07:00'};
-string   P_NAME[] = {"SELL Range", "BUY Range"};
-int      P_STR[]  = {54, 45};   // kekuatan sinyal %
+double   P_ELO[]  = {0.049445, 0.048815};
+double   P_EHI[]  = {0.049675, 0.049045};
+double   P_SL[]   = {0.050192, 0.048298};
+double   P_TP1[]  = {0.048500, 0.049780};
+double   P_TP2[]  = {0.047910, 0.050290};
+datetime P_EXP[]  = {D'2026.12.20 23:07:00', D'2026.12.20 23:07:00'};
+string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
+int      P_STR[]  = {63, 39};   // kekuatan sinyal %
 int      P_PEL[]  = {-1, -1};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.20 14:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 0.049960;
-double   OFFSET_MAX = 0.000500;
+datetime REF_TIME   = D'2026.12.20 15:07:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 0.049330;
+double   OFFSET_MAX = 0.000493;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.20 14:07:00';
-datetime MAP_END    = D'2026.12.21 14:07:00';
+datetime MAP_START  = D'2026.12.20 15:07:00';
+datetime MAP_END    = D'2026.12.21 15:07:00';
 
 CTrade   trade;
 string   GVP;
