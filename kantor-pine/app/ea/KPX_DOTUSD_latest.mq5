@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//| KPX_DOTUSD_202612201306.mq5                                      |
+//| KPX_DOTUSD_202612201308.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 20 Des 2026, 13.06 WIB - DOTUSD 0.59100                 |
+//| Mapping: 20 Des 2026, 13.08 WIB - DOTUSD 0.59100                 |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping DOTUSD 202612201306"
+#property description "Eksekusi otomatis mapping DOTUSD 202612201308"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {0.59480, 0.58746};
 double   P_SL[]   = {0.59988, 0.58012};
 double   P_TP1[]  = {0.58633, 0.59367};
 double   P_TP2[]  = {0.58300, 0.59700};
-datetime P_EXP[]  = {D'2026.12.20 14:06:00', D'2026.12.20 14:06:00'};
+datetime P_EXP[]  = {D'2026.12.20 14:08:00', D'2026.12.20 14:08:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
 int      P_STR[]  = {64, 36};   // kekuatan sinyal %
 int      P_PEL[]  = {-1, 35};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.20 06:06:00';   // waktu harga acuan mapping (GMT)
+datetime REF_TIME   = D'2026.12.20 06:08:00';   // waktu harga acuan mapping (GMT)
 double   REF_PRICE  = 0.59100;
 double   OFFSET_MAX = 0.00591;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.20 06:06:00';
-datetime MAP_END    = D'2026.12.21 06:06:00';
+datetime MAP_START  = D'2026.12.20 06:08:00';
+datetime MAP_END    = D'2026.12.21 06:08:00';
 
 CTrade   trade;
 string   GVP;

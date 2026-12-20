@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//| KPX_SOLUSD_202612201306.mq5                                      |
+//| KPX_SOLUSD_202612201308.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 20 Des 2026, 13.06 WIB - SOLUSD 59.470                  |
+//| Mapping: 20 Des 2026, 13.08 WIB - SOLUSD 59.460                  |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping SOLUSD 202612201306"
+#property description "Eksekusi otomatis mapping SOLUSD 202612201308"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {59.676, 59.246};
 double   P_SL[]   = {60.107, 58.623};
 double   P_TP1[]  = {58.890, 59.790};
 double   P_TP2[]  = {58.470, 60.500};
-datetime P_EXP[]  = {D'2026.12.20 14:06:00', D'2026.12.20 14:06:00'};
+datetime P_EXP[]  = {D'2026.12.20 14:08:00', D'2026.12.20 14:08:00'};
 string   P_NAME[] = {"SELL Range", "BUY Range"};
 int      P_STR[]  = {63, 38};   // kekuatan sinyal %
 int      P_PEL[]  = {45, 43};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.20 06:06:00';   // waktu harga acuan mapping (GMT)
+datetime REF_TIME   = D'2026.12.20 06:08:00';   // waktu harga acuan mapping (GMT)
 double   REF_PRICE  = 59.480;
 double   OFFSET_MAX = 0.595;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.20 06:06:00';
-datetime MAP_END    = D'2026.12.21 06:06:00';
+datetime MAP_START  = D'2026.12.20 06:08:00';
+datetime MAP_END    = D'2026.12.21 06:08:00';
 
 CTrade   trade;
 string   GVP;

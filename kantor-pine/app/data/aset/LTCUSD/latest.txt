@@ -1,5 +1,5 @@
-📊 MAPPING LTCUSD — Min, 20 Des 2026, 13.06 WIB
-Harga: 42.690 | Bias: BEARISH (46%)
+📊 MAPPING LTCUSD — Min, 20 Des 2026, 13.08 WIB
+Harga: 42.680 | Bias: BEARISH (46%)
 
 ➡️ KEPUTUSAN: SELL
 SELL di 42.753–42.947 saat harga menyentuh zona.
@@ -10,26 +10,26 @@ SELL di 42.753–42.947 saat harga menyentuh zona.
 
 🎯 Utama: SELL 42.753–42.947
 💪 Kekuatan sinyal: 65% (Sedang) · peluang 39% | RR 1:1.5
-SL 43.384 | TP1 42.050 | TP2 41.530 | s/d 21.06 WIB
+SL 43.384 | TP1 42.050 | TP2 41.530 | s/d 21.08 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: BUY 42.316–42.510
 💪 Kekuatan sinyal: 36% (Lemah) · peluang 42% | RR 1:1.1
-SL 41.880 | TP1 43.000 | TP2 43.347 | s/d 21.06 WIB
+SL 41.880 | TP1 43.000 | TP2 43.347 | s/d 21.08 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (13.21): 42.688
-+1 jam (14.06): 42.685
-+4 jam (17.06): 42.670
-+24 jam (13.06): 42.573
++15 mnt (13.23): 42.678
++1 jam (14.08): 42.675
++4 jam (17.08): 42.660
++24 jam (13.08): 42.563
 
 🕒 Jadwal
-13.06–06.06 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 49%
-06.06–07.06 WAIT: Likuiditas rendah
-07.06–13.06 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
+13.08–06.08 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 49%
+06.08–07.08 WAIT: Likuiditas rendah
+07.08–13.08 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
 
 🧱 Level: R 44.903 · R 44.280 · R 43.870 · P 43.347 · R 43.000 · R 42.850 · R 42.710 · S 42.413 · S 42.050 · S 41.790 · S 41.530 · S 40.110
 ❌ Invalidasi: Candle H1 close di atas 43.384

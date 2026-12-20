@@ -1,5 +1,5 @@
-📊 MAPPING DOGEUSD — Min, 20 Des 2026, 13.06 WIB
-Harga: 0.049650 | Bias: BEARISH (48%)
+📊 MAPPING DOGEUSD — Min, 20 Des 2026, 13.08 WIB
+Harga: 0.049620 | Bias: BEARISH (48%)
 
 ➡️ KEPUTUSAN: TUNGGU
 Sistem belum punya keunggulan teruji di DOGEUSD (uji backtest -0.24R per trade). Pakai sebagai peta level saja — zona SELL 0.049695–0.049865.
@@ -10,26 +10,26 @@ Sistem belum punya keunggulan teruji di DOGEUSD (uji backtest -0.24R per trade).
 
 🎯 Utama: SELL 0.049695–0.049865
 💪 Kekuatan sinyal: 66% (Sedang) | RR 1:1.28
-SL 0.050249 | TP1 0.049180 | TP2 0.048930 | s/d 21.06 WIB
+SL 0.050249 | TP1 0.049180 | TP2 0.048930 | s/d 21.08 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: BUY 0.049095–0.049265
 💪 Kekuatan sinyal: 34% (Lemah) · peluang 37% | RR 1:1.28
-SL 0.048711 | TP1 0.049780 | TP2 0.050290 | s/d 21.06 WIB
+SL 0.048711 | TP1 0.049780 | TP2 0.050290 | s/d 21.08 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (13.21): 0.049649
-+1 jam (14.06): 0.049645
-+4 jam (17.06): 0.049628
-+24 jam (13.06): 0.049536
++15 mnt (13.23): 0.049619
++1 jam (14.08): 0.049615
++4 jam (17.08): 0.049598
++24 jam (13.08): 0.049506
 
 🕒 Jadwal
-13.06–06.06 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 47%
-06.06–07.06 WAIT: Likuiditas rendah
-07.06–13.06 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 33%
+13.08–06.08 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 47%
+06.08–07.08 WAIT: Likuiditas rendah
+07.08–13.08 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 33%
 
 🧱 Level: R 0.051250 · R 0.050620 · R 0.050510 · R 0.050290 · R 0.049980 · R 0.049780 · P 0.049580 · S 0.049180 · S 0.048930 · S 0.048540 · S 0.047910
 ❌ Invalidasi: Candle H1 close di atas 0.050249
