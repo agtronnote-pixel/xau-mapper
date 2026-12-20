@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//| KPX_XMRUSD_202612200707.mq5                                      |
+//| KPX_XMRUSD_202612200747.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 20 Des 2026, 07.07 WIB - XMRUSD 381.34                  |
+//| Mapping: 20 Des 2026, 07.47 WIB - XMRUSD 382.35                  |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping XMRUSD 202612200707"
+#property description "Eksekusi otomatis mapping XMRUSD 202612200747"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {381.16, 386.16};
 double   P_SL[]   = {373.60, 391.40};
 double   P_TP1[]  = {390.92, 374.85};
 double   P_TP2[]  = {399.20, 371.00};
-datetime P_EXP[]  = {D'2026.12.20 08:07:00', D'2026.12.20 08:07:00'};
+datetime P_EXP[]  = {D'2026.12.20 08:47:00', D'2026.12.20 08:47:00'};
 string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
 int      P_STR[]  = {68, 36};   // kekuatan sinyal %
 int      P_PEL[]  = {46, 51};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.20 00:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 381.69;
-double   OFFSET_MAX = 3.81;
+datetime REF_TIME   = D'2026.12.20 00:47:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 382.28;
+double   OFFSET_MAX = 3.82;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.20 00:07:00';
-datetime MAP_END    = D'2026.12.21 00:07:00';
+datetime MAP_START  = D'2026.12.20 00:47:00';
+datetime MAP_END    = D'2026.12.21 00:47:00';
 
 CTrade   trade;
 string   GVP;
