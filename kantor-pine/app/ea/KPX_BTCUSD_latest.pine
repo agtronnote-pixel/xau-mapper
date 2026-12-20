@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping BTCUSD 202612210428", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (BTCUSD) dari mapping 2026-12-20T21:28:05.209Z (harga 46668.83).
+indicator("KPX Mapping BTCUSD 202612210507", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (BTCUSD) dari mapping 2026-12-20T22:07:41.709Z (harga 46424.63).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -19,24 +19,24 @@ if barstate.islast and not drawn
         drawLine(47333.32, color.red, "R Swing high H1", false)
         drawLine(46999.80, color.red, "R Swing high H1", false)
         drawLine(46755.61, color.gray, "P Pivot harian", false)
-        drawLine(46579.72, color.green, "S Swing low H1", false)
+        drawLine(46579.72, color.red, "R Swing low H1", false)
         drawLine(46262.51, color.green, "S Swing low H1", false)
         drawLine(46147.98, color.green, "S Swing low H1", false)
         drawLine(46033.21, color.green, "S S1 harian", false)
         drawLine(45900.00, color.green, "S Swing low H1", false)
         drawLine(45712.16, color.green, "S Low kemarin (PDL)", false)
     if showPlans
-        box.new(bar_index - 20, 46834.36 + offset, bar_index + 40, 46676.86 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 66%", text_color=color.red, text_size=size.small)
-        drawLine(47188.73, color.red, "SL SELL", true)
-        drawLine(46262.51, color.blue, "TP1 SELL", true)
-        drawLine(46033.21, color.blue, "TP2 SELL", true)
-        box.new(bar_index - 20, 46658.47 + offset, bar_index + 40, 46500.97 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 36%", text_color=color.green, text_size=size.small)
-        drawLine(46146.60, color.red, "SL BUY", true)
-        drawLine(47333.32, color.blue, "TP1 BUY", true)
-        drawLine(47799.05, color.blue, "TP2 BUY", true)
+        box.new(bar_index - 20, 46663.36 + offset, bar_index + 40, 46496.08 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 73%", text_color=color.red, text_size=size.small)
+        drawLine(47039.74, color.red, "SL SELL", true)
+        drawLine(46033.21, color.blue, "TP1 SELL", true)
+        drawLine(45712.16, color.blue, "TP2 SELL", true)
+        box.new(bar_index - 20, 46346.15 + offset, bar_index + 40, 46178.87 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 27%", text_color=color.green, text_size=size.small)
+        drawLine(45802.49, color.red, "SL BUY", true)
+        drawLine(46755.61, color.blue, "TP1 BUY", true)
+        drawLine(46999.80, color.blue, "TP2 BUY", true)
 
-inZone0 = close >= 46676.86 + offset and close <= 46834.36 + offset
+inZone0 = close >= 46496.08 + offset and close <= 46663.36 + offset
 alertcondition(inZone0 and not inZone0[1], "KPX SELL Utama: masuk zona", "BTCUSD masuk zona SELL {{close}} - EA entry")
-inZone1 = close >= 46500.97 + offset and close <= 46658.47 + offset
+inZone1 = close >= 46178.87 + offset and close <= 46346.15 + offset
 alertcondition(inZone1 and not inZone1[1], "KPX BUY Alternatif: masuk zona", "BTCUSD masuk zona BUY {{close}} - EA entry")
 plot(na, "KPX")

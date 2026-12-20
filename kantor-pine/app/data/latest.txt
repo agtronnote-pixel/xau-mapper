@@ -1,37 +1,38 @@
 📊 MAPPING XAUUSD — Sen, 21 Des 2026, 06.00 WIB
-Harga: 3657.75 | Bias: BEARISH (48%)
+Harga: 3657.75 | Bias: BEARISH (43%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Pasar buka Senin, 21 Des, 06.00 WIB. Sistem belum punya keunggulan teruji di XAUUSD (uji backtest -0.02R per trade). Pakai sebagai peta level saja — zona SELL 3663.55–3668.93.
-💪 Kekuatan 60% (Sedang) · Peluang TP1 duluan 39% (55 sampel backtest)
+Pasar buka Senin, 21 Des, 06.00 WIB. Sistem belum punya keunggulan teruji di XAUUSD (uji backtest -0.02R per trade). Pakai sebagai peta level saja — zona SELL 3660.75–3665.89.
+💪 Kekuatan 51% (Sedang) · Peluang TP1 duluan 49% (64 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
 ✓ berita cenderung negatif untuk emas
-✕ Penghambat: momentum beli (RSI H1 47)
-❌ Batal bila candle H1 close di atas 3681.05.
+✕ Penghambat: struktur higher high/higher low
+✕ Penghambat: momentum beli (RSI H1 48)
+❌ Batal bila candle H1 close di atas 3677.43.
 
 🔔 Gap pembukaan (tutup 3657.75)
-• Gap naik — Harga buka di atas 3664.48: Jangan kejar. Bila harga kembali turun di bawah 3664.48 di sesi Asia → peluang SELL menutup gap ke 3657.75. Bila bertahan di atas → tunggu pullback ke harga pembukaan untuk BUY.
-• Tanpa gap / gap kecil — Harga buka di 3651.02–3664.48: Ikuti rencana utama setelah 60 menit pertama.
-• Gap turun — Harga buka di bawah 3651.02: Jangan kejar. Bila harga kembali naik di atas 3651.02 di sesi Asia → peluang BUY menutup gap ke 3657.75. Bila bertahan di bawah → tunggu pullback ke harga pembukaan untuk SELL.
+• Gap naik — Harga buka di atas 3664.16: Jangan kejar. Bila harga kembali turun di bawah 3664.16 di sesi Asia → peluang SELL menutup gap ke 3657.75. Bila bertahan di atas → tunggu pullback ke harga pembukaan untuk BUY.
+• Tanpa gap / gap kecil — Harga buka di 3651.34–3664.16: Ikuti rencana utama setelah 60 menit pertama.
+• Gap turun — Harga buka di bawah 3651.34: Jangan kejar. Bila harga kembali naik di atas 3651.34 di sesi Asia → peluang BUY menutup gap ke 3657.75. Bila bertahan di bawah → tunggu pullback ke harga pembukaan untuk SELL.
 
-🎯 Utama: SELL 3663.55–3668.93
-💪 Kekuatan sinyal: 60% (Sedang) · peluang 39% | RR 1:1.1
-SL 3681.05 | TP1 3650.00 | TP2 3626.80 | s/d 14.00 WIB
+🎯 Utama: SELL 3660.75–3665.89
+💪 Kekuatan sinyal: 51% (Sedang) · peluang 49% | RR 1:1.18
+SL 3677.43 | TP1 3646.72 | TP2 3626.62 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 3647.31–3652.69
-💪 Kekuatan sinyal: 30% (Lemah) · peluang 42% | RR 1:1.1
-SL 3635.19 | TP1 3666.24 | TP2 3675.00 | s/d 14.00 WIB
+🎯 Alternatif: BUY 3647.43–3652.57
+💪 Kekuatan sinyal: 39% (Lemah) · peluang 42% | RR 1:1.21
+SL 3635.89 | TP1 3667.05 | TP2 3675.00 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.15): 3657.78
-+1 jam (07.00): 3657.38
-+4 jam (10.00): 3655.90
-+24 jam (06.00): 3649.23
++15 mnt (06.15): 3657.77
++1 jam (07.00): 3657.56
++4 jam (10.00): 3656.82
++24 jam (06.00): 3653.46
 
 🕒 Jadwal
 06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
@@ -42,8 +43,8 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 00.00–05.00 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 43%
 05.00–06.00 WAIT: Likuiditas rendah
 
-🧱 Level: R 3721.70 · R 3714.40 · R 3705.69 · R 3675.00 · R 3670.80 · P 3666.24 · R 3660.10 · S 3650.00 · S 3643.60 · S 3626.80 · S 3618.09
-❌ Invalidasi: Candle H1 close di atas 3681.05
+🧱 Level: R 3721.52 · R 3714.22 · R 3707.49 · R 3675.00 · R 3670.62 · P 3667.05 · R 3663.32 · R 3659.92 · S 3650.00 · S 3646.72 · S 3643.42 · S 3626.62 · S 3619.89
+❌ Invalidasi: Candle H1 close di atas 3677.43
 ⚠️ Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Clara
 
 — Kantor Pine · XAUUSD · Bukan nasihat keuangan, selalu pakai SL.
