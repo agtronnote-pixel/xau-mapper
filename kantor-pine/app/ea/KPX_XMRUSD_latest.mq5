@@ -1,35 +1,35 @@
 //+------------------------------------------------------------------+
-//| KPX_XMRUSD_202612210307.mq5                                      |
+//| KPX_XMRUSD_202612210407.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 21 Des 2026, 03.07 WIB - XMRUSD 387.61                  |
+//| Mapping: 21 Des 2026, 04.07 WIB - XMRUSD 390.04                  |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: BULLISH - Keyakinan 45%
-   Ringkasan: XMRUSD cenderung naik (2/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Utama di 383.82-386.18 (kekuatan sinyal 63% - Sedang).
-   Rencana 0: BUY 383.82-386.18 SL 378.50 TP1 392.08 TP2 404.50 - Kekuatan sinyal 63% (Sedang)
+/* Bias: BULLISH - Keyakinan 48%
+   Ringkasan: XMRUSD cenderung naik (3/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Utama di 386.29-388.71 (kekuatan sinyal 67% - Sedang).
+   Rencana 0: BUY 386.29-388.71 SL 380.86 TP1 397.46 TP2 407.42 - Kekuatan sinyal 67% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: SELL 388.82-391.18 SL 396.50 TP1 383.37 TP2 375.43 - Kekuatan sinyal 36% (Lemah)
+   Rencana 1: SELL 390.87-393.29 SL 398.72 TP1 385.00 TP2 375.43 - Kekuatan sinyal 33% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di bawah 378.5
+   Invalidasi: Candle H1 close di bawah 380.86
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping XMRUSD 202612210307"
+#property description "Eksekusi otomatis mapping XMRUSD 202612210407"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
 input double InpRiskPercent   = 0.5;   // Risiko per transaksi (% balance), 0 = lot tetap
 input double InpFixedLot      = 0.01;  // Lot tetap (dipakai bila risiko = 0)
 input double InpMaxRiskMult   = 2.0;   // Tolak entry bila lot minimum berisiko > N x risiko yang diatur (modal terlalu kecil)
-input double InpMaxSpread     = 0.58;  // Spread maksimal (harga)
+input double InpMaxSpread     = 0.59;  // Spread maksimal (harga)
 input bool   InpOnePosition   = true;  // Hanya 1 posisi terbuka sekaligus
 input group "Entry"
 input bool   InpConfirmCandle = false; // Tunggu candle konfirmasi di zona (false = entry saat harga menyentuh zona, sama dengan backtest)
 input ENUM_TIMEFRAMES InpConfirmTF = PERIOD_M15; // Timeframe candle konfirmasi
-input double InpZoneTolerance = 0.59;  // Toleransi di luar zona entry (harga)
+input double InpZoneTolerance = 0.60;  // Toleransi di luar zona entry (harga)
 input bool   InpAutoOffset    = true;  // Hitung selisih harga broker vs mapping otomatis
 input double InpPriceOffset   = 0.00;  // Selisih manual (dipakai bila otomatis mati/gagal)
 input bool   InpSemuaSinyal   = false; // true = jalankan SEMUA rencana: abaikan filter kekuatan, peluang, keunggulan aset & batas risiko lot (untuk akun demo)
@@ -48,22 +48,22 @@ input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
 int      P_TYPE[] = {0, 1};   // 0=BUY 1=SELL
-double   P_ELO[]  = {383.82, 388.82};
-double   P_EHI[]  = {386.18, 391.18};
-double   P_SL[]   = {378.50, 396.50};
-double   P_TP1[]  = {392.08, 383.37};
-double   P_TP2[]  = {404.50, 375.43};
-datetime P_EXP[]  = {D'2026.12.21 04:07:00', D'2026.12.21 04:07:00'};
+double   P_ELO[]  = {386.29, 390.87};
+double   P_EHI[]  = {388.71, 393.29};
+double   P_SL[]   = {380.86, 398.72};
+double   P_TP1[]  = {397.46, 385.00};
+double   P_TP2[]  = {407.42, 375.43};
+datetime P_EXP[]  = {D'2026.12.21 05:07:00', D'2026.12.21 05:07:00'};
 string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
-int      P_STR[]  = {63, 36};   // kekuatan sinyal %
+int      P_STR[]  = {67, 33};   // kekuatan sinyal %
 int      P_PEL[]  = {42, 51};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.20 20:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 386.96;
-double   OFFSET_MAX = 3.88;
+datetime REF_TIME   = D'2026.12.20 21:07:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 388.65;
+double   OFFSET_MAX = 3.90;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.20 20:07:00';
-datetime MAP_END    = D'2026.12.21 20:07:00';
+datetime MAP_START  = D'2026.12.20 21:07:00';
+datetime MAP_END    = D'2026.12.21 21:07:00';
 
 CTrade   trade;
 string   GVP;
