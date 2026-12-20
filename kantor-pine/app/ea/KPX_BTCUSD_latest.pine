@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping BTCUSD 202612210407", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (BTCUSD) dari mapping 2026-12-20T21:07:44.896Z (harga 46685.04).
+indicator("KPX Mapping BTCUSD 202612210428", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (BTCUSD) dari mapping 2026-12-20T21:28:05.209Z (harga 46668.83).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -26,8 +26,8 @@ if barstate.islast and not drawn
         drawLine(45900.00, color.green, "S Swing low H1", false)
         drawLine(45712.16, color.green, "S Low kemarin (PDL)", false)
     if showPlans
-        box.new(bar_index - 20, 47078.55 + offset, bar_index + 40, 46921.05 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 68%", text_color=color.red, text_size=size.small)
-        drawLine(47432.92, color.red, "SL SELL", true)
+        box.new(bar_index - 20, 46834.36 + offset, bar_index + 40, 46676.86 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 66%", text_color=color.red, text_size=size.small)
+        drawLine(47188.73, color.red, "SL SELL", true)
         drawLine(46262.51, color.blue, "TP1 SELL", true)
         drawLine(46033.21, color.blue, "TP2 SELL", true)
         box.new(bar_index - 20, 46658.47 + offset, bar_index + 40, 46500.97 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 36%", text_color=color.green, text_size=size.small)
@@ -35,7 +35,7 @@ if barstate.islast and not drawn
         drawLine(47333.32, color.blue, "TP1 BUY", true)
         drawLine(47799.05, color.blue, "TP2 BUY", true)
 
-inZone0 = close >= 46921.05 + offset and close <= 47078.55 + offset
+inZone0 = close >= 46676.86 + offset and close <= 46834.36 + offset
 alertcondition(inZone0 and not inZone0[1], "KPX SELL Utama: masuk zona", "BTCUSD masuk zona SELL {{close}} - EA entry")
 inZone1 = close >= 46500.97 + offset and close <= 46658.47 + offset
 alertcondition(inZone1 and not inZone1[1], "KPX BUY Alternatif: masuk zona", "BTCUSD masuk zona BUY {{close}} - EA entry")
