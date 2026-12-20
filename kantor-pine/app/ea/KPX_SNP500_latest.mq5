@@ -10,7 +10,7 @@
    Rencana 0: BUY 7219.98-7230.02 SL 7197.38 TP1 7265.75 TP2 7324.75 - Kekuatan sinyal 51% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: SELL 7244.98-7255.02 SL 7277.62 TP1 7218.50 TP2 7200.00 - Kekuatan sinyal 26% (Lemah)
+   Rencana 1: SELL 7244.98-7255.02 SL 7277.62 TP1 7218.50 TP2 7200.00 - Kekuatan sinyal 27% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
    Invalidasi: Candle H1 close di bawah 7197.38
@@ -55,7 +55,7 @@ double   P_TP1[]  = {7265.75, 7218.50};
 double   P_TP2[]  = {7324.75, 7200.00};
 datetime P_EXP[]  = {D'2026.12.21 07:00:00', D'2026.12.21 07:00:00'};
 string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
-int      P_STR[]  = {51, 26};   // kekuatan sinyal %
+int      P_STR[]  = {51, 27};   // kekuatan sinyal %
 int      P_PEL[]  = {40, 44};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.12.18 22:00:00';   // waktu harga acuan mapping (GMT)
 double   REF_PRICE  = 7372.00;

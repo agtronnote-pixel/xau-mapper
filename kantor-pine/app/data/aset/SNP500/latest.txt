@@ -22,16 +22,16 @@ Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: SELL 7244.98–7255.02
-💪 Kekuatan sinyal: 26% (Lemah) · peluang 44% | RR 1:1.14
+💪 Kekuatan sinyal: 27% (Lemah) · peluang 44% | RR 1:1.14
 SL 7277.62 | TP1 7218.50 | TP2 7200.00 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.15): 7233.57
-+1 jam (07.00): 7233.89
-+4 jam (10.00): 7234.19
-+24 jam (06.00): 7235.42
++15 mnt (06.15): 7233.56
++1 jam (07.00): 7233.86
++4 jam (10.00): 7234.14
++24 jam (06.00): 7235.30
 
 🕒 Jadwal
 06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
