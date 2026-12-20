@@ -1,4 +1,4 @@
-📊 MAPPING GBPUSD — Sen, 21 Des 2026, 05.07 WIB
+📊 MAPPING GBPUSD — Sen, 21 Des 2026, 06.07 WIB
 Harga: 1.27890 | Bias: BEARISH (64%)
 
 ➡️ KEPUTUSAN: JANGAN TRADING
@@ -8,22 +8,22 @@ Data harga basi — tunggu sampai data kembali normal.
 ✓ dolar & yield riil menguat
 
 📈 Proyeksi
-+15 mnt (05.22): 1.27891
-+1 jam (06.07): 1.27886
-+4 jam (09.07): 1.27879
-+24 jam (05.07): 1.27901
++15 mnt (06.22): 1.27891
++1 jam (07.07): 1.27886
++4 jam (10.07): 1.27879
++24 jam (06.07): 1.27901
 
 🕒 Jadwal
-05.07–06.07 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
 06.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 50%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+05.07–06.07 WAIT: Likuiditas rendah
 
 🧱 Level: R 1.28500 · R 1.28174 · R 1.28058 · R 1.28000 · S 1.27884 · P 1.27824 · S 1.27751 · S 1.27655 · S 1.27590 · S 1.27474
 ❌ Invalidasi: Tidak ada skenario aktif
-⚠️ Data harga basi (2828 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Kabar, Clara
+⚠️ Data harga basi (2888 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Kabar, Clara
 
 — Kantor Pine · GBPUSD · Bukan nasihat keuangan, selalu pakai SL.
