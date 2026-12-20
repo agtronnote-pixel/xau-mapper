@@ -5,12 +5,12 @@
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: BULLISH - Keyakinan 50%
+/* Bias: BULLISH - Keyakinan 46%
    Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 21 Des, 06.00 WIB dari harga penutupan 28118.25. USA100 cenderung naik (3/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Utama di 27975.26-280
-   Rencana 0: BUY 27975.26-28024.74 SL 27863.93 TP1 28153.25 TP2 28390.67 - Kekuatan sinyal 67% (Sedang)
+   Rencana 0: BUY 27975.26-28024.74 SL 27863.93 TP1 28153.25 TP2 28390.67 - Kekuatan sinyal 62% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: SELL 28128.51-28177.99 SL 28289.32 TP1 28000.00 TP2 27880.83 - Kekuatan sinyal 23% (Lemah)
+   Rencana 1: SELL 28128.51-28177.99 SL 28289.32 TP1 28000.00 TP2 27880.83 - Kekuatan sinyal 28% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
    Invalidasi: Candle H1 close di bawah 27863.93
@@ -55,8 +55,8 @@ double   P_TP1[]  = {28153.25, 28000.00};
 double   P_TP2[]  = {28390.67, 27880.83};
 datetime P_EXP[]  = {D'2026.12.21 07:00:00', D'2026.12.21 07:00:00'};
 string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
-int      P_STR[]  = {67, 23};   // kekuatan sinyal %
-int      P_PEL[]  = {46, 48};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
+int      P_STR[]  = {62, 28};   // kekuatan sinyal %
+int      P_PEL[]  = {45, 48};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.12.18 22:00:00';   // waktu harga acuan mapping (GMT)
 double   REF_PRICE  = 28118.25;
 double   OFFSET_MAX = 281.18;

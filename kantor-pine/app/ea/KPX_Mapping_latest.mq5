@@ -6,14 +6,14 @@
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
 /* Bias: BEARISH - Keyakinan 48%
-   Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 21 Des, 06.00 WIB dari harga penutupan 3657.75. XAUUSD cenderung turun (2/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 3663.66-366
-   Rencana 0: SELL 3663.66-3669.18 SL 3681.60 TP1 3650.00 TP2 3627.06 - Kekuatan sinyal 59% (Sedang)
+   Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 21 Des, 06.00 WIB dari harga penutupan 3657.75. XAUUSD cenderung turun (2/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 3663.7-3669
+   Rencana 0: SELL 3663.70-3669.14 SL 3681.39 TP1 3650.00 TP2 3627.06 - Kekuatan sinyal 60% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: BUY 3647.24-3652.76 SL 3634.82 TP1 3666.42 TP2 3675.00 - Kekuatan sinyal 30% (Lemah)
+   Rencana 1: BUY 3647.28-3652.72 SL 3635.03 TP1 3666.42 TP2 3675.00 - Kekuatan sinyal 30% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di atas 3681.6
+   Invalidasi: Candle H1 close di atas 3681.39
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
@@ -34,7 +34,7 @@ input bool   InpAutoOffset    = true;  // Hitung selisih harga broker vs mapping
 input double InpPriceOffset   = 0.00;  // Selisih manual (dipakai bila otomatis mati/gagal)
 input bool   InpSemuaSinyal   = false; // true = jalankan SEMUA rencana: abaikan filter kekuatan, peluang, keunggulan aset & batas risiko lot (untuk akun demo)
 input int    InpMinPeluang    = 50;    // Peluang backtest minimal (%) - sama dengan aturan keputusan di aplikasi
-input int    InpMinStrength   = 55;    // Kekuatan sinyal minimal (%) untuk entry
+input int    InpMinStrength   = 101;    // Kekuatan sinyal minimal (%) untuk entry (101 = tidak entry: backtest aset ini belum menguntungkan)
 input group "Manajemen posisi"
 input double InpPartialPct    = 50;    // % lot ditutup saat TP1
 input bool   InpMoveToBE      = true;  // Geser SL ke entry setelah TP1
@@ -48,15 +48,15 @@ input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
 int      P_TYPE[] = {1, 0};   // 0=BUY 1=SELL
-double   P_ELO[]  = {3663.66, 3647.24};
-double   P_EHI[]  = {3669.18, 3652.76};
-double   P_SL[]   = {3681.60, 3634.82};
+double   P_ELO[]  = {3663.70, 3647.28};
+double   P_EHI[]  = {3669.14, 3652.72};
+double   P_SL[]   = {3681.39, 3635.03};
 double   P_TP1[]  = {3650.00, 3666.42};
 double   P_TP2[]  = {3627.06, 3675.00};
 datetime P_EXP[]  = {D'2026.12.21 07:00:00', D'2026.12.21 07:00:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
-int      P_STR[]  = {59, 30};   // kekuatan sinyal %
-int      P_PEL[]  = {49, 43};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
+int      P_STR[]  = {60, 30};   // kekuatan sinyal %
+int      P_PEL[]  = {39, 42};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.12.18 22:00:00';   // waktu harga acuan mapping (GMT)
 double   REF_PRICE  = 3657.53;
 double   OFFSET_MAX = 30;

@@ -7,7 +7,7 @@
 //+------------------------------------------------------------------+
 /* Bias: BULLISH - Keyakinan 49%
    Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 21 Des, 06.00 WIB dari harga penutupan 7372. SNP500 cenderung naik (3/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Utama di 7344.98-7355.02 
-   Rencana 0: BUY 7344.98-7355.02 SL 7322.38 TP1 7383.75 TP2 7400.00 - Kekuatan sinyal 62% (Sedang)
+   Rencana 0: BUY 7344.98-7355.02 SL 7322.38 TP1 7383.75 TP2 7400.00 - Kekuatan sinyal 63% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
    Rencana 1: SELL 7378.73-7388.77 SL 7411.37 TP1 7350.00 TP2 7324.75 - Kekuatan sinyal 28% (Lemah)
@@ -55,8 +55,8 @@ double   P_TP1[]  = {7383.75, 7350.00};
 double   P_TP2[]  = {7400.00, 7324.75};
 datetime P_EXP[]  = {D'2026.12.21 07:00:00', D'2026.12.21 07:00:00'};
 string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
-int      P_STR[]  = {62, 28};   // kekuatan sinyal %
-int      P_PEL[]  = {43, 44};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
+int      P_STR[]  = {63, 28};   // kekuatan sinyal %
+int      P_PEL[]  = {44, 43};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.12.18 22:00:00';   // waktu harga acuan mapping (GMT)
 double   REF_PRICE  = 7372.00;
 double   OFFSET_MAX = 73.72;

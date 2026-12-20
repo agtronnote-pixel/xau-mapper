@@ -25,7 +25,7 @@ if barstate.islast and not drawn
         drawLine(7236.00, color.green, "S Swing low H1", false)
         drawLine(7218.50, color.green, "S Low kemarin (PDL)", false)
     if showPlans
-        box.new(bar_index - 20, 7355.02 + offset, bar_index + 40, 7344.98 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 62%", text_color=color.green, text_size=size.small)
+        box.new(bar_index - 20, 7355.02 + offset, bar_index + 40, 7344.98 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 63%", text_color=color.green, text_size=size.small)
         drawLine(7322.38, color.red, "SL BUY", true)
         drawLine(7383.75, color.blue, "TP1 BUY", true)
         drawLine(7400.00, color.blue, "TP2 BUY", true)

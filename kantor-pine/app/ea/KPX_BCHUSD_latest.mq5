@@ -1,30 +1,30 @@
 //+------------------------------------------------------------------+
-//| KPX_BCHUSD_202612201907.mq5                                      |
+//| KPX_BCHUSD_202612202007.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 20 Des 2026, 19.07 WIB - BCHUSD 183.40                  |
+//| Mapping: 20 Des 2026, 20.07 WIB - BCHUSD 183.30                  |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: SIDEWAYS - Keyakinan 43%
-   Ringkasan: BCHUSD bergerak dalam range (2/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Range di 182.74-183.26 (kekuatan sinyal 57% - Sedang).
-   Rencana 0: BUY 182.74-183.26 SL 181.56 TP1 184.70 TP2 186.80 - Kekuatan sinyal 57% (Sedang)
+/* Bias: SIDEWAYS - Keyakinan 36%
+   Ringkasan: BCHUSD bergerak dalam range (1/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Range di 182.74-183.26 (kekuatan sinyal 50% - Sedang).
+   Rencana 0: BUY 182.74-183.26 SL 181.57 TP1 184.70 TP2 186.80 - Kekuatan sinyal 50% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: SELL 183.57-184.09 SL 185.27 TP1 181.90 TP2 180.90 - Kekuatan sinyal 43% (Lemah)
+   Rencana 1: SELL 183.57-184.09 SL 185.26 TP1 181.90 TP2 180.90 - Kekuatan sinyal 50% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di bawah 181.56
+   Invalidasi: Candle H1 close di bawah 181.57
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping BCHUSD 202612201907"
+#property description "Eksekusi otomatis mapping BCHUSD 202612202007"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
 input double InpRiskPercent   = 0.5;   // Risiko per transaksi (% balance), 0 = lot tetap
 input double InpFixedLot      = 0.01;  // Lot tetap (dipakai bila risiko = 0)
 input double InpMaxRiskMult   = 2.0;   // Tolak entry bila lot minimum berisiko > N x risiko yang diatur (modal terlalu kecil)
-input double InpMaxSpread     = 0.28;  // Spread maksimal (harga)
+input double InpMaxSpread     = 0.27;  // Spread maksimal (harga)
 input bool   InpOnePosition   = true;  // Hanya 1 posisi terbuka sekaligus
 input group "Entry"
 input bool   InpConfirmCandle = false; // Tunggu candle konfirmasi di zona (false = entry saat harga menyentuh zona, sama dengan backtest)
@@ -50,20 +50,20 @@ input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 int      P_TYPE[] = {0, 1};   // 0=BUY 1=SELL
 double   P_ELO[]  = {182.74, 183.57};
 double   P_EHI[]  = {183.26, 184.09};
-double   P_SL[]   = {181.56, 185.27};
+double   P_SL[]   = {181.57, 185.26};
 double   P_TP1[]  = {184.70, 181.90};
 double   P_TP2[]  = {186.80, 180.90};
-datetime P_EXP[]  = {D'2026.12.20 20:07:00', D'2026.12.20 20:07:00'};
+datetime P_EXP[]  = {D'2026.12.20 21:07:00', D'2026.12.20 21:07:00'};
 string   P_NAME[] = {"BUY Range", "SELL Range"};
-int      P_STR[]  = {57, 43};   // kekuatan sinyal %
-int      P_PEL[]  = {46, 53};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.20 12:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 183.80;
+int      P_STR[]  = {50, 50};   // kekuatan sinyal %
+int      P_PEL[]  = {46, 46};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
+datetime REF_TIME   = D'2026.12.20 13:07:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 183.30;
 double   OFFSET_MAX = 1.83;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.20 12:07:00';
-datetime MAP_END    = D'2026.12.21 12:07:00';
+datetime MAP_START  = D'2026.12.20 13:07:00';
+datetime MAP_END    = D'2026.12.21 13:07:00';
 
 CTrade   trade;
 string   GVP;
