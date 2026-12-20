@@ -1,23 +1,23 @@
 //+------------------------------------------------------------------+
-//| KPX_DOTUSD_202612201900.mq5                                      |
+//| KPX_DOTUSD_202612201907.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 20 Des 2026, 19.00 WIB - DOTUSD 0.59300                 |
+//| Mapping: 20 Des 2026, 19.07 WIB - DOTUSD 0.59200                 |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
 /* Bias: BEARISH - Keyakinan 46%
-   Ringkasan: DOTUSD cenderung turun (2/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 0.59396-0.59604 (kekuatan sinyal 65% - Sedang).
-   Rencana 0: SELL 0.59396-0.59604 SL 0.60073 TP1 0.58633 TP2 0.58300 - Kekuatan sinyal 65% (Sedang)
+   Ringkasan: DOTUSD cenderung turun (2/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 0.59263-0.59471 (kekuatan sinyal 64% - Sedang).
+   Rencana 0: SELL 0.59263-0.59471 SL 0.59940 TP1 0.58633 TP2 0.58300 - Kekuatan sinyal 64% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: BUY 0.58996-0.59204 SL 0.58527 TP1 0.59800 TP2 0.60100 - Kekuatan sinyal 36% (Lemah)
+   Rencana 1: BUY 0.58529-0.58737 SL 0.58060 TP1 0.59367 TP2 0.59800 - Kekuatan sinyal 36% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di atas 0.60073
+   Invalidasi: Candle H1 close di atas 0.5994
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping DOTUSD 202612201900"
+#property description "Eksekusi otomatis mapping DOTUSD 202612201907"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -48,22 +48,22 @@ input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
 int      P_TYPE[] = {1, 0};   // 0=BUY 1=SELL
-double   P_ELO[]  = {0.59396, 0.58996};
-double   P_EHI[]  = {0.59604, 0.59204};
-double   P_SL[]   = {0.60073, 0.58527};
-double   P_TP1[]  = {0.58633, 0.59800};
-double   P_TP2[]  = {0.58300, 0.60100};
-datetime P_EXP[]  = {D'2026.12.20 20:00:00', D'2026.12.20 20:00:00'};
+double   P_ELO[]  = {0.59263, 0.58529};
+double   P_EHI[]  = {0.59471, 0.58737};
+double   P_SL[]   = {0.59940, 0.58060};
+double   P_TP1[]  = {0.58633, 0.59367};
+double   P_TP2[]  = {0.58300, 0.59800};
+datetime P_EXP[]  = {D'2026.12.20 20:07:00', D'2026.12.20 20:07:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
-int      P_STR[]  = {65, 36};   // kekuatan sinyal %
+int      P_STR[]  = {64, 36};   // kekuatan sinyal %
 int      P_PEL[]  = {-1, 35};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.20 12:00:00';   // waktu harga acuan mapping (GMT)
+datetime REF_TIME   = D'2026.12.20 12:07:00';   // waktu harga acuan mapping (GMT)
 double   REF_PRICE  = 0.59300;
-double   OFFSET_MAX = 0.00593;
+double   OFFSET_MAX = 0.00592;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.20 12:00:00';
-datetime MAP_END    = D'2026.12.21 12:00:00';
+datetime MAP_START  = D'2026.12.20 12:07:00';
+datetime MAP_END    = D'2026.12.21 12:07:00';
 
 CTrade   trade;
 string   GVP;
