@@ -1,23 +1,23 @@
 //+------------------------------------------------------------------+
-//| KPX_Mapping_202612210607.mq5                                     |
+//| KPX_Mapping_202612210707.mq5                                     |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 21 Des 2026, 06.07 WIB - XAUUSD 3658.44                 |
+//| Mapping: 21 Des 2026, 07.07 WIB - XAUUSD 3672.20                 |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: BEARISH - Keyakinan 56%
-   Ringkasan: XAUUSD cenderung turun (2/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 3660.75-3665.89 (kekuatan sinyal 66% - Sedang).
-   Rencana 0: SELL 3660.75-3665.89 SL 3677.43 TP1 3646.72 TP2 3626.62 - Kekuatan sinyal 66% (Sedang)
+/* Bias: SIDEWAYS - Keyakinan 47%
+   Ringkasan: XAUUSD bergerak dalam range (2/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Range di 3664.52-3669.64 (kekuatan sinyal 55% - Sedang).
+   Rencana 0: BUY 3664.52-3669.64 SL 3653.00 TP1 3688.20 TP2 3700.00 - Kekuatan sinyal 55% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: BUY 3647.43-3652.57 SL 3635.89 TP1 3667.05 TP2 3675.00 - Kekuatan sinyal 35% (Lemah)
+   Rencana 1: SELL 3672.44-3677.56 SL 3689.08 TP1 3659.95 TP2 3650.00 - Kekuatan sinyal 46% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di atas 3677.43
+   Invalidasi: Candle H1 close di bawah 3653
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping XAUUSD 202612210607"
+#property description "Eksekusi otomatis mapping XAUUSD 202612210707"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -47,23 +47,23 @@ input ulong  InpMagic         = 524601909; // Magic number (tetap per aset)
 input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
-int      P_TYPE[] = {1, 0};   // 0=BUY 1=SELL
-double   P_ELO[]  = {3660.75, 3647.43};
-double   P_EHI[]  = {3665.89, 3652.57};
-double   P_SL[]   = {3677.43, 3635.89};
-double   P_TP1[]  = {3646.72, 3667.05};
-double   P_TP2[]  = {3626.62, 3675.00};
-datetime P_EXP[]  = {D'2026.12.21 07:07:00', D'2026.12.21 07:07:00'};
-string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
-int      P_STR[]  = {66, 35};   // kekuatan sinyal %
-int      P_PEL[]  = {39, 42};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.20 23:05:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 3658.57;
+int      P_TYPE[] = {0, 1};   // 0=BUY 1=SELL
+double   P_ELO[]  = {3664.52, 3672.44};
+double   P_EHI[]  = {3669.64, 3677.56};
+double   P_SL[]   = {3653.00, 3689.08};
+double   P_TP1[]  = {3688.20, 3659.95};
+double   P_TP2[]  = {3700.00, 3650.00};
+datetime P_EXP[]  = {D'2026.12.21 08:07:00', D'2026.12.21 08:07:00'};
+string   P_NAME[] = {"BUY Range", "SELL Range"};
+int      P_STR[]  = {55, 46};   // kekuatan sinyal %
+int      P_PEL[]  = {49, 55};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
+datetime REF_TIME   = D'2026.12.21 00:05:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 3670.10;
 double   OFFSET_MAX = 30;
-datetime NT_START[] = {D'2026.12.20 23:07:00'};
-datetime NT_END[]   = {D'2026.12.21 00:07:00'};
-datetime MAP_START  = D'2026.12.20 23:07:00';
-datetime MAP_END    = D'2026.12.21 23:07:00';
+datetime NT_START[] = {D'1970.01.01 00:00:00'};
+datetime NT_END[]   = {D'1970.01.01 00:00:00'};
+datetime MAP_START  = D'2026.12.21 00:07:00';
+datetime MAP_END    = D'2026.12.22 00:07:00';
 
 CTrade   trade;
 string   GVP;
