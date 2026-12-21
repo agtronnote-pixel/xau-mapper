@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping GBPUSD 202612212307", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (GBPUSD) dari mapping 2026-12-21T16:07:47.204Z (harga 1.27820).
+indicator("KPX Mapping GBPUSD 202612220007", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (GBPUSD) dari mapping 2026-12-21T17:07:45.121Z (harga 1.27820).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -26,11 +26,11 @@ if barstate.islast and not drawn
         drawLine(1.27590, color.green, "S Low kemarin (PDL)", false)
         drawLine(1.27474, color.green, "S S1 harian", false)
     if showPlans
-        box.new(bar_index - 20, 1.27913 + offset, bar_index + 40, 1.27855 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 72%", text_color=color.red, text_size=size.small)
+        box.new(bar_index - 20, 1.27913 + offset, bar_index + 40, 1.27855 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 75%", text_color=color.red, text_size=size.small)
         drawLine(1.28043, color.red, "SL SELL", true)
         drawLine(1.27655, color.blue, "TP1 SELL", true)
         drawLine(1.27474, color.blue, "TP2 SELL", true)
-        box.new(bar_index - 20, 1.27780 + offset, bar_index + 40, 1.27722 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 28%", text_color=color.green, text_size=size.small)
+        box.new(bar_index - 20, 1.27780 + offset, bar_index + 40, 1.27722 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 25%", text_color=color.green, text_size=size.small)
         drawLine(1.27592, color.red, "SL BUY", true)
         drawLine(1.27938, color.blue, "TP1 BUY", true)
         drawLine(1.28058, color.blue, "TP2 BUY", true)
