@@ -1,43 +1,42 @@
-📊 MAPPING XMRUSD — Sen, 21 Des 2026, 14.08 WIB
-Harga: 370.91 | Bias: BEARISH (51%)
+📊 MAPPING XMRUSD — Sen, 21 Des 2026, 15.07 WIB
+Harga: 375.24 | Bias: BEARISH (50%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal kuat (75%). Pantau zona SELL 371.24–373.76, jangan paksa entry.
-💪 Kekuatan 75% (Kuat) · Peluang TP1 duluan 45% (180 sampel backtest)
-✓ momentum jual (RSI H1 42)
+Sinyal kuat (72%). Pantau zona SELL 377.01–379.55, jangan paksa entry.
+💪 Kekuatan 72% (Kuat) · Peluang TP1 duluan 45% (180 sampel backtest)
+✓ struktur lower high/lower low
 ✓ dolar & yield riil menguat
-✓ struktur range
-❌ Batal bila candle H1 close di atas 379.42.
+✓ momentum jual (RSI H1 45)
+❌ Batal bila candle H1 close di atas 385.25.
 
-🎯 Utama: SELL 371.24–373.76
-💪 Kekuatan sinyal: 75% (Kuat) · peluang 45% | RR 1:1.5
-SL 379.42 | TP1 362.12 | TP2 351.74 | s/d 22.08 WIB
+🎯 Utama: SELL 377.01–379.55
+💪 Kekuatan sinyal: 72% (Kuat) · peluang 45% | RR 1:1.12
+SL 385.25 | TP1 370.44 | TP2 366.54 | s/d 23.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 366.24–368.76
-💪 Kekuatan sinyal: 28% (Lemah) · peluang 52% | RR 1:1.56
-SL 360.58 | TP1 378.28 | TP2 383.18 | s/d 22.08 WIB
+🎯 Alternatif: BUY 371.23–373.77
+💪 Kekuatan sinyal: 29% (Lemah) · peluang 52% | RR 1:1.53
+SL 365.53 | TP1 383.18 | TP2 394.80 | s/d 23.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (14.23): 370.98
-+1 jam (15.08): 370.98
-+4 jam (18.08): 371.20
-+24 jam (14.08): 368.00
++15 mnt (15.22): 375.31
++1 jam (16.07): 375.31
++4 jam (19.07): 375.50
++24 jam (15.07): 372.67
 
 🕒 Jadwal
-14.08–15.08 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
-15.08–20.08 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 47%
-20.08–22.08 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 55%
-22.08–00.08 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 55%
-00.08–05.08 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 51%
-05.08–07.08 WAIT: Likuiditas rendah
-07.08–14.08 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
+15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 47%
+20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 55%
+22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 55%
+00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 51%
+05.07–07.07 WAIT: Likuiditas rendah
+07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
 
-🧱 Level: R 394.80 · P 383.18 · R 378.28 · R 372.50 · S 370.44 · S 367.50
-❌ Invalidasi: Candle H1 close di atas 379.42
+🧱 Level: R 394.80 · P 383.18 · R 378.28 · S 375.00 · S 372.50 · S 370.44 · S 366.54
+❌ Invalidasi: Candle H1 close di atas 385.25
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · XMRUSD · Bukan nasihat keuangan, selalu pakai SL.
