@@ -1,43 +1,44 @@
-📊 MAPPING GBPUSD — Sel, 22 Des 2026, 22.07 WIB
-Harga: 1.27745 | Bias: SIDEWAYS (39%)
+📊 MAPPING GBPUSD — Sel, 22 Des 2026, 23.07 WIB
+Harga: 1.27745 | Bias: SIDEWAYS (36%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (52%). Pantau zona BUY 1.27632–1.27692, jangan paksa entry.
-💪 Kekuatan 52% (Sedang)
-✓ momentum beli (RSI H1 60)
+Sinyal sedang (50%). Pantau zona BUY 1.27634–1.2769, jangan paksa entry.
+💪 Kekuatan 50% (Sedang)
+✓ Tidak ada faktor dominan — pasar cenderung datar
 ✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di bawah 1.27498.
+❌ Batal bila candle H1 close di bawah 1.27506.
 ⚠️ Hindari entry ±45 menit di sekitar Core PCE Price Index m/m (20.30 WIB) dan Final GDP q/q (20.30 WIB).
 
-🎯 Range: BUY 1.27632–1.27692
-💪 Kekuatan sinyal: 52% (Sedang) | RR 1:1.27
-SL 1.27498 | TP1 1.27871 | TP2 1.27971 | s/d 06.07 WIB
+🎯 Range: BUY 1.27634–1.27690
+💪 Kekuatan sinyal: 50% (Sedang) | RR 1:1.34
+SL 1.27506 | TP1 1.27871 | TP2 1.27971 | s/d 07.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: SELL 1.27752–1.27812
-💪 Kekuatan sinyal: 37% (Lemah) · peluang 41% | RR 1:1.15
-SL 1.27946 | TP1 1.27593 | TP2 1.27500 | s/d 06.07 WIB
+🎯 Range: SELL 1.27754–1.27810
+💪 Kekuatan sinyal: 40% (Lemah) | RR 1:1.21
+SL 1.27938 | TP1 1.27593 | TP2 1.27500 | s/d 07.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (22.22): 1.27745
-+1 jam (23.07): 1.27746
-+4 jam (02.07): 1.27749
-+24 jam (22.07): 1.27747
++15 mnt (23.22): 1.27745
++1 jam (00.07): 1.27745
++4 jam (03.07): 1.27746
++24 jam (23.07): 1.27746
 
 🕒 Jadwal
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
+23.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 49%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–21.37 NO TRADE: Sekitar rilis Core PCE Price Index m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
+22.07–23.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 
 🧱 Level: R 1.28125 · R 1.28026 · R 1.27971 · R 1.27871 · P 1.27782 · S 1.27662 · S 1.27593 · S 1.27538 · S 1.27500 · S 1.27439 · S 1.27000
-❌ Invalidasi: Candle H1 close di bawah 1.27498
+❌ Invalidasi: Candle H1 close di bawah 1.27506
 ⚠️ Rilis berdampak tinggi: Core PCE Price Index m/m 20.30 WIB, Final GDP q/q 20.30 WIB · Agent tanpa data cukup: Kabar, Clara
 
 — Kantor Pine · GBPUSD · Bukan nasihat keuangan, selalu pakai SL.

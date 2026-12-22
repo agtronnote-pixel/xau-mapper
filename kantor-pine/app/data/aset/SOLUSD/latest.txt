@@ -1,45 +1,46 @@
-📊 MAPPING SOLUSD — Sel, 22 Des 2026, 22.07 WIB
-Harga: 57.570 | Bias: BEARISH (46%)
+📊 MAPPING SOLUSD — Sel, 22 Des 2026, 23.07 WIB
+Harga: 57.520 | Bias: BEARISH (44%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sistem belum punya keunggulan teruji di SOLUSD (uji backtest -0.01R per trade). Pakai sebagai peta level saja — zona SELL 57.824–58.07.
-💪 Kekuatan 59% (Sedang) · Peluang TP1 duluan 41% (39 sampel backtest)
+Sistem belum punya keunggulan teruji di SOLUSD (uji backtest -0.01R per trade). Pakai sebagai peta level saja — zona SELL 57.821–58.073.
+💪 Kekuatan 57% (Sedang) · Peluang TP1 duluan 41% (39 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
 ✓ berita cenderung negatif untuk emas
-✕ Penghambat: momentum beli (RSI H1 47)
-❌ Batal bila candle H1 close di atas 58.622.
+✕ Penghambat: momentum beli (RSI H1 50)
+❌ Batal bila candle H1 close di atas 58.641.
 ⚠️ Hindari entry ±45 menit di sekitar Core PCE Price Index m/m (20.30 WIB) dan Final GDP q/q (20.30 WIB).
 
-🎯 Utama: SELL 57.824–58.070
-💪 Kekuatan sinyal: 59% (Sedang) · peluang 41% | RR 1:1.36
-SL 58.622 | TP1 57.030 | TP2 56.490 | s/d 06.07 WIB
+🎯 Utama: SELL 57.821–58.073
+💪 Kekuatan sinyal: 57% (Sedang) · peluang 41% | RR 1:1.32
+SL 58.641 | TP1 57.030 | TP2 56.490 | s/d 07.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 57.277–57.523
-💪 Kekuatan sinyal: 32% (Lemah) · peluang 44% | RR 1:1.32
-SL 56.725 | TP1 58.290 | TP2 59.520 | s/d 06.07 WIB
+🎯 Alternatif: BUY 56.904–57.156
+💪 Kekuatan sinyal: 34% (Lemah) · peluang 44% | RR 1:1.32
+SL 56.336 | TP1 57.947 | TP2 59.520 | s/d 07.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (22.22): 57.573
-+1 jam (23.07): 57.555
-+4 jam (02.07): 57.517
-+24 jam (22.07): 57.424
++15 mnt (23.22): 57.522
++1 jam (00.07): 57.508
++4 jam (03.07): 57.475
++24 jam (23.07): 57.396
 
 🕒 Jadwal
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 44%
+23.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 44%
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 41%
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 43%
 20.07–21.37 NO TRADE: Sekitar rilis Core PCE Price Index m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 44%
+22.07–23.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 44%
 
 🧱 Level: R 59.520 · R 58.290 · P 57.947 · S 57.400 · S 57.030 · S 56.490 · S 56.290
-❌ Invalidasi: Candle H1 close di atas 58.622
+❌ Invalidasi: Candle H1 close di atas 58.641
 ⚠️ Rilis berdampak tinggi: Core PCE Price Index m/m 20.30 WIB, Final GDP q/q 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · SOLUSD · Bukan nasihat keuangan, selalu pakai SL.
