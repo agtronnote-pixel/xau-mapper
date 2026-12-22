@@ -1,4 +1,4 @@
-📊 MAPPING SNP500 — Rab, 23 Des 2026, 05.07 WIB
+📊 MAPPING SNP500 — Rab, 23 Des 2026, 06.07 WIB
 Harga: 7409.50 | Bias: BEARISH (48%)
 
 ➡️ KEPUTUSAN: TUNGGU
@@ -12,24 +12,23 @@ Sinyal sedang (60%). Pantau zona SELL 7421.67–7428.83, jangan paksa entry.
 
 🎯 Utama: SELL 7421.67–7428.83
 💪 Kekuatan sinyal: 60% (Sedang) · peluang 44% | RR 1:1.16
-SL 7444.93 | TP1 7402.50 | TP2 7388.58 | s/d 13.07 WIB
+SL 7444.93 | TP1 7402.50 | TP2 7388.75 | s/d 14.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: BUY 7398.92–7406.08
 💪 Kekuatan sinyal: 30% (Lemah) · peluang 42% | RR 1:1.16
-SL 7382.82 | TP1 7425.25 | TP2 7461.54 | s/d 13.07 WIB
+SL 7382.82 | TP1 7425.25 | TP2 7461.54 | s/d 14.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (05.22): 7409.45
-+1 jam (06.07): 7409.10
-+4 jam (09.07): 7408.47
-+24 jam (05.07): 7406.62
++15 mnt (06.22): 7409.45
++1 jam (07.07): 7409.10
++4 jam (10.07): 7408.46
++24 jam (06.07): 7406.61
 
 🕒 Jadwal
-05.07–06.07 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
 06.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
@@ -37,8 +36,9 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 48%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 48%
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 39%
+05.07–06.07 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
 
-🧱 Level: R 7431.25 · R 7425.25 · S 7407.25 · S 7402.50 · P 7388.58 · S 7383.00 · S 7373.00 · S 7344.25
+🧱 Level: R 7431.25 · R 7425.25 · S 7407.25 · S 7402.50 · P 7388.75 · S 7383.00 · S 7373.00 · S 7344.25
 ❌ Invalidasi: Candle H1 close di atas 7444.93
 ⚠️ Rilis berdampak tinggi: Core PCE Price Index m/m 20.30 WIB, Final GDP q/q 20.30 WIB · Agent tanpa data cukup: Clara
 
