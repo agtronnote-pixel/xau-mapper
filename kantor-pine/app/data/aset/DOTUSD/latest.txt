@@ -1,43 +1,45 @@
-📊 MAPPING DOTUSD — Sel, 22 Des 2026, 20.07 WIB
-Harga: 0.52600 | Bias: BEARISH (73%)
+📊 MAPPING DOTUSD — Sel, 22 Des 2026, 21.07 WIB
+Harga: 0.52700 | Bias: BEARISH (63%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 0.52873–0.53127 saat harga menyentuh zona.
-💪 Kekuatan 92% (Kuat) · Peluang TP1 duluan 63% (22 sampel backtest)
+SELL di 0.52871–0.53129 saat harga menyentuh zona.
+💪 Kekuatan 83% (Kuat) · Peluang TP1 duluan 63% (22 sampel backtest)
 ✓ trend H1 & harian turun
-✓ momentum jual (RSI H1 21)
+✓ momentum jual (RSI H1 22)
 ✓ struktur lower high/lower low
-✕ Penghambat: RSI H1 21 jenuh jual — rawan pantulan
-❌ Batal bila candle H1 close di atas 0.53699.
+✕ Penghambat: RSI H1 22 jenuh jual — rawan pantulan
+❌ Batal bila candle H1 close di atas 0.53708.
+⚠️ Hindari entry ±45 menit di sekitar Core PCE Price Index m/m (20.30 WIB) dan Final GDP q/q (20.30 WIB).
 
-🎯 Utama: SELL 0.52873–0.53127
-💪 Kekuatan sinyal: 92% (Kuat) · peluang 63% | RR 1:1.43
-SL 0.53699 | TP1 0.52000 | TP2 0.50903 | s/d 04.07 WIB
+🎯 Utama: SELL 0.52871–0.53129
+💪 Kekuatan sinyal: 83% (Kuat) · peluang 63% | RR 1:1.41
+SL 0.53708 | TP1 0.52000 | TP2 0.50876 | s/d 05.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 0.51873–0.52127
-💪 Kekuatan sinyal: 10% (Lemah) · peluang 34% | RR 1:1.43
-SL 0.51301 | TP1 0.53000 | TP2 0.53567 | s/d 04.07 WIB
+🎯 Alternatif: BUY 0.52371–0.52629
+💪 Kekuatan sinyal: 9% (Lemah) · peluang 34% | RR 1:1.51
+SL 0.51792 | TP1 0.53567 | TP2 0.54300 | s/d 05.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (20.22): 0.52607
-+1 jam (21.07): 0.52581
-+4 jam (00.07): 0.52497
-+24 jam (20.07): 0.52066
++15 mnt (21.22): 0.52707
++1 jam (22.07): 0.52680
++4 jam (01.07): 0.52593
++24 jam (21.07): 0.52150
 
 🕒 Jadwal
-20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
+21.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 38%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
+20.07–21.07 NO TRADE: Sekitar rilis Core PCE Price Index m/m (20.30 WIB)
 
 🧱 Level: R 0.57567 · P 0.55933 · R 0.55600 · R 0.55000 · R 0.54500 · R 0.54300 · R 0.53567 · R 0.53000 · S 0.52500 · S 0.52000
-❌ Invalidasi: Candle H1 close di atas 0.53699
-⚠️ Agent tanpa data cukup: Clara
+❌ Invalidasi: Candle H1 close di atas 0.53708
+⚠️ Rilis berdampak tinggi: Core PCE Price Index m/m 20.30 WIB, Final GDP q/q 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · DOTUSD · Bukan nasihat keuangan, selalu pakai SL.
