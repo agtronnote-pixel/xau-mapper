@@ -1,23 +1,23 @@
 //+------------------------------------------------------------------+
-//| KPX_SNP500_202612230207.mq5                                      |
+//| KPX_SNP500_202612230307.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 23 Des 2026, 02.07 WIB - SNP500 7409.50                 |
+//| Mapping: 23 Des 2026, 03.07 WIB - SNP500 7409.50                 |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: SIDEWAYS - Keyakinan 39%
-   Ringkasan: SNP500 bergerak dalam range (2/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Range di 7421.89-7428.61 (kekuatan sinyal 55% - Sedang).
-   Rencana 0: SELL 7421.89-7428.61 SL 7443.72 TP1 7401.67 TP2 7383.00 - Kekuatan sinyal 55% (Sedang)
+/* Bias: BEARISH - Keyakinan 43%
+   Ringkasan: SNP500 cenderung turun (4/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 7421.86-7428.64 (kekuatan sinyal 59% - Sedang).
+   Rencana 0: SELL 7421.86-7428.64 SL 7443.88 TP1 7401.67 TP2 7383.00 - Kekuatan sinyal 59% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: BUY 7398.31-7405.03 SL 7383.20 TP1 7425.25 TP2 7434.50 - Kekuatan sinyal 36% (Lemah)
+   Rencana 1: BUY 7398.28-7405.06 SL 7383.04 TP1 7425.25 TP2 7448.83 - Kekuatan sinyal 19% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di atas 7443.72
+   Invalidasi: Candle H1 close di atas 7443.88
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping SNP500 202612230207"
+#property description "Eksekusi otomatis mapping SNP500 202612230307"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -29,7 +29,7 @@ input bool   InpOnePosition   = true;  // Hanya 1 posisi terbuka sekaligus
 input group "Entry"
 input bool   InpConfirmCandle = false; // Tunggu candle konfirmasi di zona (false = entry saat harga menyentuh zona, sama dengan backtest)
 input ENUM_TIMEFRAMES InpConfirmTF = PERIOD_M15; // Timeframe candle konfirmasi
-input double InpZoneTolerance = 1.68;  // Toleransi di luar zona entry (harga)
+input double InpZoneTolerance = 1.69;  // Toleransi di luar zona entry (harga)
 input bool   InpAutoOffset    = true;  // Hitung selisih harga broker vs mapping otomatis
 input double InpPriceOffset   = 0.00;  // Selisih manual (dipakai bila otomatis mati/gagal)
 input bool   InpSemuaSinyal   = false; // true = jalankan SEMUA rencana: abaikan filter kekuatan, peluang, keunggulan aset & batas risiko lot (untuk akun demo)
@@ -48,22 +48,22 @@ input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
 int      P_TYPE[] = {1, 0};   // 0=BUY 1=SELL
-double   P_ELO[]  = {7421.89, 7398.31};
-double   P_EHI[]  = {7428.61, 7405.03};
-double   P_SL[]   = {7443.72, 7383.20};
+double   P_ELO[]  = {7421.86, 7398.28};
+double   P_EHI[]  = {7428.64, 7405.06};
+double   P_SL[]   = {7443.88, 7383.04};
 double   P_TP1[]  = {7401.67, 7425.25};
-double   P_TP2[]  = {7383.00, 7434.50};
-datetime P_EXP[]  = {D'2026.12.23 03:07:00', D'2026.12.23 03:07:00'};
-string   P_NAME[] = {"SELL Range", "BUY Range"};
-int      P_STR[]  = {55, 36};   // kekuatan sinyal %
+double   P_TP2[]  = {7383.00, 7448.83};
+datetime P_EXP[]  = {D'2026.12.23 04:07:00', D'2026.12.23 04:07:00'};
+string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
+int      P_STR[]  = {59, 19};   // kekuatan sinyal %
 int      P_PEL[]  = {43, 42};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.22 19:00:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 7383.00;
+datetime REF_TIME   = D'2026.12.22 20:00:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 7372.75;
 double   OFFSET_MAX = 74.09;
 datetime NT_START[] = {D'2026.12.22 22:07:00', D'2026.12.23 13:07:00'};
 datetime NT_END[]   = {D'2026.12.22 23:07:00', D'2026.12.23 14:37:00'};
-datetime MAP_START  = D'2026.12.22 19:07:00';
-datetime MAP_END    = D'2026.12.23 19:07:00';
+datetime MAP_START  = D'2026.12.22 20:07:00';
+datetime MAP_END    = D'2026.12.23 20:07:00';
 
 CTrade   trade;
 string   GVP;
