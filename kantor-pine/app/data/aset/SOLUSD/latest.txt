@@ -1,46 +1,46 @@
-📊 MAPPING SOLUSD — Rab, 23 Des 2026, 04.08 WIB
-Harga: 60.010 | Bias: SIDEWAYS (42%)
+📊 MAPPING SOLUSD — Rab, 23 Des 2026, 04.53 WIB
+Harga: 61.210 | Bias: SIDEWAYS (44%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sistem belum punya keunggulan teruji di SOLUSD (uji backtest -0.02R per trade). Pakai sebagai peta level saja — zona SELL 60.356–60.644.
-💪 Kekuatan 54% (Sedang) · Peluang TP1 duluan 41% (39 sampel backtest)
+Sistem belum punya keunggulan teruji di SOLUSD (uji backtest -0.02R per trade). Pakai sebagai peta level saja — zona SELL 61.356–61.644.
+💪 Kekuatan 56% (Sedang) · Peluang TP1 duluan 41% (39 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
 ✓ berita cenderung negatif untuk emas
-✕ Penghambat: momentum beli (RSI H1 69)
-❌ Batal bila candle H1 close di atas 61.293.
+✕ Penghambat: momentum beli (RSI H1 73)
+❌ Batal bila candle H1 close di atas 62.293.
 ⚠️ Hindari entry ±45 menit di sekitar Core PCE Price Index m/m (20.30 WIB) dan Final GDP q/q (20.30 WIB).
 
-🎯 Range: SELL 60.356–60.644
-💪 Kekuatan sinyal: 54% (Sedang) · peluang 41% | RR 1:1.24
-SL 61.293 | TP1 59.520 | TP2 58.290 | s/d 12.08 WIB
+🎯 Range: SELL 61.356–61.644
+💪 Kekuatan sinyal: 56% (Sedang) · peluang 41% | RR 1:1.26
+SL 62.293 | TP1 60.500 | TP2 59.520 | s/d 12.53 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: BUY 59.376–59.664
-💪 Kekuatan sinyal: 36% (Lemah) · peluang 43% | RR 1:1.24
-SL 58.727 | TP1 60.500 | TP2 61.899 | s/d 12.08 WIB
+🎯 Range: BUY 60.856–61.144
+💪 Kekuatan sinyal: 36% (Lemah) · peluang 43% | RR 1:1.5
+SL 60.207 | TP1 62.189 | TP2 63.379 | s/d 12.53 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (04.23): 60.011
-+1 jam (05.08): 60.007
-+4 jam (08.08): 59.999
-+24 jam (04.08): 59.980
++15 mnt (05.08): 61.211
++1 jam (05.53): 61.204
++4 jam (08.53): 61.188
++24 jam (04.53): 61.148
 
 🕒 Jadwal
-04.08–05.08 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 39%
-05.08–07.08 WAIT: Likuiditas rendah
-07.08–15.08 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
-15.08–20.08 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 41%
-20.08–21.38 NO TRADE: Sekitar rilis Core PCE Price Index m/m (20.30 WIB)
-21.38–22.08 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 46%
-22.08–00.08 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 46%
-00.08–04.08 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 39%
+04.53–05.23 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 39%
+05.23–07.23 WAIT: Likuiditas rendah
+07.23–15.23 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
+15.23–19.53 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 41%
+19.53–21.23 NO TRADE: Sekitar rilis Core PCE Price Index m/m (20.30 WIB)
+21.23–22.23 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 46%
+22.23–00.23 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 46%
+00.23–04.53 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 39%
 
-🧱 Level: R 60.500 · S 60.000 · S 59.520 · S 58.290 · P 57.947 · S 57.400 · S 57.030 · S 56.820 · S 56.490 · S 56.290
-❌ Invalidasi: Candle H1 close di atas 61.293
+🧱 Level: R 61.500 · S 61.000 · S 60.500 · S 59.520 · S 58.290 · P 57.947 · S 57.400 · S 57.030 · S 56.820 · S 56.490 · S 56.290
+❌ Invalidasi: Candle H1 close di atas 62.293
 ⚠️ Rilis berdampak tinggi: Core PCE Price Index m/m 20.30 WIB, Final GDP q/q 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · SOLUSD · Bukan nasihat keuangan, selalu pakai SL.

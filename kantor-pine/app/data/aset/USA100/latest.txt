@@ -1,45 +1,47 @@
-📊 MAPPING USA100 — Rab, 23 Des 2026, 04.08 WIB
-Harga: 28067.75 | Bias: BEARISH (41%)
+📊 MAPPING USA100 — Rab, 23 Des 2026, 04.53 WIB
+Harga: 28067.75 | Bias: BEARISH (48%)
 
-➡️ KEPUTUSAN: SELL
-SELL di 28078.26–28121.74 saat harga menyentuh zona.
-💪 Kekuatan 59% (Sedang) · Peluang TP1 duluan 57% (90 sampel backtest)
+➡️ KEPUTUSAN: TUNGGU
+Sinyal sedang (63%). Pantau zona SELL 28078.23–28121.78, jangan paksa entry.
+💪 Kekuatan 63% (Sedang) · Peluang TP1 duluan 46% (74 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
-❌ Batal bila candle H1 close di atas 28219.55.
+✓ berita cenderung negatif untuk emas
+✕ Penghambat: momentum beli (RSI H1 48)
+❌ Batal bila candle H1 close di atas 28219.77.
 ⚠️ Hindari entry ±45 menit di sekitar Core PCE Price Index m/m (20.30 WIB) dan Final GDP q/q (20.30 WIB).
 
-🎯 Utama: SELL 28078.26–28121.74
-💪 Kekuatan sinyal: 59% (Sedang) · peluang 57% | RR 1:1.07
-SL 28219.55 | TP1 27972.50 | TP2 27876.75 | s/d 12.08 WIB
+🎯 Utama: SELL 28078.23–28121.78
+💪 Kekuatan sinyal: 63% (Sedang) · peluang 46% | RR 1:1.06
+SL 28219.77 | TP1 27972.50 | TP2 27876.75 | s/d 12.53 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 27978.26–28021.74
-💪 Kekuatan sinyal: 18% (Lemah) · peluang 48% | RR 1:1.35
-SL 27880.45 | TP1 28161.92 | TP2 28278.00 | s/d 12.08 WIB
+🎯 Alternatif: BUY 27978.23–28021.78
+💪 Kekuatan sinyal: 27% (Lemah) · peluang 48% | RR 1:1.35
+SL 27880.24 | TP1 28161.92 | TP2 28278.00 | s/d 12.53 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (04.23): 28068.10
-+1 jam (05.08): 28066.20
-+4 jam (08.08): 28061.06
-+24 jam (04.08): 28069.10
++15 mnt (05.08): 28068.03
++1 jam (05.53): 28066.52
++4 jam (08.53): 28062.44
++24 jam (04.53): 28068.82
 
 🕒 Jadwal
-04.08–05.08 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 45%
-05.08–06.08 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
-06.08–07.08 WAIT: Likuiditas rendah
-07.08–15.08 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 50%
-15.08–20.08 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 46%
-20.08–21.38 NO TRADE: Sekitar rilis Core PCE Price Index m/m (20.30 WIB)
-21.38–22.08 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 56%
-22.08–00.08 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 56%
-00.08–04.08 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 45%
+04.53–05.23 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 45%
+05.23–06.23 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
+06.23–07.23 WAIT: Likuiditas rendah
+07.23–15.23 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 50%
+15.23–19.53 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 46%
+19.53–21.23 NO TRADE: Sekitar rilis Core PCE Price Index m/m (20.30 WIB)
+21.23–22.23 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 56%
+22.23–00.23 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 56%
+00.23–04.53 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 45%
 
 🧱 Level: R 28342.25 · R 28278.00 · R 28200.00 · P 28161.92 · R 28100.00 · S 28067.75 · S 28000.00 · S 27972.50 · S 27876.75 · S 27577.75
-❌ Invalidasi: Candle H1 close di atas 28219.55
-⚠️ Harga spot & candle berbeda 224.75 — cek sumber data · Rilis berdampak tinggi: Core PCE Price Index m/m 20.30 WIB, Final GDP q/q 20.30 WIB · Agent tanpa data cukup: Clara
+❌ Invalidasi: Candle H1 close di atas 28219.77
+⚠️ Rilis berdampak tinggi: Core PCE Price Index m/m 20.30 WIB, Final GDP q/q 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · USA100 · Bukan nasihat keuangan, selalu pakai SL.
