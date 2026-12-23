@@ -1,44 +1,43 @@
-📊 MAPPING BCHUSD — Rab, 23 Des 2026, 06.07 WIB
-Harga: 187.10 | Bias: SIDEWAYS (37%)
+📊 MAPPING BCHUSD — Rab, 23 Des 2026, 07.07 WIB
+Harga: 184.40 | Bias: SIDEWAYS (34%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (50%). Pantau zona BUY 185.53–186.47, jangan paksa entry.
-💪 Kekuatan 50% (Sedang) · Peluang TP1 duluan 41% (99 sampel backtest)
-✓ momentum beli (RSI H1 67)
+Sinyal sedang (51%). Pantau zona BUY 183.02–183.98, jangan paksa entry.
+💪 Kekuatan 51% (Sedang) · Peluang TP1 duluan 41% (99 sampel backtest)
+✓ momentum beli (RSI H1 62)
 ✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di bawah 183.4.
+❌ Batal bila candle H1 close di bawah 180.85.
 ⚠️ Hindari entry ±45 menit di sekitar Core PCE Price Index m/m (20.30 WIB) dan Final GDP q/q (20.30 WIB).
 
-🎯 Range: BUY 185.53–186.47
-💪 Kekuatan sinyal: 50% (Sedang) · peluang 41% | RR 1:1.5
-SL 183.40 | TP1 189.90 | TP2 193.80 | s/d 14.07 WIB
+🎯 Range: BUY 183.02–183.98
+💪 Kekuatan sinyal: 51% (Sedang) · peluang 41% | RR 1:1.5
+SL 180.85 | TP1 187.48 | TP2 190.40 | s/d 15.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: SELL 187.53–188.47
-💪 Kekuatan sinyal: 41% (Lemah) · peluang 57% | RR 1:1.31
-SL 190.60 | TP1 184.60 | TP2 183.00 | s/d 14.07 WIB
+🎯 Range: SELL 189.92–190.88
+💪 Kekuatan sinyal: 41% (Lemah) · peluang 57% | RR 1:1.5
+SL 193.05 | TP1 186.42 | TP2 183.50 | s/d 15.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.22): 187.10
-+1 jam (07.07): 187.11
-+4 jam (10.07): 187.14
-+24 jam (06.07): 187.28
++15 mnt (07.22): 184.40
++1 jam (08.07): 184.40
++4 jam (11.07): 184.41
++24 jam (07.07): 184.44
 
 🕒 Jadwal
-06.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 45%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 55%
 20.07–21.37 NO TRADE: Sekitar rilis Core PCE Price Index m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 52%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 52%
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 49%
-05.07–06.07 WAIT: Likuiditas rendah
+05.07–07.07 WAIT: Likuiditas rendah
 
-🧱 Level: R 188.00 · S 187.00 · S 186.00 · S 184.60 · S 183.00 · S 179.70 · P 177.40 · S 176.30 · S 174.90 · S 172.30
-❌ Invalidasi: Candle H1 close di bawah 183.4
+🧱 Level: R 192.00 · R 190.40 · R 184.60 · P 183.50 · S 179.70 · S 176.60 · S 175.00 · S 172.80
+❌ Invalidasi: Candle H1 close di bawah 180.85
 ⚠️ Rilis berdampak tinggi: Core PCE Price Index m/m 20.30 WIB, Final GDP q/q 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · BCHUSD · Bukan nasihat keuangan, selalu pakai SL.
