@@ -1,44 +1,44 @@
-📊 MAPPING LTCUSD — Rab, 23 Des 2026, 16.48 WIB
-Harga: 42.060 | Bias: BEARISH (42%)
+📊 MAPPING LTCUSD — Rab, 23 Des 2026, 17.07 WIB
+Harga: 42.040 | Bias: BEARISH (42%)
 
-➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (61%). Pantau zona SELL 42.118–42.382, jangan paksa entry.
-💪 Kekuatan 61% (Sedang) · Peluang TP1 duluan 43% (34 sampel backtest)
+➡️ KEPUTUSAN: SELL
+SELL di 42.121–42.379 saat harga menyentuh zona.
+💪 Kekuatan 57% (Sedang) · Peluang TP1 duluan 63% (25 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
-❌ Batal bila candle H1 close di atas 42.974.
+❌ Batal bila candle H1 close di atas 42.959.
 ⚠️ Hindari entry ±45 menit di sekitar Core PCE Price Index m/m (20.30 WIB) dan Final GDP q/q (20.30 WIB).
 
-🎯 Utama: SELL 42.118–42.382
-💪 Kekuatan sinyal: 61% (Sedang) · peluang 43% | RR 1:1.33
-SL 42.974 | TP1 41.290 | TP2 40.078 | s/d 00.48 WIB
+🎯 Utama: SELL 42.121–42.379
+💪 Kekuatan sinyal: 57% (Sedang) · peluang 63% | RR 1:1.35
+SL 42.959 | TP1 41.290 | TP2 40.123 | s/d 01.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 41.618–41.882
-💪 Kekuatan sinyal: 28% (Lemah) · peluang 43% | RR 1:1.02
-SL 41.026 | TP1 42.490 | TP2 43.690 | s/d 00.48 WIB
+🎯 Alternatif: BUY 41.621–41.879
+💪 Kekuatan sinyal: 33% (Lemah) · peluang 43% | RR 1:1.04
+SL 41.041 | TP1 42.490 | TP2 43.690 | s/d 01.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (17.03): 42.058
-+1 jam (17.48): 42.047
-+4 jam (20.48): 42.013
-+24 jam (16.48): 41.758
++15 mnt (17.22): 42.038
++1 jam (18.07): 42.029
++4 jam (21.07): 41.999
++24 jam (17.07): 41.778
 
 🕒 Jadwal
-16.48–19.48 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
-19.48–21.18 NO TRADE: Sekitar rilis Core PCE Price Index m/m (20.30 WIB)
-21.18–22.18 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 51%
-22.18–00.18 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 51%
-00.18–05.18 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 50%
-05.18–07.18 WAIT: Likuiditas rendah
-07.18–15.18 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
-15.18–16.48 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
+17.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
+20.07–21.37 NO TRADE: Sekitar rilis Core PCE Price Index m/m (20.30 WIB)
+21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 51%
+22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 51%
+00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 50%
+05.07–07.07 WAIT: Likuiditas rendah
+07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
+15.07–17.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
 
 🧱 Level: R 43.980 · R 43.690 · P 42.490 · R 42.250 · S 42.000 · S 41.750 · S 41.290 · S 41.000
-❌ Invalidasi: Candle H1 close di atas 42.974
+❌ Invalidasi: Candle H1 close di atas 42.959
 ⚠️ Rilis berdampak tinggi: Core PCE Price Index m/m 20.30 WIB, Final GDP q/q 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · LTCUSD · Bukan nasihat keuangan, selalu pakai SL.
