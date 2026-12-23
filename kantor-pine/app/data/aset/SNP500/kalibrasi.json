@@ -1,160 +1,160 @@
 {
  "versi": 3,
  "aset": "SNP500",
- "dibuat": "2026-12-23T01:08:33.563Z",
- "periode": "2026-10-20 – 2026-12-22",
- "sampel_jam": 1054,
+ "dibuat": "2026-12-23T22:08:33.159Z",
+ "periode": "2026-10-21 – 2026-12-22",
+ "sampel_jam": 1051,
  "bobot": {
-  "trend": 0.222,
-  "momentum": 0.204,
-  "structure": 0.339,
-  "macro": 0.138,
-  "news": 0.049,
-  "claude": 0.049
+  "trend": 0.22,
+  "momentum": 0.211,
+  "structure": 0.341,
+  "macro": 0.132,
+  "news": 0.048,
+  "claude": 0.048
  },
  "ic": {
   "trend": {
    "ic": -0.046,
-   "n": 632
+   "n": 630
   },
   "momentum": {
-   "ic": 0.011,
-   "n": 632
+   "ic": 0.024,
+   "n": 630
   },
   "structure": {
-   "ic": 0.04,
-   "n": 632
+   "ic": 0.045,
+   "n": 630
   },
   "macro": {
-   "ic": 0.045,
-   "n": 632
+   "ic": 0.036,
+   "n": 630
   }
  },
  "kekuatan": [
   {
    "dari": 5,
    "sampai": 40,
-   "n": 170,
-   "peluang": 0.422,
-   "ekspektasi_R": 0
+   "n": 173,
+   "peluang": 0.415,
+   "ekspektasi_R": -0.008
   },
   {
    "dari": 40,
    "sampai": 50,
-   "n": 72,
-   "peluang": 0.488,
-   "ekspektasi_R": 0.179
+   "n": 68,
+   "peluang": 0.487,
+   "ekspektasi_R": 0.189
   },
   {
    "dari": 50,
    "sampai": 60,
-   "n": 63,
-   "peluang": 0.411,
-   "ekspektasi_R": -0.037
+   "n": 64,
+   "peluang": 0.405,
+   "ekspektasi_R": -0.05
   },
   {
    "dari": 60,
    "sampai": 70,
-   "n": 67,
-   "peluang": 0.429,
-   "ekspektasi_R": -0.023
+   "n": 66,
+   "peluang": 0.421,
+   "ekspektasi_R": -0.029
   },
   {
    "dari": 70,
    "sampai": 96,
-   "n": 142,
-   "peluang": 0.474,
-   "ekspektasi_R": 0.171
+   "n": 143,
+   "peluang": 0.477,
+   "ekspektasi_R": 0.162
   }
  ],
  "sesi": {
   "asia": {
-   "n": 152,
-   "peluang": 0.469,
-   "ekspektasi_R": 0.093
+   "n": 151,
+   "peluang": 0.453,
+   "ekspektasi_R": 0.073
   },
   "london": {
-   "n": 98,
-   "peluang": 0.435,
-   "ekspektasi_R": 0.119
+   "n": 100,
+   "peluang": 0.436,
+   "ekspektasi_R": 0.093
   },
   "overlap": {
-   "n": 133,
-   "peluang": 0.469,
-   "ekspektasi_R": 0.168
+   "n": 136,
+   "peluang": 0.479,
+   "ekspektasi_R": 0.191
   },
   "ny": {
-   "n": 89,
-   "peluang": 0.394,
-   "ekspektasi_R": -0.132
+   "n": 86,
+   "peluang": 0.385,
+   "ekspektasi_R": -0.15
   },
   "sepi": {
-   "n": 42,
-   "peluang": 0.423,
-   "ekspektasi_R": -0.079
+   "n": 41,
+   "peluang": 0.412,
+   "ekspektasi_R": -0.096
   }
  },
  "proyeksi": {
   "15": {
-   "k": 0.006,
-   "q80": 0.328,
-   "n": 1054
+   "k": 0.009,
+   "q80": 0.331,
+   "n": 1051
   },
   "30": {
-   "k": 0.053,
-   "q80": 0.387,
-   "n": 1054
+   "k": 0.052,
+   "q80": 0.388,
+   "n": 1051
   },
   "60": {
-   "k": 0.09,
-   "q80": 0.79,
-   "n": 1054
+   "k": 0.097,
+   "q80": 0.784,
+   "n": 1051
   },
   "120": {
-   "k": 0.156,
-   "q80": 1.095,
-   "n": 1054
+   "k": 0.172,
+   "q80": 1.083,
+   "n": 1051
   },
   "240": {
-   "k": 0.252,
-   "q80": 1.659,
-   "n": 1054
+   "k": 0.271,
+   "q80": 1.666,
+   "n": 1051
   },
   "480": {
-   "k": 0.324,
-   "q80": 2.65,
-   "n": 1054
+   "k": 0.334,
+   "q80": 2.641,
+   "n": 1051
   },
   "720": {
-   "k": 0.338,
-   "q80": 3.173,
-   "n": 1054
+   "k": 0.315,
+   "q80": 3.144,
+   "n": 1051
   },
   "1440": {
-   "k": 0.623,
-   "q80": 4.553,
-   "n": 1054
+   "k": 0.593,
+   "q80": 4.566,
+   "n": 1051
   }
  },
  "arah": {
-  "h1": 0.529,
-  "h4": 0.542,
-  "n": 766
+  "h1": 0.538,
+  "h4": 0.543,
+  "n": 764
  },
  "rencana": {
-  "rencana": 700,
+  "rencana": 697,
   "tersentuh": 514,
-  "tp1": 226,
-  "sl": 288,
-  "winrate": 0.44,
-  "ekspektasi_R": 0.064,
+  "tp1": 224,
+  "sl": 290,
+  "winrate": 0.436,
+  "ekspektasi_R": 0.057,
   "oos": {
-   "rencana": 257,
-   "tersentuh": 195,
-   "tp1": 91,
-   "sl": 104,
-   "winrate": 0.467,
-   "ekspektasi_R": 0.124
+   "rencana": 266,
+   "tersentuh": 202,
+   "tp1": 94,
+   "sl": 108,
+   "winrate": 0.465,
+   "ekspektasi_R": 0.104
   }
  },
  "catatan": "Bobot dipelajari dari 60% data awal; angka \"oos\" diuji pada 40% data terakhir yang tidak dipakai kalibrasi. Entry dihitung saat harga menyentuh zona (tanpa syarat candle konfirmasi); bila SL & TP tersentuh di candle yang sama dianggap SL."
