@@ -1,44 +1,44 @@
-📊 MAPPING XAUUSD — Kam, 24 Des 2026, 05.49 WIB
-Harga: 3625.79 | Bias: SIDEWAYS (48%)
+📊 MAPPING XAUUSD — Kam, 24 Des 2026, 06.07 WIB
+Harga: 3623.54 | Bias: SIDEWAYS (49%)
 
-➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (54%). Pantau zona BUY 3608.73–3614.39, jangan paksa entry.
-💪 Kekuatan 54% (Sedang) · Peluang TP1 duluan 51% (69 sampel backtest)
-✓ momentum beli (RSI H1 65)
-✓ struktur range
-✕ Penghambat: trend H1 & harian turun
-✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di bawah 3595.99.
+➡️ KEPUTUSAN: SELL
+SELL di 3624.21–3629.63 saat harga menyentuh zona.
+💪 Kekuatan 57% (Sedang) · Peluang TP1 duluan 51% (69 sampel backtest)
+✓ trend H1 & harian turun
+✓ dolar & yield riil menguat
+✓ berita cenderung negatif untuk emas
+✕ Penghambat: momentum beli (RSI H1 63)
+❌ Batal bila candle H1 close di atas 3641.83.
 
-🎯 Range: BUY 3608.73–3614.39
-💪 Kekuatan sinyal: 54% (Sedang) · peluang 51% | RR 1:1.5
-SL 3595.99 | TP1 3634.92 | TP2 3645.75 | s/d 13.49 WIB
+🎯 Range: SELL 3624.21–3629.63
+💪 Kekuatan sinyal: 57% (Sedang) · peluang 51% | RR 1:1.03
+SL 3641.83 | TP1 3611.52 | TP2 3600.00 | s/d 14.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: SELL 3642.92–3648.58
-💪 Kekuatan sinyal: 49% (Lemah) · peluang 48% | RR 1:1.5
-SL 3661.32 | TP1 3622.39 | TP2 3611.56 | s/d 13.49 WIB
+🎯 Range: BUY 3608.81–3614.23
+💪 Kekuatan sinyal: 42% (Lemah) · peluang 48% | RR 1:1.03
+SL 3596.61 | TP1 3626.92 | TP2 3645.73 | s/d 14.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.04): 3625.78
-+1 jam (06.49): 3625.88
-+4 jam (09.49): 3626.21
-+24 jam (05.49): 3627.58
++15 mnt (06.22): 3623.55
++1 jam (07.07): 3623.42
++4 jam (10.07): 3622.96
++24 jam (06.07): 3621.09
 
 🕒 Jadwal
-05.49–07.19 WAIT: Likuiditas rendah
-07.19–15.19 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 46%
-15.19–20.19 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 52%
-20.19–22.19 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 38%
-22.19–00.19 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 38%
-00.19–05.19 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 50%
-05.19–05.49 WAIT: Likuiditas rendah
+06.07–07.07 WAIT: Likuiditas rendah
+07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 46%
+15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 52%
+20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 38%
+22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 38%
+00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 50%
+05.07–06.07 WAIT: Likuiditas rendah
 
-🧱 Level: R 3650.00 · R 3645.75 · R 3626.96 · S 3623.16 · S 3611.56 · P 3606.05 · S 3600.00 · S 3592.66 · S 3585.15 · S 3566.36
-❌ Invalidasi: Candle H1 close di bawah 3595.99
+🧱 Level: R 3650.00 · R 3645.73 · R 3626.92 · S 3623.12 · S 3611.52 · P 3606.03 · S 3600.00 · S 3592.62 · S 3585.13 · S 3581.62 · S 3566.32
+❌ Invalidasi: Candle H1 close di atas 3641.83
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · XAUUSD · Bukan nasihat keuangan, selalu pakai SL.
