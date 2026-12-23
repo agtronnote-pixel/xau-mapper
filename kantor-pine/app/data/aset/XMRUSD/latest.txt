@@ -1,45 +1,45 @@
-📊 MAPPING XMRUSD — Rab, 23 Des 2026, 17.07 WIB
-Harga: 355.28 | Bias: BEARISH (51%)
+📊 MAPPING XMRUSD — Rab, 23 Des 2026, 18.07 WIB
+Harga: 355.21 | Bias: BEARISH (57%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal kuat (76%). Pantau zona SELL 356.1–358.9, jangan paksa entry.
-💪 Kekuatan 76% (Kuat) · Peluang TP1 duluan 45% (184 sampel backtest)
+Sinyal kuat (83%). Pantau zona SELL 356.17–358.83, jangan paksa entry.
+💪 Kekuatan 83% (Kuat) · Peluang TP1 duluan 45% (184 sampel backtest)
 ✓ momentum jual (RSI H1 31)
 ✓ trend H1 & harian turun
 ✓ struktur lower high/lower low
-❌ Batal bila candle H1 close di atas 365.19.
+❌ Batal bila candle H1 close di atas 364.83.
 ⚠️ Hindari entry ±45 menit di sekitar Core PCE Price Index m/m (20.30 WIB) dan Final GDP q/q (20.30 WIB).
 
-🎯 Utama: SELL 356.10–358.90
-💪 Kekuatan sinyal: 76% (Kuat) · peluang 45% | RR 1:1.5
-SL 365.19 | TP1 345.97 | TP2 334.43 | s/d 01.07 WIB
+🎯 Utama: SELL 356.17–358.83
+💪 Kekuatan sinyal: 83% (Kuat) · peluang 45% | RR 1:1.5
+SL 364.83 | TP1 346.51 | TP2 335.51 | s/d 02.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 351.10–353.90
-💪 Kekuatan sinyal: 9% (Lemah) · peluang 52% | RR 1:1.73
-SL 344.81 | TP1 365.77 | TP2 376.18 | s/d 01.07 WIB
+🎯 Alternatif: BUY 351.17–353.83
+💪 Kekuatan sinyal: 10% (Lemah) · peluang 52% | RR 1:1.81
+SL 345.17 | TP1 365.77 | TP2 376.18 | s/d 02.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (17.22): 355.45
-+1 jam (18.07): 355.45
-+4 jam (21.07): 355.97
-+24 jam (17.07): 348.35
++15 mnt (18.22): 355.37
++1 jam (19.07): 355.38
++4 jam (22.07): 355.88
++24 jam (18.07): 348.49
 
 🕒 Jadwal
-17.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 47%
+18.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 47%
 20.07–21.37 NO TRADE: Sekitar rilis Core PCE Price Index m/m (20.30 WIB)
 21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 55%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 55%
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 51%
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 49%
-15.07–17.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 47%
+15.07–18.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 47%
 
 🧱 Level: R 392.14 · R 384.00 · P 379.32 · R 376.18 · R 368.86 · R 365.77 · R 357.50 · S 355.00 · S 352.50
-❌ Invalidasi: Candle H1 close di atas 365.19
-⚠️ Rilis berdampak tinggi: Core PCE Price Index m/m 20.30 WIB, Final GDP q/q 20.30 WIB · Volatilitas tinggi · Agent tanpa data cukup: Clara
+❌ Invalidasi: Candle H1 close di atas 364.83
+⚠️ Rilis berdampak tinggi: Core PCE Price Index m/m 20.30 WIB, Final GDP q/q 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · XMRUSD · Bukan nasihat keuangan, selalu pakai SL.
