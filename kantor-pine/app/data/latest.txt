@@ -1,46 +1,46 @@
-📊 MAPPING XAUUSD — Rab, 23 Des 2026, 16.07 WIB
-Harga: 3606.93 | Bias: BEARISH (50%)
+📊 MAPPING XAUUSD — Rab, 23 Des 2026, 16.47 WIB
+Harga: 3603.95 | Bias: BEARISH (51%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (61%). Pantau zona SELL 3608.56–3613.22, jangan paksa entry.
-💪 Kekuatan 61% (Sedang) · Peluang TP1 duluan 43% (57 sampel backtest)
+Sinyal sedang (62%). Pantau zona SELL 3608.57–3613.21, jangan paksa entry.
+💪 Kekuatan 62% (Sedang) · Peluang TP1 duluan 43% (57 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ struktur lower high/lower low
 ✓ dolar & yield riil menguat
-✕ Penghambat: momentum beli (RSI H1 54)
-❌ Batal bila candle H1 close di atas 3623.69.
+✕ Penghambat: momentum beli (RSI H1 53)
+❌ Batal bila candle H1 close di atas 3623.65.
 ⚠️ Hindari entry ±45 menit di sekitar Core PCE Price Index m/m (20.30 WIB) dan Final GDP q/q (20.30 WIB).
 
-🎯 Utama: SELL 3608.56–3613.22
-💪 Kekuatan sinyal: 61% (Sedang) · peluang 43% | RR 1:1.49
-SL 3623.69 | TP1 3591.82 | TP2 3580.82 | s/d 00.07 WIB
+🎯 Utama: SELL 3608.57–3613.21
+💪 Kekuatan sinyal: 62% (Sedang) · peluang 43% | RR 1:1.49
+SL 3623.65 | TP1 3591.87 | TP2 3580.87 | s/d 00.47 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 3596.85–3601.51
-💪 Kekuatan sinyal: 32% (Lemah) · peluang 43% | RR 1:1.81
-SL 3586.38 | TP1 3622.32 | TP2 3630.32 | s/d 00.07 WIB
+🎯 Alternatif: BUY 3596.89–3601.53
+💪 Kekuatan sinyal: 32% (Lemah) · peluang 43% | RR 1:1.82
+SL 3586.45 | TP1 3622.37 | TP2 3630.37 | s/d 00.47 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (16.22): 3606.93
-+1 jam (17.07): 3606.70
-+4 jam (20.07): 3605.79
-+24 jam (16.07): 3601.66
++15 mnt (17.02): 3603.95
++1 jam (17.47): 3603.69
++4 jam (20.47): 3602.69
++24 jam (16.47): 3598.10
 
 🕒 Jadwal
-16.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 51%
-20.07–21.37 NO TRADE: Sekitar rilis Core PCE Price Index m/m (20.30 WIB)
-21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 44%
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 44%
-00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
-05.07–07.07 WAIT: Likuiditas rendah
-07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
-15.07–16.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 51%
+16.47–19.47 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 51%
+19.47–21.17 NO TRADE: Sekitar rilis Core PCE Price Index m/m (20.30 WIB)
+21.17–22.17 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 44%
+22.17–00.17 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 44%
+00.17–05.17 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
+05.17–07.17 WAIT: Likuiditas rendah
+07.17–15.17 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
+15.17–16.47 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 51%
 
-🧱 Level: R 3630.32 · R 3622.32 · R 3610.89 · S 3604.72 · P 3599.18 · S 3591.82 · S 3586.02 · S 3580.82 · S 3575.00 · S 3567.82
-❌ Invalidasi: Candle H1 close di atas 3623.69
+🧱 Level: R 3630.37 · R 3622.37 · R 3610.89 · R 3604.77 · P 3599.21 · S 3591.87 · S 3586.07 · S 3580.87 · S 3575.00 · S 3567.87
+❌ Invalidasi: Candle H1 close di atas 3623.65
 ⚠️ Rilis berdampak tinggi: Core PCE Price Index m/m 20.30 WIB, Final GDP q/q 20.30 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · XAUUSD · Bukan nasihat keuangan, selalu pakai SL.
