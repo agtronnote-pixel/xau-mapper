@@ -1,5 +1,5 @@
-📊 MAPPING XAUUSD — Rab, 23 Des 2026, 09.07 WIB
-Harga: 3599.72 | Bias: SIDEWAYS (42%)
+📊 MAPPING XAUUSD — Rab, 23 Des 2026, 09.08 WIB
+Harga: 3600.06 | Bias: SIDEWAYS (42%)
 
 ➡️ KEPUTUSAN: TUNGGU
 Sinyal sedang (53%). Pantau zona SELL 3601.61–3607.17, jangan paksa entry.
@@ -13,31 +13,31 @@ Sinyal sedang (53%). Pantau zona SELL 3601.61–3607.17, jangan paksa entry.
 
 🎯 Range: SELL 3601.61–3607.17
 💪 Kekuatan sinyal: 53% (Sedang) · peluang 51% | RR 1:1.22
-SL 3619.69 | TP1 3585.69 | TP2 3575.00 | s/d 17.07 WIB
+SL 3619.69 | TP1 3585.69 | TP2 3575.00 | s/d 17.08 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Range: BUY 3582.91–3588.47
 💪 Kekuatan sinyal: 38% (Lemah) · peluang 43% | RR 1:1.22
-SL 3570.39 | TP1 3604.39 | TP2 3612.39 | s/d 17.07 WIB
+SL 3570.39 | TP1 3604.39 | TP2 3612.39 | s/d 17.08 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (09.22): 3599.72
-+1 jam (10.07): 3599.58
-+4 jam (13.07): 3599.03
-+24 jam (09.07): 3596.51
++15 mnt (09.23): 3600.06
++1 jam (10.08): 3599.92
++4 jam (13.08): 3599.37
++24 jam (09.08): 3596.85
 
 🕒 Jadwal
-09.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
-15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 51%
-20.07–21.37 NO TRADE: Sekitar rilis Core PCE Price Index m/m (20.30 WIB)
-21.37–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 44%
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 44%
-00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
-05.07–07.07 WAIT: Likuiditas rendah
-07.07–09.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
+09.08–15.08 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
+15.08–20.08 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 51%
+20.08–21.38 NO TRADE: Sekitar rilis Core PCE Price Index m/m (20.30 WIB)
+21.38–22.08 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 44%
+22.08–00.08 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 44%
+00.08–05.08 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
+05.08–07.08 WAIT: Likuiditas rendah
+07.08–09.08 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
 
 🧱 Level: R 3629.99 · R 3621.99 · R 3612.39 · R 3604.39 · P 3598.96 · S 3585.69 · S 3575.00 · S 3567.49
 ❌ Invalidasi: Candle H1 close di atas 3619.69
