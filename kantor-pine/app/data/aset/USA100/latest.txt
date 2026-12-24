@@ -1,4 +1,4 @@
-📊 MAPPING USA100 — Kam, 24 Des 2026, 12.07 WIB
+📊 MAPPING USA100 — Kam, 24 Des 2026, 13.07 WIB
 Harga: 28188.00 | Bias: BULLISH (57%)
 
 ➡️ KEPUTUSAN: TUNGGU
@@ -11,31 +11,31 @@ Sinyal kuat (76%). Pantau zona BUY 28079.79–28120.21, jangan paksa entry.
 
 🎯 Utama: BUY 28079.79–28120.21
 💪 Kekuatan sinyal: 76% (Kuat) · peluang 49% | RR 1:1.41
-SL 27988.84 | TP1 28257.25 | TP2 28407.33 | s/d 20.07 WIB
+SL 27988.84 | TP1 28257.25 | TP2 28407.33 | s/d 21.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: SELL 28237.04–28277.46
 💪 Kekuatan sinyal: 27% (Lemah) · peluang 45% | RR 1:1.41
-SL 28368.41 | TP1 28100.00 | TP2 27996.17 | s/d 20.07 WIB
+SL 28368.41 | TP1 28100.00 | TP2 27996.17 | s/d 21.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (12.22): 28187.74
-+1 jam (13.07): 28189.59
-+4 jam (16.07): 28195.88
-+24 jam (12.07): 28194.47
++15 mnt (13.22): 28187.74
++1 jam (14.07): 28189.58
++4 jam (17.07): 28195.84
++24 jam (13.07): 28194.44
 
 🕒 Jadwal
-12.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
+13.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 54%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 54%
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
 05.07–06.07 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
 06.07–07.07 WAIT: Likuiditas rendah
-07.07–12.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
+07.07–13.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
 
 🧱 Level: R 28407.33 · R 28300.00 · R 28257.25 · R 28205.00 · S 28100.00 · S 28057.75 · P 27996.17 · S 27936.25 · S 27876.75 · S 27787.33 · S 27701.00 · S 27648.00 · S 27585.00
 ❌ Invalidasi: Candle H1 close di bawah 27988.84

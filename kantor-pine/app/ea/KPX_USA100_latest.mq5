@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//| KPX_USA100_202612241207.mq5                                      |
+//| KPX_USA100_202612241307.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 24 Des 2026, 12.07 WIB - USA100 28188.00                |
+//| Mapping: 24 Des 2026, 13.07 WIB - USA100 28188.00                |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping USA100 202612241207"
+#property description "Eksekusi otomatis mapping USA100 202612241307"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,7 +53,7 @@ double   P_EHI[]  = {28120.21, 28277.46};
 double   P_SL[]   = {27988.84, 28368.41};
 double   P_TP1[]  = {28257.25, 28100.00};
 double   P_TP2[]  = {28407.33, 27996.17};
-datetime P_EXP[]  = {D'2026.12.24 13:07:00', D'2026.12.24 13:07:00'};
+datetime P_EXP[]  = {D'2026.12.24 14:07:00', D'2026.12.24 14:07:00'};
 string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
 int      P_STR[]  = {76, 27};   // kekuatan sinyal %
 int      P_PEL[]  = {49, 45};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
@@ -62,8 +62,8 @@ double   REF_PRICE  = 28152.00;
 double   OFFSET_MAX = 281.88;
 datetime NT_START[] = {D'2026.12.24 22:07:00'};
 datetime NT_END[]   = {D'2026.12.24 23:07:00'};
-datetime MAP_START  = D'2026.12.24 05:07:00';
-datetime MAP_END    = D'2026.12.25 05:07:00';
+datetime MAP_START  = D'2026.12.24 06:07:00';
+datetime MAP_END    = D'2026.12.25 06:07:00';
 
 CTrade   trade;
 string   GVP;
