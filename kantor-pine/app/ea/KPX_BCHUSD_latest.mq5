@@ -1,30 +1,30 @@
 //+------------------------------------------------------------------+
-//| KPX_BCHUSD_202612241107.mq5                                      |
+//| KPX_BCHUSD_202612241207.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 24 Des 2026, 11.07 WIB - BCHUSD 183.50                  |
+//| Mapping: 24 Des 2026, 12.07 WIB - BCHUSD 182.30                  |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: BULLISH - Keyakinan 52%
-   Ringkasan: BCHUSD cenderung naik (3/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Utama di 182.02-182.64 (kekuatan sinyal 69% - Sedang).
-   Rencana 0: BUY 182.02-182.64 SL 180.63 TP1 184.10 TP2 185.10 - Kekuatan sinyal 69% (Sedang)
+/* Bias: SIDEWAYS - Keyakinan 42%
+   Ringkasan: BCHUSD bergerak dalam range (2/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Range di 181.11-181.69 (kekuatan sinyal 56% - Sedang).
+   Rencana 0: BUY 181.11-181.69 SL 179.79 TP1 183.30 TP2 185.10 - Kekuatan sinyal 56% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: SELL 183.79-184.41 SL 185.80 TP1 182.33 TP2 181.40 - Kekuatan sinyal 29% (Lemah)
+   Rencana 1: SELL 183.01-183.59 SL 184.91 TP1 181.40 TP2 179.57 - Kekuatan sinyal 44% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di bawah 180.63
+   Invalidasi: Candle H1 close di bawah 179.79
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping BCHUSD 202612241107"
+#property description "Eksekusi otomatis mapping BCHUSD 202612241207"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
 input double InpRiskPercent   = 0.5;   // Risiko per transaksi (% balance), 0 = lot tetap
 input double InpFixedLot      = 0.01;  // Lot tetap (dipakai bila risiko = 0)
 input double InpMaxRiskMult   = 2.0;   // Tolak entry bila lot minimum berisiko > N x risiko yang diatur (modal terlalu kecil)
-input double InpMaxSpread     = 0.28;  // Spread maksimal (harga)
+input double InpMaxSpread     = 0.27;  // Spread maksimal (harga)
 input bool   InpOnePosition   = true;  // Hanya 1 posisi terbuka sekaligus
 input group "Entry"
 input bool   InpConfirmCandle = false; // Tunggu candle konfirmasi di zona (false = entry saat harga menyentuh zona, sama dengan backtest)
@@ -48,22 +48,22 @@ input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
 int      P_TYPE[] = {0, 1};   // 0=BUY 1=SELL
-double   P_ELO[]  = {182.02, 183.79};
-double   P_EHI[]  = {182.64, 184.41};
-double   P_SL[]   = {180.63, 185.80};
-double   P_TP1[]  = {184.10, 182.33};
-double   P_TP2[]  = {185.10, 181.40};
-datetime P_EXP[]  = {D'2026.12.24 12:07:00', D'2026.12.24 12:07:00'};
-string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
-int      P_STR[]  = {69, 29};   // kekuatan sinyal %
-int      P_PEL[]  = {43, 46};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.24 04:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 183.50;
-double   OFFSET_MAX = 1.83;
+double   P_ELO[]  = {181.11, 183.01};
+double   P_EHI[]  = {181.69, 183.59};
+double   P_SL[]   = {179.79, 184.91};
+double   P_TP1[]  = {183.30, 181.40};
+double   P_TP2[]  = {185.10, 179.57};
+datetime P_EXP[]  = {D'2026.12.24 13:07:00', D'2026.12.24 13:07:00'};
+string   P_NAME[] = {"BUY Range", "SELL Range"};
+int      P_STR[]  = {56, 44};   // kekuatan sinyal %
+int      P_PEL[]  = {40, 56};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
+datetime REF_TIME   = D'2026.12.24 05:07:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 182.30;
+double   OFFSET_MAX = 1.82;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.24 04:07:00';
-datetime MAP_END    = D'2026.12.25 04:07:00';
+datetime MAP_START  = D'2026.12.24 05:07:00';
+datetime MAP_END    = D'2026.12.25 05:07:00';
 
 CTrade   trade;
 string   GVP;
