@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping BCHUSD 202612241807", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (BCHUSD) dari mapping 2026-12-24T11:07:38.595Z (harga 183.50).
+indicator("KPX Mapping BCHUSD 202612241821", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (BCHUSD) dari mapping 2026-12-24T11:21:38.304Z (harga 183.30).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -29,13 +29,13 @@ if barstate.islast and not drawn
         drawLine(181.46, color.red, "SL BUY", true)
         drawLine(185.10, color.blue, "TP1 BUY", true)
         drawLine(185.87, color.blue, "TP2 BUY", true)
-        box.new(bar_index - 20, 184.36 + offset, bar_index + 40, 183.84 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Range 42%", text_color=color.red, text_size=size.small)
-        drawLine(185.54, color.red, "SL SELL", true)
-        drawLine(182.33, color.blue, "TP1 SELL", true)
-        drawLine(181.40, color.blue, "TP2 SELL", true)
+        box.new(bar_index - 20, 183.86 + offset, bar_index + 40, 183.34 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Range 41%", text_color=color.red, text_size=size.small)
+        drawLine(185.04, color.red, "SL SELL", true)
+        drawLine(182.00, color.blue, "TP1 SELL", true)
+        drawLine(179.57, color.blue, "TP2 SELL", true)
 
 inZone0 = close >= 182.64 + offset and close <= 183.16 + offset
 alertcondition(inZone0 and not inZone0[1], "KPX BUY Range: masuk zona", "BCHUSD masuk zona BUY {{close}} - EA entry")
-inZone1 = close >= 183.84 + offset and close <= 184.36 + offset
+inZone1 = close >= 183.34 + offset and close <= 183.86 + offset
 alertcondition(inZone1 and not inZone1[1], "KPX SELL Range: masuk zona", "BCHUSD masuk zona SELL {{close}} - EA entry")
 plot(na, "KPX")

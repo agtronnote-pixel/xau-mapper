@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//| KPX_Mapping_202612241807.mq5                                     |
+//| KPX_Mapping_202612241821.mq5                                     |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 24 Des 2026, 18.07 WIB - XAUUSD 3647.25                 |
+//| Mapping: 24 Des 2026, 18.21 WIB - XAUUSD 3647.08                 |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping XAUUSD 202612241807"
+#property description "Eksekusi otomatis mapping XAUUSD 202612241821"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {3629.70, 3652.52};
 double   P_SL[]   = {3613.33, 3663.85};
 double   P_TP1[]  = {3650.00, 3627.18};
 double   P_TP2[]  = {3675.00, 3611.78};
-datetime P_EXP[]  = {D'2026.12.24 19:07:00', D'2026.12.24 19:07:00'};
+datetime P_EXP[]  = {D'2026.12.24 19:21:00', D'2026.12.24 19:21:00'};
 string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
 int      P_STR[]  = {83, 22};   // kekuatan sinyal %
 int      P_PEL[]  = {49, 42};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.24 11:05:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 3646.85;
+datetime REF_TIME   = D'2026.12.24 11:15:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 3646.68;
 double   OFFSET_MAX = 30;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.24 11:07:00';
-datetime MAP_END    = D'2026.12.25 11:07:00';
+datetime MAP_START  = D'2026.12.24 11:21:00';
+datetime MAP_END    = D'2026.12.25 11:21:00';
 
 CTrade   trade;
 string   GVP;
