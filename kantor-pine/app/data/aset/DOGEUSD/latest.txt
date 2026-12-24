@@ -1,5 +1,5 @@
-📊 MAPPING DOGEUSD — Jum, 25 Des 2026, 06.07 WIB
-Harga: 0.050030 | Bias: SIDEWAYS (33%)
+📊 MAPPING DOGEUSD — Jum, 25 Des 2026, 06.26 WIB
+Harga: 0.050040 | Bias: SIDEWAYS (33%)
 
 ➡️ KEPUTUSAN: TUNGGU
 Sistem belum punya keunggulan teruji di DOGEUSD (uji backtest -0.18R per trade). Pakai sebagai peta level saja — zona BUY 0.049644–0.049862.
@@ -9,30 +9,30 @@ Sistem belum punya keunggulan teruji di DOGEUSD (uji backtest -0.18R per trade).
 
 🎯 Range: BUY 0.049644–0.049862
 💪 Kekuatan sinyal: 51% (Sedang) | RR 1:1.24
-SL 0.049152 | TP1 0.050500 | TP2 0.051300 | s/d 14.07 WIB
+SL 0.049152 | TP1 0.050500 | TP2 0.051300 | s/d 14.26 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Range: SELL 0.050391–0.050609
 💪 Kekuatan sinyal: 49% (Lemah) | RR 1:1.24
-SL 0.051101 | TP1 0.049753 | TP2 0.049080 | s/d 14.07 WIB
+SL 0.051101 | TP1 0.049753 | TP2 0.049080 | s/d 14.26 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.22): 0.050030
-+1 jam (07.07): 0.050031
-+4 jam (10.07): 0.050034
-+24 jam (06.07): 0.050048
++15 mnt (06.41): 0.050040
++1 jam (07.26): 0.050041
++4 jam (10.26): 0.050045
++24 jam (06.26): 0.050060
 
 🕒 Jadwal
-06.07–07.07 WAIT: Likuiditas rendah
-07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 36%
-15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
-20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
-00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 46%
+06.26–07.26 WAIT: Likuiditas rendah
+07.26–15.26 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 36%
+15.26–20.26 ENTRY: Sesi London: entry saat zona tersentuh
+20.26–22.26 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
+22.26–00.26 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
+00.26–05.26 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+05.26–06.26 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 46%
 
 🧱 Level: R 0.051560 · R 0.051300 · R 0.050650 · R 0.050500 · S 0.049950 · P 0.049753 · S 0.049500 · S 0.049080 · S 0.048160
 ❌ Invalidasi: Candle H1 close di bawah 0.049152
