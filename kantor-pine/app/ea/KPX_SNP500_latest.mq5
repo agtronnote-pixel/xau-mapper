@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//| KPX_SNP500_202612250207.mq5                                      |
+//| KPX_SNP500_202612250307.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 25 Des 2026, 02.07 WIB - SNP500 7468.25                 |
+//| Mapping: 25 Des 2026, 03.07 WIB - SNP500 7468.25                 |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping SNP500 202612250207"
+#property description "Eksekusi otomatis mapping SNP500 202612250307"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,7 +53,7 @@ double   P_EHI[]  = {7458.25, 7478.25};
 double   P_SL[]   = {7437.13, 7492.88};
 double   P_TP1[]  = {7475.00, 7455.00};
 double   P_TP2[]  = {7487.58, 7440.00};
-datetime P_EXP[]  = {D'2026.12.25 03:07:00', D'2026.12.25 03:07:00'};
+datetime P_EXP[]  = {D'2026.12.25 04:07:00', D'2026.12.25 04:07:00'};
 string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
 int      P_STR[]  = {77, 23};   // kekuatan sinyal %
 int      P_PEL[]  = {49, 39};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
@@ -62,8 +62,8 @@ double   REF_PRICE  = 7494.25;
 double   OFFSET_MAX = 74.68;
 datetime NT_START[] = {D'2026.12.24 22:07:00'};
 datetime NT_END[]   = {D'2026.12.24 23:07:00'};
-datetime MAP_START  = D'2026.12.24 19:07:00';
-datetime MAP_END    = D'2026.12.25 19:07:00';
+datetime MAP_START  = D'2026.12.24 20:07:00';
+datetime MAP_END    = D'2026.12.25 20:07:00';
 
 CTrade   trade;
 string   GVP;
