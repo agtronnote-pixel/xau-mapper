@@ -1,4 +1,4 @@
-📊 MAPPING SNP500 — Kam, 24 Des 2026, 17.07 WIB
+📊 MAPPING SNP500 — Kam, 24 Des 2026, 18.07 WIB
 Harga: 7455.25 | Bias: BULLISH (63%)
 
 ➡️ KEPUTUSAN: JANGAN TRADING
@@ -8,23 +8,23 @@ Data harga basi — tunggu sampai data kembali normal.
 ✓ trend H1 & harian naik
 
 📈 Proyeksi
-+15 mnt (17.22): 7455.32
-+1 jam (18.07): 7455.98
-+4 jam (21.07): 7457.29
-+24 jam (17.07): 7459.72
++15 mnt (18.22): 7455.32
++1 jam (19.07): 7455.98
++4 jam (22.07): 7457.29
++24 jam (18.07): 7459.71
 
 🕒 Jadwal
-17.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
+18.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 48%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 48%
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 39%
 05.07–06.07 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
 06.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 45%
-15.07–17.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
+15.07–18.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
 
 🧱 Level: R 7487.58 · R 7475.00 · R 7464.50 · S 7455.00 · S 7450.00 · S 7440.00 · S 7425.25 · P 7420.67 · S 7413.75 · S 7398.75 · S 7386.33 · S 7366.50 · S 7361.75 · S 7353.75
 ❌ Invalidasi: Tidak ada skenario aktif
-⚠️ Data harga basi (308 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
+⚠️ Data harga basi (368 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
 
 — Kantor Pine · SNP500 · Bukan nasihat keuangan, selalu pakai SL.
