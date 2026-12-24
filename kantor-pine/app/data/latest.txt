@@ -1,4 +1,4 @@
-📊 MAPPING XAUUSD — Kam, 24 Des 2026, 16.07 WIB
+📊 MAPPING XAUUSD — Kam, 24 Des 2026, 17.07 WIB
 Harga: 3642.34 | Bias: BULLISH (70%)
 
 ➡️ KEPUTUSAN: JANGAN TRADING
@@ -6,25 +6,24 @@ Data harga basi — tunggu sampai data kembali normal.
 ✓ struktur higher high/higher low
 ✓ momentum beli (RSI H1 65)
 ✓ trend belum jelas
-✕ Penghambat: berita cenderung negatif untuk emas
 
 📈 Proyeksi
-+15 mnt (16.22): 3642.26
-+1 jam (17.07): 3642.97
-+4 jam (20.07): 3645.43
-+24 jam (16.07): 3655.38
++15 mnt (17.22): 3642.26
++1 jam (18.07): 3642.97
++4 jam (21.07): 3645.44
++24 jam (17.07): 3655.44
 
 🕒 Jadwal
-16.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 52%
+17.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 52%
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 38%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 38%
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 50%
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 46%
-15.07–16.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 52%
+15.07–17.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 52%
 
 🧱 Level: R 3675.00 · R 3646.71 · S 3627.04 · S 3623.24 · S 3611.64 · P 3606.57 · S 3592.74 · S 3586.11 · S 3581.74 · S 3566.44
 ❌ Invalidasi: Tidak ada skenario aktif
-⚠️ Data harga basi (247 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
+⚠️ Data harga basi (307 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
 
 — Kantor Pine · XAUUSD · Bukan nasihat keuangan, selalu pakai SL.
