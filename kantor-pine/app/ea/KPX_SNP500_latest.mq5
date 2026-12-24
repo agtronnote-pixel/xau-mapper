@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//| KPX_SNP500_202612241007.mq5                                      |
+//| KPX_SNP500_202612241009.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 24 Des 2026, 10.07 WIB - SNP500 7455.25                 |
+//| Mapping: 24 Des 2026, 10.09 WIB - SNP500 7455.25                 |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
@@ -10,14 +10,14 @@
    Rencana 0: BUY 7446.17-7453.83 SL 7428.93 TP1 7475.00 TP2 7487.58 - Kekuatan sinyal 76% (Kuat)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: SELL 7460.67-7468.33 SL 7485.57 TP1 7432.90 TP2 7420.67 - Kekuatan sinyal 26% (Lemah)
+   Rencana 1: SELL 7460.67-7468.33 SL 7485.57 TP1 7432.90 TP2 7420.67 - Kekuatan sinyal 25% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
    Invalidasi: Candle H1 close di bawah 7428.93
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping SNP500 202612241007"
+#property description "Eksekusi otomatis mapping SNP500 202612241009"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {7453.83, 7468.33};
 double   P_SL[]   = {7428.93, 7485.57};
 double   P_TP1[]  = {7475.00, 7432.90};
 double   P_TP2[]  = {7487.58, 7420.67};
-datetime P_EXP[]  = {D'2026.12.24 11:07:00', D'2026.12.24 11:07:00'};
+datetime P_EXP[]  = {D'2026.12.24 11:09:00', D'2026.12.24 11:09:00'};
 string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
-int      P_STR[]  = {76, 26};   // kekuatan sinyal %
+int      P_STR[]  = {76, 25};   // kekuatan sinyal %
 int      P_PEL[]  = {48, 42};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.12.24 03:00:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 7450.00;
+double   REF_PRICE  = 7451.75;
 double   OFFSET_MAX = 74.55;
-datetime NT_START[] = {D'2026.12.24 22:07:00'};
-datetime NT_END[]   = {D'2026.12.24 23:07:00'};
-datetime MAP_START  = D'2026.12.24 03:07:00';
-datetime MAP_END    = D'2026.12.25 03:07:00';
+datetime NT_START[] = {D'2026.12.24 22:09:00'};
+datetime NT_END[]   = {D'2026.12.24 23:09:00'};
+datetime MAP_START  = D'2026.12.24 03:09:00';
+datetime MAP_END    = D'2026.12.25 03:09:00';
 
 CTrade   trade;
 string   GVP;

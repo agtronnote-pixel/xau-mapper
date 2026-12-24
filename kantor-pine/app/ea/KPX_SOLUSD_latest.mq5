@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//| KPX_SOLUSD_202612241007.mq5                                      |
+//| KPX_SOLUSD_202612241009.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 24 Des 2026, 10.07 WIB - SOLUSD 59.010                  |
+//| Mapping: 24 Des 2026, 10.09 WIB - SOLUSD 59.070                  |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping SOLUSD 202612241007"
+#property description "Eksekusi otomatis mapping SOLUSD 202612241009"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {58.741, 59.354};
 double   P_SL[]   = {57.956, 59.897};
 double   P_TP1[]  = {59.430, 58.190};
 double   P_TP2[]  = {59.890, 57.241};
-datetime P_EXP[]  = {D'2026.12.24 11:07:00', D'2026.12.24 11:07:00'};
+datetime P_EXP[]  = {D'2026.12.24 11:09:00', D'2026.12.24 11:09:00'};
 string   P_NAME[] = {"BUY Range", "SELL Range"};
 int      P_STR[]  = {54, 48};   // kekuatan sinyal %
 int      P_PEL[]  = {42, -1};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.24 03:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 59.090;
-double   OFFSET_MAX = 0.590;
+datetime REF_TIME   = D'2026.12.24 03:09:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 59.070;
+double   OFFSET_MAX = 0.591;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.24 03:07:00';
-datetime MAP_END    = D'2026.12.25 03:07:00';
+datetime MAP_START  = D'2026.12.24 03:09:00';
+datetime MAP_END    = D'2026.12.25 03:09:00';
 
 CTrade   trade;
 string   GVP;
