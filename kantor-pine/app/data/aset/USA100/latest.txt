@@ -1,44 +1,44 @@
-📊 MAPPING USA100 — Kam, 24 Des 2026, 10.09 WIB
-Harga: 28188.00 | Bias: BULLISH (58%)
+📊 MAPPING USA100 — Kam, 24 Des 2026, 11.07 WIB
+Harga: 28188.00 | Bias: BULLISH (57%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal kuat (76%). Pantau zona BUY 28078.34–28121.66, jangan paksa entry.
-💪 Kekuatan 76% (Kuat) · Peluang TP1 duluan 49% (155 sampel backtest)
+Sinyal kuat (75%). Pantau zona BUY 28078.47–28121.53, jangan paksa entry.
+💪 Kekuatan 75% (Kuat) · Peluang TP1 duluan 49% (155 sampel backtest)
 ✓ struktur higher high/higher low
-✓ momentum beli (RSI H1 63)
 ✓ trend H1 & harian naik
-❌ Batal bila candle H1 close di bawah 27980.88.
+✓ momentum beli (RSI H1 62)
+❌ Batal bila candle H1 close di bawah 27981.58.
 
-🎯 Utama: BUY 28078.34–28121.66
-💪 Kekuatan sinyal: 76% (Kuat) · peluang 49% | RR 1:1.32
-SL 27980.88 | TP1 28257.25 | TP2 28407.33 | s/d 18.09 WIB
+🎯 Utama: BUY 28078.47–28121.53
+💪 Kekuatan sinyal: 75% (Kuat) · peluang 49% | RR 1:1.33
+SL 27981.58 | TP1 28257.25 | TP2 28407.33 | s/d 19.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: SELL 28235.59–28278.91
-💪 Kekuatan sinyal: 25% (Lemah) · peluang 45% | RR 1:1.32
-SL 28376.37 | TP1 28100.00 | TP2 27996.17 | s/d 18.09 WIB
+🎯 Alternatif: SELL 28235.72–28278.78
+💪 Kekuatan sinyal: 27% (Lemah) · peluang 45% | RR 1:1.33
+SL 28375.67 | TP1 28100.00 | TP2 27996.17 | s/d 19.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (10.24): 28187.71
-+1 jam (11.09): 28189.80
-+4 jam (14.09): 28196.90
-+24 jam (10.09): 28195.31
++15 mnt (11.22): 28187.73
++1 jam (12.07): 28189.66
++4 jam (15.07): 28196.20
++24 jam (11.07): 28194.74
 
 🕒 Jadwal
-10.09–15.09 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
-15.09–20.09 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
-20.09–22.09 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 54%
-22.09–00.09 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 54%
-00.09–05.09 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
-05.09–06.09 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
-06.09–07.09 WAIT: Likuiditas rendah
-07.09–10.09 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
+11.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
+15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
+20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 54%
+22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 54%
+00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
+05.07–06.07 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
+06.07–07.07 WAIT: Likuiditas rendah
+07.07–11.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
 
-🧱 Level: R 28407.33 · R 28300.00 · R 28257.25 · R 28205.00 · S 28100.00 · P 27996.17 · S 27936.25 · S 27876.75 · S 27787.33 · S 27701.00 · S 27648.00 · S 27585.00
-❌ Invalidasi: Candle H1 close di bawah 27980.88
+🧱 Level: R 28407.33 · R 28300.00 · R 28257.25 · R 28205.00 · S 28100.00 · S 28057.75 · P 27996.17 · S 27936.25 · S 27876.75 · S 27787.33 · S 27701.00 · S 27648.00 · S 27585.00
+❌ Invalidasi: Candle H1 close di bawah 27981.58
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · USA100 · Bukan nasihat keuangan, selalu pakai SL.
