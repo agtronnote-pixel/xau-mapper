@@ -1,42 +1,42 @@
-📊 MAPPING LTCUSD — Jum, 25 Des 2026, 13.07 WIB
-Harga: 42.620 | Bias: SIDEWAYS (40%)
+📊 MAPPING LTCUSD — Jum, 25 Des 2026, 14.07 WIB
+Harga: 42.560 | Bias: SIDEWAYS (38%)
 
-➡️ KEPUTUSAN: BUY
-BUY di 42.404–42.556 saat harga menyentuh zona.
-💪 Kekuatan 55% (Sedang) · Peluang TP1 duluan 61% (23 sampel backtest)
-✓ momentum beli (RSI H1 55)
+➡️ KEPUTUSAN: TUNGGU
+Sinyal sedang (53%). Pantau zona BUY 42.405–42.555, jangan paksa entry.
+💪 Kekuatan 53% (Sedang) · Peluang TP1 duluan 61% (23 sampel backtest)
+✓ momentum beli (RSI H1 54)
 ✓ berita cenderung positif untuk emas
 ✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di bawah 42.06.
+❌ Batal bila candle H1 close di bawah 42.066.
 
-🎯 Range: BUY 42.404–42.556
-💪 Kekuatan sinyal: 55% (Sedang) · peluang 61% | RR 1:1.42
-SL 42.060 | TP1 43.077 | TP2 43.740 | s/d 21.07 WIB
+🎯 Range: BUY 42.405–42.555
+💪 Kekuatan sinyal: 53% (Sedang) · peluang 61% | RR 1:1.44
+SL 42.066 | TP1 43.077 | TP2 43.722 | s/d 22.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: SELL 42.694–42.846
-💪 Kekuatan sinyal: 45% (Lemah) · peluang 40% | RR 1:1.04
-SL 43.190 | TP1 42.333 | TP2 41.897 | s/d 21.07 WIB
+🎯 Range: SELL 42.695–42.845
+💪 Kekuatan sinyal: 47% (Lemah) · peluang 40% | RR 1:1.06
+SL 43.184 | TP1 42.333 | TP2 41.897 | s/d 22.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (13.22): 42.621
-+1 jam (14.07): 42.623
-+4 jam (17.07): 42.632
-+24 jam (13.07): 42.697
++15 mnt (14.22): 42.560
++1 jam (15.07): 42.562
++4 jam (18.07): 42.566
++24 jam (14.07): 42.599
 
 🕒 Jadwal
-13.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
+14.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 48%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 46%
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 51%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 51%
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 48%
-05.07–13.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 49%
+05.07–14.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 49%
 
 🧱 Level: R 43.077 · R 42.770 · S 42.480 · P 42.333 · S 42.200 · S 41.897 · S 41.700 · S 41.590
-❌ Invalidasi: Candle H1 close di bawah 42.06
+❌ Invalidasi: Candle H1 close di bawah 42.066
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · LTCUSD · Bukan nasihat keuangan, selalu pakai SL.
