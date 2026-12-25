@@ -1,4 +1,4 @@
-📊 MAPPING USA100 — Jum, 25 Des 2026, 18.08 WIB
+📊 MAPPING USA100 — Jum, 25 Des 2026, 19.07 WIB
 Harga: 28275.50 | Bias: BULLISH (56%)
 
 ➡️ KEPUTUSAN: JANGAN TRADING
@@ -9,20 +9,20 @@ Data harga basi — tunggu sampai data kembali normal.
 ✕ Penghambat: dolar & yield riil menguat
 
 📈 Proyeksi
-+15 mnt (18.23): 28275.32
-+1 jam (19.08): 28276.81
-+4 jam (22.08): 28282.46
-+24 jam (18.08): 28282.04
++15 mnt (19.22): 28275.32
++1 jam (20.07): 28276.82
++4 jam (23.07): 28282.51
++24 jam (19.07): 28282.08
 
 🕒 Jadwal
-18.08–20.08 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
-20.08–22.08 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 55%
-22.08–00.08 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 55%
-00.08–05.08 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
-05.08–18.08 NO TRADE: Pasar tutup
+19.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
+20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 55%
+22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 55%
+00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
+05.07–19.07 NO TRADE: Pasar tutup
 
 🧱 Level: R 28407.33 · S 28275.50 · S 28205.00 · S 28057.75 · P 27996.17 · S 27936.25 · S 27875.25 · S 27787.33 · S 27701.00 · S 27648.00 · S 27585.00
 ❌ Invalidasi: Tidak ada skenario aktif
-⚠️ Data harga basi (968 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
+⚠️ Data harga basi (1028 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
 
 — Kantor Pine · USA100 · Bukan nasihat keuangan, selalu pakai SL.
