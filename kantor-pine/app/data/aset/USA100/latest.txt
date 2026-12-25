@@ -1,4 +1,4 @@
-📊 MAPPING USA100 — Sab, 26 Des 2026, 02.43 WIB
+📊 MAPPING USA100 — Sab, 26 Des 2026, 03.07 WIB
 Harga: 28275.50 | Bias: BULLISH (56%)
 
 ➡️ KEPUTUSAN: JANGAN TRADING
@@ -9,17 +9,17 @@ Data harga basi — tunggu sampai data kembali normal.
 ✕ Penghambat: dolar & yield riil menguat
 
 📈 Proyeksi
-+15 mnt (02.58): 28275.32
-+1 jam (03.43): 28277.04
-+4 jam (06.43): 28283.83
-+24 jam (02.43): 28287.65
++15 mnt (03.22): 28275.33
++1 jam (04.07): 28277.03
++4 jam (07.07): 28283.80
++24 jam (03.07): 28287.60
 
 🕒 Jadwal
-02.43–05.13 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
-05.13–02.43 NO TRADE: Pasar tutup
+03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
+05.07–03.07 NO TRADE: Pasar tutup
 
 🧱 Level: R 28407.33 · S 28275.50 · S 28205.00 · S 28057.75 · P 27996.17 · S 27936.25 · S 27875.25 · S 27787.33 · S 27701.00 · S 27648.00 · S 27585.00
 ❌ Invalidasi: Tidak ada skenario aktif
-⚠️ Data harga basi (1484 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
+⚠️ Data harga basi (1508 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
 
 — Kantor Pine · USA100 · Bukan nasihat keuangan, selalu pakai SL.
