@@ -1,41 +1,41 @@
-📊 MAPPING BCHUSD — Jum, 25 Des 2026, 22.07 WIB
-Harga: 185.60 | Bias: SIDEWAYS (42%)
+📊 MAPPING BCHUSD — Jum, 25 Des 2026, 23.07 WIB
+Harga: 185.20 | Bias: SIDEWAYS (41%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (53%). Pantau zona BUY 184.64–185.36, jangan paksa entry.
-💪 Kekuatan 53% (Sedang) · Peluang TP1 duluan 43% (91 sampel backtest)
+Sinyal sedang (52%). Pantau zona BUY 184.06–184.8, jangan paksa entry.
+💪 Kekuatan 52% (Sedang) · Peluang TP1 duluan 43% (91 sampel backtest)
 ✓ trend belum jelas
 ✓ struktur higher high/higher low
 ✓ berita cenderung positif untuk emas
-✕ Penghambat: momentum jual (RSI H1 51)
+✕ Penghambat: momentum jual (RSI H1 47)
 ✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di bawah 183.01.
+❌ Batal bila candle H1 close di bawah 182.38.
 
-🎯 Range: BUY 184.64–185.36
-💪 Kekuatan sinyal: 53% (Sedang) · peluang 43% | RR 1:1.21
-SL 183.01 | TP1 187.40 | TP2 191.80 | s/d 06.07 WIB
+🎯 Range: BUY 184.06–184.80
+💪 Kekuatan sinyal: 52% (Sedang) · peluang 43% | RR 1:1.45
+SL 182.38 | TP1 187.40 | TP2 191.80 | s/d 07.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: SELL 185.64–186.36
-💪 Kekuatan sinyal: 47% (Lemah) · peluang 53% | RR 1:1.21
-SL 187.99 | TP1 183.60 | TP2 181.10 | s/d 06.07 WIB
+🎯 Range: SELL 185.63–186.37
+💪 Kekuatan sinyal: 49% (Lemah) · peluang 53% | RR 1:1.17
+SL 188.05 | TP1 183.60 | TP2 181.10 | s/d 07.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (22.22): 185.60
-+1 jam (23.07): 185.60
-+4 jam (02.07): 185.61
-+24 jam (22.07): 185.68
++15 mnt (23.22): 185.20
++1 jam (00.07): 185.20
++4 jam (03.07): 185.21
++24 jam (23.07): 185.24
 
 🕒 Jadwal
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 51%
+23.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 51%
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 48%
-05.07–22.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 44%
+05.07–23.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 44%
 
 🧱 Level: R 191.80 · R 187.40 · R 186.00 · S 185.00 · P 184.43 · S 183.60 · S 182.90 · S 181.10
-❌ Invalidasi: Candle H1 close di bawah 183.01
+❌ Invalidasi: Candle H1 close di bawah 182.38
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · BCHUSD · Bukan nasihat keuangan, selalu pakai SL.
