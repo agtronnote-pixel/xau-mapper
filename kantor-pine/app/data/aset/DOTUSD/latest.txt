@@ -1,40 +1,40 @@
-📊 MAPPING DOTUSD — Jum, 25 Des 2026, 23.07 WIB
-Harga: 0.56100 | Bias: SIDEWAYS (42%)
+📊 MAPPING DOTUSD — Sab, 26 Des 2026, 00.07 WIB
+Harga: 0.56400 | Bias: SIDEWAYS (44%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (50%). Pantau zona SELL 0.56361–0.56639, jangan paksa entry.
-💪 Kekuatan 50% (Sedang)
-✓ momentum jual (RSI H1 44)
-✓ dolar & yield riil menguat
-✕ Penghambat: struktur higher high/higher low
-✕ Penghambat: trend belum jelas
-❌ Batal bila candle H1 close di atas 0.57263.
+Sinyal sedang (52%). Pantau zona BUY 0.56028–0.56306, jangan paksa entry.
+💪 Kekuatan 52% (Sedang)
+✓ trend belum jelas
+✓ struktur higher high/higher low
+✓ berita cenderung positif untuk emas
+✕ Penghambat: momentum jual (RSI H1 48)
+✕ Penghambat: dolar & yield riil menguat
+❌ Batal bila candle H1 close di bawah 0.55404.
 
-🎯 Range: SELL 0.56361–0.56639
-💪 Kekuatan sinyal: 50% (Sedang) | RR 1:1.05
-SL 0.57263 | TP1 0.55700 | TP2 0.54600 | s/d 07.07 WIB
+🎯 Range: BUY 0.56028–0.56306
+💪 Kekuatan sinyal: 52% (Sedang) | RR 1:1.09
+SL 0.55404 | TP1 0.57000 | TP2 0.57900 | s/d 08.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: BUY 0.55561–0.55839
-💪 Kekuatan sinyal: 49% (Lemah) | RR 1:1.05
-SL 0.54937 | TP1 0.56500 | TP2 0.57900 | s/d 07.07 WIB
+🎯 Range: SELL 0.56861–0.57139
+💪 Kekuatan sinyal: 48% (Lemah) | RR 1:1.09
+SL 0.57763 | TP1 0.56167 | TP2 0.55700 | s/d 08.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (23.22): 0.56100
-+1 jam (00.07): 0.56100
-+4 jam (03.07): 0.56099
-+24 jam (23.07): 0.56096
++15 mnt (00.22): 0.56400
++1 jam (01.07): 0.56402
++4 jam (04.07): 0.56411
++24 jam (00.07): 0.56446
 
 🕒 Jadwal
-23.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.07–23.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 53%
+05.07–00.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 53%
 
-🧱 Level: R 0.58400 · R 0.57900 · R 0.56500 · P 0.56167 · S 0.55700 · S 0.55500 · S 0.54600
-❌ Invalidasi: Candle H1 close di atas 0.57263
+🧱 Level: R 0.58400 · R 0.57900 · R 0.57000 · R 0.56500 · P 0.56167 · S 0.55900 · S 0.55700 · S 0.54600
+❌ Invalidasi: Candle H1 close di bawah 0.55404
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · DOTUSD · Bukan nasihat keuangan, selalu pakai SL.
