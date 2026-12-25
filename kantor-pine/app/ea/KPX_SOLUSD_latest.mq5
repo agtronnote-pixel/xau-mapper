@@ -1,23 +1,23 @@
 //+------------------------------------------------------------------+
-//| KPX_SOLUSD_202612250626.mq5                                      |
+//| KPX_SOLUSD_202612250707.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 25 Des 2026, 06.26 WIB - SOLUSD 61.070                  |
+//| Mapping: 25 Des 2026, 07.07 WIB - SOLUSD 61.120                  |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: BULLISH - Keyakinan 49%
-   Ringkasan: SOLUSD cenderung naik (2/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Utama di 60.379-60.661 (kekuatan sinyal 64% - Sedang).
-   Rencana 0: BUY 60.379-60.661 SL 59.745 TP1 61.500 TP2 62.250 - Kekuatan sinyal 64% (Sedang)
+/* Bias: SIDEWAYS - Keyakinan 46%
+   Ringkasan: SOLUSD bergerak dalam range (2/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Range di 60.653-60.933 (kekuatan sinyal 56% - Sedang).
+   Rencana 0: BUY 60.653-60.933 SL 60.023 TP1 62.250 TP2 62.777 - Kekuatan sinyal 56% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: SELL 61.359-61.641 SL 62.275 TP1 60.520 TP2 59.890 - Kekuatan sinyal 37% (Lemah)
+   Rencana 1: SELL 61.270-61.550 SL 62.180 TP1 60.500 TP2 59.890 - Kekuatan sinyal 47% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di bawah 59.745
+   Invalidasi: Candle H1 close di bawah 60.023
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping SOLUSD 202612250626"
+#property description "Eksekusi otomatis mapping SOLUSD 202612250707"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -48,22 +48,22 @@ input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
 int      P_TYPE[] = {0, 1};   // 0=BUY 1=SELL
-double   P_ELO[]  = {60.379, 61.359};
-double   P_EHI[]  = {60.661, 61.641};
-double   P_SL[]   = {59.745, 62.275};
-double   P_TP1[]  = {61.500, 60.520};
-double   P_TP2[]  = {62.250, 59.890};
-datetime P_EXP[]  = {D'2026.12.25 07:26:00', D'2026.12.25 07:26:00'};
-string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
-int      P_STR[]  = {64, 37};   // kekuatan sinyal %
-int      P_PEL[]  = {48, 42};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.24 23:26:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 61.020;
+double   P_ELO[]  = {60.653, 61.270};
+double   P_EHI[]  = {60.933, 61.550};
+double   P_SL[]   = {60.023, 62.180};
+double   P_TP1[]  = {62.250, 60.500};
+double   P_TP2[]  = {62.777, 59.890};
+datetime P_EXP[]  = {D'2026.12.25 08:07:00', D'2026.12.25 08:07:00'};
+string   P_NAME[] = {"BUY Range", "SELL Range"};
+int      P_STR[]  = {56, 47};   // kekuatan sinyal %
+int      P_PEL[]  = {40, -1};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
+datetime REF_TIME   = D'2026.12.25 00:07:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 61.180;
 double   OFFSET_MAX = 0.611;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.24 23:26:00';
-datetime MAP_END    = D'2026.12.25 23:26:00';
+datetime MAP_START  = D'2026.12.25 00:07:00';
+datetime MAP_END    = D'2026.12.26 00:07:00';
 
 CTrade   trade;
 string   GVP;
