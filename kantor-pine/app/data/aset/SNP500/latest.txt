@@ -1,5 +1,5 @@
-📊 MAPPING SNP500 — Sab, 26 Des 2026, 01.07 WIB
-Harga: 7468.25 | Bias: BULLISH (63%)
+📊 MAPPING SNP500 — Sab, 26 Des 2026, 02.07 WIB
+Harga: 7468.00 | Bias: BULLISH (63%)
 
 ➡️ KEPUTUSAN: JANGAN TRADING
 Data harga basi — tunggu sampai data kembali normal.
@@ -10,17 +10,17 @@ Data harga basi — tunggu sampai data kembali normal.
 ✕ Penghambat: RSI H1 72 jenuh beli — rawan koreksi
 
 📈 Proyeksi
-+15 mnt (01.22): 7468.32
-+1 jam (02.07): 7468.85
-+4 jam (05.07): 7470.11
-+24 jam (01.07): 7472.97
++15 mnt (02.22): 7468.07
++1 jam (03.07): 7468.60
++4 jam (06.07): 7469.84
++24 jam (02.07): 7472.67
 
 🕒 Jadwal
-01.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 37%
-05.07–01.07 NO TRADE: Pasar tutup
+02.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 37%
+05.07–02.07 NO TRADE: Pasar tutup
 
-🧱 Level: R 7500.00 · R 7487.58 · R 7475.00 · S 7468.25 · S 7455.00 · S 7450.00 · S 7440.00 · S 7425.25 · P 7420.67 · S 7413.75 · S 7398.75 · S 7386.33 · S 7366.50 · S 7361.75 · S 7353.75
+🧱 Level: R 7500.00 · R 7487.58 · R 7475.00 · S 7468.00 · S 7455.00 · S 7450.00 · S 7440.00 · S 7425.25 · P 7420.67 · S 7413.75 · S 7398.75 · S 7386.33 · S 7366.50 · S 7361.75 · S 7353.75
 ❌ Invalidasi: Tidak ada skenario aktif
-⚠️ Data harga basi (1388 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
+⚠️ Data harga basi (1448 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
 
 — Kantor Pine · SNP500 · Bukan nasihat keuangan, selalu pakai SL.
