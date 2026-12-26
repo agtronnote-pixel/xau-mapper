@@ -1,37 +1,37 @@
-📊 MAPPING DOTUSD — Sab, 26 Des 2026, 19.50 WIB
-Harga: 0.54000 | Bias: BEARISH (66%)
+📊 MAPPING DOTUSD — Sab, 26 Des 2026, 20.07 WIB
+Harga: 0.54000 | Bias: BEARISH (73%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 0.5407–0.5433 saat harga menyentuh zona.
-💪 Kekuatan 83% (Kuat) · Peluang TP1 duluan 61% (23 sampel backtest)
+SELL di 0.54077–0.54323 saat harga menyentuh zona.
+💪 Kekuatan 88% (Kuat) · Peluang TP1 duluan 61% (23 sampel backtest)
 ✓ trend H1 & harian turun
-✓ momentum jual (RSI H1 35)
-✓ dolar & yield riil menguat
-❌ Batal bila candle H1 close di atas 0.54915.
+✓ momentum jual (RSI H1 34)
+✓ struktur lower high/lower low
+❌ Batal bila candle H1 close di atas 0.54876.
 
-🎯 Utama: SELL 0.54070–0.54330
-💪 Kekuatan sinyal: 83% (Kuat) · peluang 61% | RR 1:1.4
-SL 0.54915 | TP1 0.53200 | TP2 0.52055 | s/d 03.50 WIB
+🎯 Utama: SELL 0.54077–0.54323
+💪 Kekuatan sinyal: 88% (Kuat) · peluang 61% | RR 1:1.04
+SL 0.54876 | TP1 0.53500 | TP2 0.52172 | s/d 04.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 0.53370–0.53630
-💪 Kekuatan sinyal: 19% (Lemah) · peluang 30% | RR 1:1.4
-SL 0.52785 | TP1 0.54500 | TP2 0.55200 | s/d 03.50 WIB
+🎯 Alternatif: BUY 0.53377–0.53623
+💪 Kekuatan sinyal: 11% (Lemah) · peluang 30% | RR 1:1.04
+SL 0.52824 | TP1 0.54200 | TP2 0.54800 | s/d 04.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (20.05): 0.54003
-+1 jam (20.50): 0.53978
-+4 jam (23.50): 0.53903
-+24 jam (19.50): 0.53580
++15 mnt (20.22): 0.54003
++1 jam (21.07): 0.53977
++4 jam (00.07): 0.53898
++24 jam (20.07): 0.53557
 
 🕒 Jadwal
-19.50–19.50 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 54%
+20.07–20.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 54%
 
 🧱 Level: R 0.58400 · R 0.58000 · P 0.56600 · R 0.56300 · R 0.55700 · R 0.55200 · R 0.54800 · R 0.54500 · R 0.54200 · S 0.54000 · S 0.53500 · S 0.53200
-❌ Invalidasi: Candle H1 close di atas 0.54915
+❌ Invalidasi: Candle H1 close di atas 0.54876
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · DOTUSD · Bukan nasihat keuangan, selalu pakai SL.
