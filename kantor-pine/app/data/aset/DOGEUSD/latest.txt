@@ -1,34 +1,34 @@
-📊 MAPPING DOGEUSD — Sab, 26 Des 2026, 12.07 WIB
-Harga: 0.049240 | Bias: BEARISH (68%)
+📊 MAPPING DOGEUSD — Sab, 26 Des 2026, 12.39 WIB
+Harga: 0.049240 | Bias: BEARISH (69%)
 
 ➡️ KEPUTUSAN: TUNGGU
 Sistem belum punya keunggulan teruji di DOGEUSD (uji backtest -0.21R per trade). Pakai sebagai peta level saja — zona SELL 0.049505–0.049695.
-💪 Kekuatan 87% (Kuat)
+💪 Kekuatan 88% (Kuat)
 ✓ trend H1 & harian turun
-✓ momentum jual (RSI H1 37)
+✓ momentum jual (RSI H1 36)
 ✓ struktur range
 ❌ Batal bila candle H1 close di atas 0.050121.
 
 🎯 Utama: SELL 0.049505–0.049695
-💪 Kekuatan sinyal: 87% (Kuat) | RR 1:1.5
-SL 0.050121 | TP1 0.048819 | TP2 0.048037 | s/d 20.07 WIB
+💪 Kekuatan sinyal: 88% (Kuat) | RR 1:1.5
+SL 0.050121 | TP1 0.048819 | TP2 0.048037 | s/d 20.39 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: BUY 0.048985–0.049175
 💪 Kekuatan sinyal: 15% (Lemah) · peluang 36% | RR 1:1.44
-SL 0.048559 | TP1 0.049830 | TP2 0.050443 | s/d 20.07 WIB
+SL 0.048559 | TP1 0.049830 | TP2 0.050443 | s/d 20.39 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (12.22): 0.049242
-+1 jam (13.07): 0.049226
-+4 jam (16.07): 0.049174
-+24 jam (12.07): 0.048945
++15 mnt (12.54): 0.049243
++1 jam (13.39): 0.049226
++4 jam (16.39): 0.049172
++24 jam (12.39): 0.048937
 
 🕒 Jadwal
-12.07–12.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 42%
+12.39–12.39 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 42%
 
 🧱 Level: R 0.051380 · R 0.050630 · P 0.050443 · R 0.049830 · R 0.049600 · R 0.049250 · S 0.049080
 ❌ Invalidasi: Candle H1 close di atas 0.050121
