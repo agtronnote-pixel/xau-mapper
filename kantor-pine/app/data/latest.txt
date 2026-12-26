@@ -2,8 +2,8 @@
 Harga: 3636.99 | Bias: SIDEWAYS (34%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Pasar buka Senin, 28 Des, 06.00 WIB. Sinyal sedang (50%). Pantau zona SELL 3637.14–3637.58, jangan paksa entry.
-💪 Kekuatan 50% (Sedang) · Peluang TP1 duluan 51% (68 sampel backtest)
+Pasar buka Senin, 28 Des, 06.00 WIB. Sinyal lemah (47%). Pantau zona SELL 3637.14–3637.58, jangan paksa entry.
+💪 Kekuatan 47% (Lemah) · Peluang TP1 duluan 45% (50 sampel backtest)
 ✓ dolar & yield riil menguat
 ✓ berita cenderung negatif untuk emas
 ❌ Batal bila candle H1 close di atas 3638.56.
@@ -14,13 +14,13 @@ Pasar buka Senin, 28 Des, 06.00 WIB. Sinyal sedang (50%). Pantau zona SELL 3637.
 • Gap turun — Harga buka di bawah 3636.44: Jangan kejar. Bila harga kembali naik di atas 3636.44 di sesi Asia → peluang BUY menutup gap ke 3636.99. Bila bertahan di bawah → tunggu pullback ke harga pembukaan untuk SELL.
 
 🎯 Range: SELL 3637.14–3637.58
-💪 Kekuatan sinyal: 50% (Sedang) · peluang 51% | RR 1:1.5
+💪 Kekuatan sinyal: 47% (Lemah) · peluang 45% | RR 1:1.5
 SL 3638.56 | TP1 3635.56 | TP2 3625.00 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Range: BUY 3636.40–3636.84
-💪 Kekuatan sinyal: 42% (Lemah) · peluang 45% | RR 1:1.23
+💪 Kekuatan sinyal: 45% (Lemah) · peluang 45% | RR 1:1.23
 SL 3635.42 | TP1 3638.10 | TP2 3650.00 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.

@@ -7,10 +7,10 @@
 //+------------------------------------------------------------------+
 /* Bias: SIDEWAYS - Keyakinan 34%
    Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 28 Des, 06.00 WIB dari harga penutupan 3636.99. XAUUSD bergerak dalam range (1/4 analis searah). Volatilitas menyempit - siaga breakout. Rencana terkuat: 
-   Rencana 0: SELL 3637.14-3637.58 SL 3638.56 TP1 3635.56 TP2 3625.00 - Kekuatan sinyal 50% (Sedang)
+   Rencana 0: SELL 3637.14-3637.58 SL 3638.56 TP1 3635.56 TP2 3625.00 - Kekuatan sinyal 47% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: BUY 3636.40-3636.84 SL 3635.42 TP1 3638.10 TP2 3650.00 - Kekuatan sinyal 42% (Lemah)
+   Rencana 1: BUY 3636.40-3636.84 SL 3635.42 TP1 3638.10 TP2 3650.00 - Kekuatan sinyal 45% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
    Invalidasi: Candle H1 close di atas 3638.56
@@ -55,8 +55,8 @@ double   P_TP1[]  = {3635.56, 3638.10};
 double   P_TP2[]  = {3625.00, 3650.00};
 datetime P_EXP[]  = {D'2026.12.28 07:00:00', D'2026.12.28 07:00:00'};
 string   P_NAME[] = {"SELL Range", "BUY Range"};
-int      P_STR[]  = {50, 42};   // kekuatan sinyal %
-int      P_PEL[]  = {51, 45};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
+int      P_STR[]  = {47, 45};   // kekuatan sinyal %
+int      P_PEL[]  = {45, 45};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.12.25 21:55:00';   // waktu harga acuan mapping (GMT)
 double   REF_PRICE  = 3636.99;
 double   OFFSET_MAX = 30;
