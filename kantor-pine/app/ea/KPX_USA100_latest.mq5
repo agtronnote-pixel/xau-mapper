@@ -5,7 +5,7 @@
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: BULLISH - Keyakinan 48%
+/* Bias: BULLISH - Keyakinan 47%
    Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 28 Des, 06.00 WIB dari harga penutupan 28275.5. USA100 cenderung naik (3/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Utama di 28183.79-2822
    Rencana 0: BUY 28183.79-28226.21 SL 28088.36 TP1 28407.33 TP2 28554.92 - Kekuatan sinyal 64% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
@@ -56,7 +56,7 @@ double   P_TP2[]  = {28554.92, 28057.75};
 datetime P_EXP[]  = {D'2026.12.28 07:00:00', D'2026.12.28 07:00:00'};
 string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
 int      P_STR[]  = {64, 30};   // kekuatan sinyal %
-int      P_PEL[]  = {44, 44};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
+int      P_PEL[]  = {44, 45};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.12.24 19:00:00';   // waktu harga acuan mapping (GMT)
 double   REF_PRICE  = 28272.50;
 double   OFFSET_MAX = 282.75;
