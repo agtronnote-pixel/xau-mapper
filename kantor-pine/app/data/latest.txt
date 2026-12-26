@@ -1,38 +1,38 @@
 📊 MAPPING XAUUSD — Sen, 28 Des 2026, 06.00 WIB
-Harga: 3636.99 | Bias: BULLISH (51%)
+Harga: 3636.99 | Bias: BULLISH (50%)
 
 ➡️ KEPUTUSAN: BUY
-Pasar buka Senin, 28 Des, 06.00 WIB. BUY di 3625.07–3629.97 saat harga menyentuh zona.
+Pasar buka Senin, 28 Des, 06.00 WIB. BUY di 3624.99–3629.75 saat harga menyentuh zona.
 💪 Kekuatan 62% (Sedang) · Peluang TP1 duluan 50% (52 sampel backtest)
 ✓ struktur higher high/higher low
 ✓ trend H1 & harian naik
-✓ momentum beli (RSI H1 60)
+✓ momentum beli (RSI H1 58)
 ✕ Penghambat: dolar & yield riil menguat
 ✕ Penghambat: berita cenderung negatif untuk emas
-❌ Batal bila candle H1 close di bawah 3614.07.
+❌ Batal bila candle H1 close di bawah 3614.29.
 
 🔔 Gap pembukaan (tutup 3636.99)
-• Gap naik — Harga buka di atas 3643.1: Jangan kejar. Bila harga kembali turun di bawah 3643.1 di sesi Asia → peluang SELL menutup gap ke 3636.99. Bila bertahan di atas → tunggu pullback ke harga pembukaan untuk BUY.
-• Tanpa gap / gap kecil — Harga buka di 3630.88–3643.1: Ikuti rencana utama setelah 60 menit pertama.
-• Gap turun — Harga buka di bawah 3630.88: Jangan kejar. Bila harga kembali naik di atas 3630.88 di sesi Asia → peluang BUY menutup gap ke 3636.99. Bila bertahan di bawah → tunggu pullback ke harga pembukaan untuk SELL.
+• Gap naik — Harga buka di atas 3642.93: Jangan kejar. Bila harga kembali turun di bawah 3642.93 di sesi Asia → peluang SELL menutup gap ke 3636.99. Bila bertahan di atas → tunggu pullback ke harga pembukaan untuk BUY.
+• Tanpa gap / gap kecil — Harga buka di 3631.05–3642.93: Ikuti rencana utama setelah 60 menit pertama.
+• Gap turun — Harga buka di bawah 3631.05: Jangan kejar. Bila harga kembali naik di atas 3631.05 di sesi Asia → peluang BUY menutup gap ke 3636.99. Bila bertahan di bawah → tunggu pullback ke harga pembukaan untuk SELL.
 
-🎯 Utama: BUY 3625.07–3629.97
-💪 Kekuatan sinyal: 62% (Sedang) · peluang 50% | RR 1:1.46
-SL 3614.07 | TP1 3647.19 | TP2 3667.87 | s/d 14.00 WIB
+🎯 Utama: BUY 3624.99–3629.75
+💪 Kekuatan sinyal: 62% (Sedang) · peluang 50% | RR 1:1.5
+SL 3614.29 | TP1 3647.04 | TP2 3666.61 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: SELL 3644.74–3649.64
-💪 Kekuatan sinyal: 30% (Lemah) · peluang 42% | RR 1:1.46
-SL 3660.64 | TP1 3627.52 | TP2 3612.12 | s/d 14.00 WIB
+🎯 Alternatif: SELL 3644.66–3649.42
+💪 Kekuatan sinyal: 31% (Lemah) · peluang 42% | RR 1:1.5
+SL 3660.12 | TP1 3627.37 | TP2 3611.97 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.15): 3636.93
-+1 jam (07.00): 3637.25
-+4 jam (10.00): 3638.27
-+24 jam (06.00): 3642.03
++15 mnt (06.15): 3636.94
++1 jam (07.00): 3637.23
++4 jam (10.00): 3638.15
++24 jam (06.00): 3641.56
 
 🕒 Jadwal
 06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
@@ -43,8 +43,8 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 00.00–05.00 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 49%
 05.00–06.00 WAIT: Likuiditas rendah
 
-🧱 Level: R 3647.19 · S 3627.52 · S 3612.12 · P 3607.05 · S 3600.00 · S 3593.22 · S 3586.59 · S 3582.22 · S 3566.92
-❌ Invalidasi: Candle H1 close di bawah 3614.07
+🧱 Level: R 3647.04 · S 3627.37 · S 3611.97 · P 3606.90 · S 3600.00 · S 3593.07 · S 3586.44 · S 3582.07 · S 3566.77
+❌ Invalidasi: Candle H1 close di bawah 3614.29
 ⚠️ Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Clara
 
 — Kantor Pine · XAUUSD · Bukan nasihat keuangan, selalu pakai SL.
