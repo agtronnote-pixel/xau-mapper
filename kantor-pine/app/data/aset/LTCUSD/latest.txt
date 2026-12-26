@@ -1,5 +1,5 @@
-📊 MAPPING LTCUSD — Sab, 26 Des 2026, 08.07 WIB
-Harga: 42.160 | Bias: BEARISH (57%)
+📊 MAPPING LTCUSD — Sab, 26 Des 2026, 09.07 WIB
+Harga: 42.130 | Bias: BEARISH (56%)
 
 ➡️ KEPUTUSAN: SELL
 SELL di 42.404–42.556 saat harga menyentuh zona.
@@ -8,31 +8,31 @@ SELL di 42.404–42.556 saat harga menyentuh zona.
 ✓ struktur lower high/lower low
 ✓ dolar & yield riil menguat
 ✕ Penghambat: momentum beli (RSI H1 49)
-❌ Batal bila candle H1 close di atas 42.898.
+❌ Batal bila candle H1 close di atas 42.897.
 
 🎯 Utama: SELL 42.404–42.556
 💪 Kekuatan sinyal: 71% (Kuat) · peluang 63% | RR 1:1.15
-SL 42.898 | TP1 42.000 | TP2 41.750 | s/d 16.07 WIB
+SL 42.897 | TP1 42.000 | TP2 41.750 | s/d 17.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: BUY 41.924–42.076
 💪 Kekuatan sinyal: 29% (Lemah) · peluang 44% | RR 1:1.15
-SL 41.582 | TP1 42.480 | TP2 42.710 | s/d 16.07 WIB
+SL 41.583 | TP1 42.480 | TP2 42.710 | s/d 17.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (08.22): 42.158
-+1 jam (09.07): 42.151
-+4 jam (12.07): 42.126
-+24 jam (08.07): 41.920
++15 mnt (09.22): 42.128
++1 jam (10.07): 42.121
++4 jam (13.07): 42.096
++24 jam (09.07): 41.893
 
 🕒 Jadwal
-08.07–08.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 47%
+09.07–09.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 47%
 
 🧱 Level: R 42.910 · R 42.710 · R 42.480 · P 42.163 · S 42.000 · S 41.750 · S 41.370
-❌ Invalidasi: Candle H1 close di atas 42.898
+❌ Invalidasi: Candle H1 close di atas 42.897
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · LTCUSD · Bukan nasihat keuangan, selalu pakai SL.
