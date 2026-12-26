@@ -1,5 +1,5 @@
 📊 MAPPING GBPUSD — Sen, 28 Des 2026, 05.00 WIB
-Harga: 1.27845 | Bias: SIDEWAYS (38%)
+Harga: 1.27845 | Bias: SIDEWAYS (37%)
 
 ➡️ KEPUTUSAN: TUNGGU
 Pasar buka Senin, 28 Des, 05.00 WIB. Sinyal sedang (51%). Pantau zona SELL 1.27853–1.27899, jangan paksa entry.
@@ -21,7 +21,7 @@ Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Range: BUY 1.27697–1.27743
-💪 Kekuatan sinyal: 38% (Lemah) · peluang 44% | RR 1:1.23
+💪 Kekuatan sinyal: 39% (Lemah) · peluang 44% | RR 1:1.23
 SL 1.27593 | TP1 1.27876 | TP2 1.27998 | s/d 13.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.

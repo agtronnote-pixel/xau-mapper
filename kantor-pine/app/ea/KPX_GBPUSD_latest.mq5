@@ -5,12 +5,12 @@
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: SIDEWAYS - Keyakinan 38%
+/* Bias: SIDEWAYS - Keyakinan 37%
    Ringkasan: Pasar tutup - proyeksi untuk pembukaan Senin, 28 Des, 05.00 WIB dari harga penutupan 1.27845. GBPUSD bergerak dalam range (2/4 analis searah). Volatilitas menyempit - siaga breakout. Rencana terkuat: 
    Rencana 0: SELL 1.27853-1.27899 SL 1.28003 TP1 1.27720 TP2 1.27526 - Kekuatan sinyal 51% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: BUY 1.27697-1.27743 SL 1.27593 TP1 1.27876 TP2 1.27998 - Kekuatan sinyal 38% (Lemah)
+   Rencana 1: BUY 1.27697-1.27743 SL 1.27593 TP1 1.27876 TP2 1.27998 - Kekuatan sinyal 39% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
    Invalidasi: Candle H1 close di atas 1.28003
@@ -55,7 +55,7 @@ double   P_TP1[]  = {1.27720, 1.27876};
 double   P_TP2[]  = {1.27526, 1.27998};
 datetime P_EXP[]  = {D'2026.12.28 06:00:00', D'2026.12.28 06:00:00'};
 string   P_NAME[] = {"SELL Range", "BUY Range"};
-int      P_STR[]  = {51, 38};   // kekuatan sinyal %
+int      P_STR[]  = {51, 39};   // kekuatan sinyal %
 int      P_PEL[]  = {-1, -1};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.12.25 23:00:00';   // waktu harga acuan mapping (GMT)
 double   REF_PRICE  = 1.27964;
