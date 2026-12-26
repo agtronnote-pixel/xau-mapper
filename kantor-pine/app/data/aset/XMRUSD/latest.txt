@@ -1,33 +1,33 @@
-📊 MAPPING XMRUSD — Sab, 26 Des 2026, 19.08 WIB
-Harga: 400.20 | Bias: SIDEWAYS (40%)
+📊 MAPPING XMRUSD — Sab, 26 Des 2026, 19.50 WIB
+Harga: 401.00 | Bias: SIDEWAYS (40%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (59%). Pantau zona SELL 402.5–405.22, jangan paksa entry.
-💪 Kekuatan 59% (Sedang) · Peluang TP1 duluan 49% (132 sampel backtest)
-✓ momentum jual (RSI H1 48)
+Sinyal sedang (58%). Pantau zona SELL 402.5–405.22, jangan paksa entry.
+💪 Kekuatan 58% (Sedang) · Peluang TP1 duluan 49% (132 sampel backtest)
+✓ momentum jual (RSI H1 49)
 ✓ dolar & yield riil menguat
 ❌ Batal bila candle H1 close di atas 411.35.
 
 🎯 Range: SELL 402.50–405.22
-💪 Kekuatan sinyal: 59% (Sedang) · peluang 49% | RR 1:1.37
-SL 411.35 | TP1 393.61 | TP2 389.65 | s/d 03.08 WIB
+💪 Kekuatan sinyal: 58% (Sedang) · peluang 49% | RR 1:1.37
+SL 411.35 | TP1 393.61 | TP2 389.65 | s/d 03.50 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: BUY 395.13–397.85
-💪 Kekuatan sinyal: 44% (Lemah) · peluang 52% | RR 1:1.78
-SL 389.00 | TP1 409.79 | TP2 429.93 | s/d 03.08 WIB
+🎯 Range: BUY 397.62–400.34
+💪 Kekuatan sinyal: 43% (Lemah) · peluang 52% | RR 1:1.44
+SL 391.49 | TP1 409.79 | TP2 429.93 | s/d 03.50 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (19.23): 400.24
-+1 jam (20.08): 400.23
-+4 jam (23.08): 400.33
-+24 jam (19.08): 399.03
++15 mnt (20.05): 401.03
++1 jam (20.50): 401.03
++4 jam (23.50): 401.12
++24 jam (19.50): 399.92
 
 🕒 Jadwal
-19.08–19.08 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 47%
+19.50–19.50 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 47%
 
 🧱 Level: R 437.37 · R 429.93 · P 409.79 · R 403.86 · S 398.98 · S 396.49 · S 393.61 · S 389.65 · S 384.21 · S 382.21
 ❌ Invalidasi: Candle H1 close di atas 411.35
