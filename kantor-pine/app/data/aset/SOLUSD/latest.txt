@@ -1,36 +1,36 @@
-📊 MAPPING SOLUSD — Min, 27 Des 2026, 04.07 WIB
-Harga: 60.210 | Bias: BEARISH (50%)
+📊 MAPPING SOLUSD — Min, 27 Des 2026, 04.40 WIB
+Harga: 59.900 | Bias: BEARISH (62%)
 
 ➡️ KEPUTUSAN: TUNGGU
 Sistem belum punya keunggulan teruji di SOLUSD (uji backtest -0.06R per trade). Pakai sebagai peta level saja — zona SELL 60.357–60.489.
-💪 Kekuatan 62% (Sedang) · Peluang TP1 duluan 49% (39 sampel backtest)
+💪 Kekuatan 73% (Kuat) · Peluang TP1 duluan 48% (112 sampel backtest)
 ✓ trend H1 & harian turun
+✓ momentum jual (RSI H1 39)
 ✓ dolar & yield riil menguat
-✕ Penghambat: struktur higher high/higher low
 ❌ Batal bila candle H1 close di atas 60.786.
 
 🎯 Utama: SELL 60.357–60.489
-💪 Kekuatan sinyal: 62% (Sedang) · peluang 49% | RR 1:1.39
-SL 60.786 | TP1 59.920 | TP2 59.660 | s/d 12.07 WIB
+💪 Kekuatan sinyal: 73% (Kuat) · peluang 48% | RR 1:1.5
+SL 60.786 | TP1 59.879 | TP2 59.660 | s/d 12.40 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 59.854–59.986
-💪 Kekuatan sinyal: 40% (Lemah) · peluang 41% | RR 1:1.39
-SL 59.557 | TP1 60.423 | TP2 61.557 | s/d 12.07 WIB
+🎯 Alternatif: BUY 59.594–59.726
+💪 Kekuatan sinyal: 30% (Lemah) · peluang 40% | RR 1:1.5
+SL 59.297 | TP1 60.204 | TP2 60.423 | s/d 12.40 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (04.22): 60.211
-+1 jam (05.07): 60.205
-+4 jam (08.07): 60.192
-+24 jam (04.07): 60.176
++15 mnt (04.55): 59.901
++1 jam (05.40): 59.890
++4 jam (08.40): 59.864
++24 jam (04.40): 59.832
 
 🕒 Jadwal
-04.07–04.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 45%
+04.40–04.40 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 45%
 
-🧱 Level: R 62.690 · R 62.513 · R 61.870 · P 61.557 · R 60.600 · R 60.423 · S 59.920 · S 59.660 · S 59.560
+🧱 Level: R 62.690 · R 62.513 · R 61.870 · P 61.557 · R 60.600 · R 60.423 · R 59.920 · S 59.660 · S 59.560
 ❌ Invalidasi: Candle H1 close di atas 60.786
 ⚠️ Agent tanpa data cukup: Clara
 
