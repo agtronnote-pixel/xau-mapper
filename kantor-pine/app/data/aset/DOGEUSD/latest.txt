@@ -1,41 +1,41 @@
-📊 MAPPING DOGEUSD — Min, 27 Des 2026, 23.00 WIB
-Harga: 0.048670 | Bias: BEARISH (50%)
+📊 MAPPING DOGEUSD — Min, 27 Des 2026, 23.07 WIB
+Harga: 0.048700 | Bias: BEARISH (50%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sistem belum punya keunggulan teruji di DOGEUSD (uji backtest -0.19R per trade). Pakai sebagai peta level saja — zona SELL 0.048673–0.048827.
-💪 Kekuatan 65% (Sedang) · Peluang TP1 duluan 42% (16 sampel backtest)
+Sistem belum punya keunggulan teruji di DOGEUSD (uji backtest -0.19R per trade). Pakai sebagai peta level saja — zona SELL 0.048993–0.049147.
+💪 Kekuatan 64% (Sedang) · Peluang TP1 duluan 42% (16 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
-❌ Batal bila candle H1 close di atas 0.049173.
+❌ Batal bila candle H1 close di atas 0.049493.
 
-🎯 Utama: SELL 0.048673–0.048827
-💪 Kekuatan sinyal: 65% (Sedang) · peluang 42% | RR 1:1.3
-SL 0.049173 | TP1 0.048200 | TP2 0.047850 | s/d 07.00 WIB
+🎯 Utama: SELL 0.048993–0.049147
+💪 Kekuatan sinyal: 64% (Sedang) · peluang 42% | RR 1:1.13
+SL 0.049493 | TP1 0.048590 | TP2 0.048200 | s/d 07.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: BUY 0.048513–0.048667
 💪 Kekuatan sinyal: 35% (Lemah) · peluang 30% | RR 1:1.13
-SL 0.048167 | TP1 0.049070 | TP2 0.049310 | s/d 07.00 WIB
+SL 0.048167 | TP1 0.049070 | TP2 0.049310 | s/d 07.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (23.15): 0.048671
-+1 jam (00.00): 0.048664
-+4 jam (03.00): 0.048644
-+24 jam (23.00): 0.048556
++15 mnt (23.22): 0.048701
++1 jam (00.07): 0.048694
++4 jam (03.07): 0.048675
++24 jam (23.07): 0.048590
 
 🕒 Jadwal
-23.00–06.00 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 42%
-06.00–07.00 WAIT: Likuiditas rendah
-07.00–15.00 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 36%
-15.00–20.00 ENTRY: Sesi London: entry saat zona tersentuh
-20.00–22.00 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
-22.00–23.00 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
+23.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 42%
+06.07–07.07 WAIT: Likuiditas rendah
+07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 36%
+15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
+20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
+22.07–23.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 
 🧱 Level: R 0.050420 · R 0.050030 · R 0.049570 · R 0.049460 · P 0.049310 · R 0.049070 · R 0.048750 · S 0.048590 · S 0.048200 · S 0.047850
-❌ Invalidasi: Candle H1 close di atas 0.049173
+❌ Invalidasi: Candle H1 close di atas 0.049493
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · DOGEUSD · Bukan nasihat keuangan, selalu pakai SL.
