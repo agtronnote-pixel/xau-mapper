@@ -1,16 +1,16 @@
 {
  "versi": 3,
  "aset": "BTCUSD",
- "dibuat": "2026-12-26T12:08:31.181Z",
- "periode": "2026-11-01 – 2026-12-25",
+ "dibuat": "2026-12-27T08:40:34.182Z",
+ "periode": "2026-11-02 – 2026-12-26",
  "sampel_jam": 1296,
  "bobot": {
-  "trend": 0.266,
-  "momentum": 0.187,
-  "structure": 0.261,
-  "macro": 0.183,
-  "news": 0.052,
-  "claude": 0.052
+  "trend": 0.261,
+  "momentum": 0.19,
+  "structure": 0.265,
+  "macro": 0.182,
+  "news": 0.051,
+  "claude": 0.051
  },
  "ic": {
   "trend": {
@@ -18,15 +18,15 @@
    "n": 777
   },
   "momentum": {
-   "ic": -0.024,
+   "ic": -0.018,
    "n": 777
   },
   "structure": {
-   "ic": -0.04,
+   "ic": -0.034,
    "n": 777
   },
   "macro": {
-   "ic": 0.117,
+   "ic": 0.12,
    "n": 777
   }
  },
@@ -34,54 +34,54 @@
   {
    "dari": 5,
    "sampai": 40,
-   "n": 349,
-   "peluang": 0.435,
-   "ekspektasi_R": 0.037
+   "n": 352,
+   "peluang": 0.442,
+   "ekspektasi_R": 0.048
   },
   {
    "dari": 40,
    "sampai": 50,
-   "n": 93,
-   "peluang": 0.408,
-   "ekspektasi_R": -0.165
+   "n": 92,
+   "peluang": 0.412,
+   "ekspektasi_R": -0.151
   },
   {
    "dari": 50,
    "sampai": 60,
-   "n": 88,
-   "peluang": 0.5,
-   "ekspektasi_R": 0.191
+   "n": 91,
+   "peluang": 0.485,
+   "ekspektasi_R": 0.147
   },
   {
    "dari": 60,
    "sampai": 70,
-   "n": 112,
-   "peluang": 0.418,
-   "ekspektasi_R": -0.013
+   "n": 108,
+   "peluang": 0.432,
+   "ekspektasi_R": 0.015
   },
   {
    "dari": 70,
    "sampai": 96,
-   "n": 243,
-   "peluang": 0.494,
-   "ekspektasi_R": 0.308
+   "n": 246,
+   "peluang": 0.496,
+   "ekspektasi_R": 0.3
   }
  ],
  "sesi": {
   "asia": {
-   "n": 271,
-   "peluang": 0.434,
-   "ekspektasi_R": 0.023
+   "n": 263,
+   "peluang": 0.432,
+   "ekspektasi_R": 0.025
   },
   "london": {
-   "n": 123,
+   "n": 125,
    "peluang": 0.526,
-   "ekspektasi_R": 0.307
+   "ekspektasi_R": 0.298
   },
   "overlap": {
-   "n": 116,
-   "peluang": 0.508,
-   "ekspektasi_R": 0.268
+   "n": 120,
+   "peluang": 0.515,
+   "ekspektasi_R": 0.273
   },
   "ny": {
    "n": 88,
@@ -89,77 +89,77 @@
    "ekspektasi_R": -0.001
   },
   "sepi": {
-   "n": 79,
-   "peluang": 0.404,
-   "ekspektasi_R": -0.008
+   "n": 77,
+   "peluang": 0.414,
+   "ekspektasi_R": 0.017
   },
   "akhir-pekan": {
-   "n": 208,
-   "peluang": 0.44,
-   "ekspektasi_R": 0.065
+   "n": 216,
+   "peluang": 0.451,
+   "ekspektasi_R": 0.064
   }
  },
  "proyeksi": {
   "15": {
-   "k": -0.006,
-   "q80": 0.223,
+   "k": -0.01,
+   "q80": 0.222,
    "n": 1296
   },
   "30": {
-   "k": -0.009,
-   "q80": 0.341,
+   "k": -0.013,
+   "q80": 0.329,
    "n": 1296
   },
   "60": {
-   "k": 0.101,
-   "q80": 0.759,
+   "k": 0.107,
+   "q80": 0.753,
    "n": 1296
   },
   "120": {
-   "k": 0.19,
-   "q80": 1.117,
+   "k": 0.199,
+   "q80": 1.115,
    "n": 1296
   },
   "240": {
-   "k": 0.357,
-   "q80": 1.649,
+   "k": 0.372,
+   "q80": 1.644,
    "n": 1296
   },
   "480": {
-   "k": 0.67,
-   "q80": 2.428,
+   "k": 0.69,
+   "q80": 2.361,
    "n": 1296
   },
   "720": {
-   "k": 0.887,
-   "q80": 3.093,
+   "k": 0.921,
+   "q80": 3.043,
    "n": 1296
   },
   "1440": {
-   "k": 1.502,
-   "q80": 4.858,
+   "k": 1.584,
+   "q80": 4.704,
    "n": 1296
   }
  },
  "arah": {
-  "h1": 0.519,
-  "h4": 0.52,
-  "n": 1053
+  "h1": 0.52,
+  "h4": 0.526,
+  "n": 1045
  },
  "rencana": {
-  "rencana": 1082,
-  "tersentuh": 885,
-  "tp1": 398,
-  "sl": 487,
-  "winrate": 0.45,
-  "ekspektasi_R": 0.099,
+  "rencana": 1084,
+  "tersentuh": 889,
+  "tp1": 404,
+  "sl": 485,
+  "winrate": 0.454,
+  "ekspektasi_R": 0.103,
   "oos": {
-   "rencana": 427,
-   "tersentuh": 356,
-   "tp1": 154,
+   "rencana": 432,
+   "tersentuh": 361,
+   "tp1": 159,
    "sl": 202,
-   "winrate": 0.433,
-   "ekspektasi_R": 0.063
+   "winrate": 0.44,
+   "ekspektasi_R": 0.06
   }
  },
  "catatan": "Bobot dipelajari dari 60% data awal; angka \"oos\" diuji pada 40% data terakhir yang tidak dipakai kalibrasi. Entry dihitung saat harga menyentuh zona (tanpa syarat candle konfirmasi); bila SL & TP tersentuh di candle yang sama dianggap SL."
