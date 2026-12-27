@@ -1,5 +1,5 @@
 📊 MAPPING XAUUSD — Sen, 28 Des 2026, 06.00 WIB
-Harga: 3636.99 | Bias: BULLISH (37%)
+Harga: 3636.99 | Bias: BULLISH (38%)
 
 ➡️ KEPUTUSAN: TUNGGU
 Pasar buka Senin, 28 Des, 06.00 WIB. Sinyal sedang (50%). Pantau zona BUY 3624.99–3629.75, jangan paksa entry.
@@ -22,7 +22,7 @@ Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: SELL 3644.66–3649.42
-💪 Kekuatan sinyal: 25% (Lemah) · peluang 42% | RR 1:1.5
+💪 Kekuatan sinyal: 24% (Lemah) · peluang 42% | RR 1:1.5
 SL 3660.12 | TP1 3627.37 | TP2 3611.97 | s/d 14.00 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
@@ -30,8 +30,8 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 📈 Proyeksi
 +15 mnt (06.15): 3636.90
 +1 jam (07.00): 3637.21
-+4 jam (10.00): 3638.09
-+24 jam (06.00): 3641.42
++4 jam (10.00): 3638.11
++24 jam (06.00): 3641.50
 
 🕒 Jadwal
 06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
@@ -44,6 +44,6 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 
 🧱 Level: R 3647.04 · S 3627.37 · S 3611.97 · P 3606.90 · S 3600.00 · S 3593.07 · S 3586.44 · S 3582.07 · S 3566.77
 ❌ Invalidasi: Candle H1 close di bawah 3614.29
-⚠️ Data harga tertunda 3728 menit · Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Clara
+⚠️ Data harga tertunda 4141 menit · Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Clara
 
 — Kantor Pine · XAUUSD · Bukan nasihat keuangan, selalu pakai SL.
