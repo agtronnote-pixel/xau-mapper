@@ -1,40 +1,40 @@
-📊 MAPPING DOTUSD — Min, 27 Des 2026, 09.07 WIB
-Harga: 0.53900 | Bias: BEARISH (59%)
+📊 MAPPING DOTUSD — Min, 27 Des 2026, 10.07 WIB
+Harga: 0.53700 | Bias: BEARISH (60%)
 
 ➡️ KEPUTUSAN: SELL
-SELL di 0.53911–0.54089 saat harga menyentuh zona.
-💪 Kekuatan 75% (Kuat) · Peluang TP1 duluan 61% (23 sampel backtest)
+SELL di 0.53707–0.53893 saat harga menyentuh zona.
+💪 Kekuatan 76% (Kuat) · Peluang TP1 duluan 61% (23 sampel backtest)
 ✓ trend H1 & harian turun
-✓ momentum jual (RSI H1 41)
+✓ momentum jual (RSI H1 38)
 ✓ dolar & yield riil menguat
 ✕ Penghambat: berita cenderung positif untuk emas
-❌ Batal bila candle H1 close di atas 0.54488.
+❌ Batal bila candle H1 close di atas 0.54311.
 
-🎯 Utama: SELL 0.53911–0.54089
-💪 Kekuatan sinyal: 75% (Kuat) · peluang 61% | RR 1:1.02
-SL 0.54488 | TP1 0.53500 | TP2 0.53200 | s/d 17.07 WIB
+🎯 Utama: SELL 0.53707–0.53893
+💪 Kekuatan sinyal: 76% (Kuat) · peluang 61% | RR 1:1.17
+SL 0.54311 | TP1 0.53200 | TP2 0.52733 | s/d 18.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 0.53711–0.53889
-💪 Kekuatan sinyal: 25% (Lemah) · peluang 30% | RR 1:1.23
-SL 0.53312 | TP1 0.54400 | TP2 0.55933 | s/d 17.07 WIB
+🎯 Alternatif: BUY 0.53307–0.53493
+💪 Kekuatan sinyal: 24% (Lemah) · peluang 30% | RR 1:1.17
+SL 0.52889 | TP1 0.54000 | TP2 0.54400 | s/d 18.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (09.22): 0.53901
-+1 jam (10.07): 0.53890
-+4 jam (13.07): 0.53855
-+24 jam (09.07): 0.53707
++15 mnt (10.22): 0.53701
++1 jam (11.07): 0.53689
++4 jam (14.07): 0.53651
++24 jam (10.07): 0.53487
 
 🕒 Jadwal
-09.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 54%
+10.07–06.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 54%
 06.07–07.07 WAIT: Likuiditas rendah
-07.07–09.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level
+07.07–10.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level
 
-🧱 Level: R 0.56400 · R 0.55933 · P 0.54567 · R 0.54400 · R 0.54200 · R 0.54000 · S 0.53800 · S 0.53500 · S 0.53200 · S 0.52733
-❌ Invalidasi: Candle H1 close di atas 0.54488
+🧱 Level: R 0.56400 · R 0.55933 · P 0.54567 · R 0.54400 · R 0.54200 · R 0.54000 · R 0.53800 · S 0.53400 · S 0.53200 · S 0.53000 · S 0.52733
+❌ Invalidasi: Candle H1 close di atas 0.54311
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · DOTUSD · Bukan nasihat keuangan, selalu pakai SL.
