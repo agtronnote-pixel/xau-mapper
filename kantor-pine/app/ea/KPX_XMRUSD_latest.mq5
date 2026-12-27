@@ -1,11 +1,11 @@
 //+------------------------------------------------------------------+
-//| KPX_XMRUSD_202612270807.mq5                                      |
+//| KPX_XMRUSD_202612270822.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 27 Des 2026, 08.07 WIB - XMRUSD 385.82                  |
+//| Mapping: 27 Des 2026, 08.22 WIB - XMRUSD 385.59                  |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: BEARISH - Keyakinan 63%
+/* Bias: BEARISH - Keyakinan 64%
    Ringkasan: XMRUSD cenderung turun (4/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 386.3-388.7 (kekuatan sinyal 90% - Kuat).
    Rencana 0: SELL 386.30-388.70 SL 394.08 TP1 376.51 TP2 367.76 - Kekuatan sinyal 90% (Kuat)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping XMRUSD 202612270807"
+#property description "Eksekusi otomatis mapping XMRUSD 202612270822"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {388.70, 384.69};
 double   P_SL[]   = {394.08, 376.91};
 double   P_TP1[]  = {376.51, 394.64};
 double   P_TP2[]  = {367.76, 404.54};
-datetime P_EXP[]  = {D'2026.12.27 09:07:00', D'2026.12.27 09:07:00'};
+datetime P_EXP[]  = {D'2026.12.27 09:22:00', D'2026.12.27 09:22:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
 int      P_STR[]  = {90, 14};   // kekuatan sinyal %
 int      P_PEL[]  = {43, 53};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.27 01:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 385.45;
+datetime REF_TIME   = D'2026.12.27 01:22:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 385.11;
 double   OFFSET_MAX = 3.86;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.27 01:07:00';
-datetime MAP_END    = D'2026.12.28 01:07:00';
+datetime MAP_START  = D'2026.12.27 01:22:00';
+datetime MAP_END    = D'2026.12.28 01:22:00';
 
 CTrade   trade;
 string   GVP;
