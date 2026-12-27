@@ -30,9 +30,9 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 
 📈 Proyeksi
 +15 mnt (06.15): 7494.34
-+1 jam (07.00): 7494.99
-+4 jam (10.00): 7496.48
-+24 jam (06.00): 7499.60
++1 jam (07.00): 7494.98
++4 jam (10.00): 7496.45
++24 jam (06.00): 7499.53
 
 🕒 Jadwal
 06.00–07.00 NO TRADE: Pembukaan pasar: spread melebar & gap awal, tunggu stabil
@@ -45,6 +45,6 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 
 🧱 Level: R 7525.00 · R 7500.00 · S 7487.58 · S 7475.00 · S 7464.50 · S 7455.00 · S 7440.00 · S 7425.25 · P 7420.67 · S 7413.75 · S 7398.75 · S 7386.33 · S 7366.50 · S 7361.75 · S 7353.75
 ❌ Invalidasi: Candle H1 close di bawah 7472.18
-⚠️ Data harga tertunda 4028 menit · Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Clara
+⚠️ Data harga tertunda 4388 menit · Pasar tutup: waspadai gap & spread lebar saat pembukaan · Agent tanpa data cukup: Clara
 
 — Kantor Pine · SNP500 · Bukan nasihat keuangan, selalu pakai SL.
