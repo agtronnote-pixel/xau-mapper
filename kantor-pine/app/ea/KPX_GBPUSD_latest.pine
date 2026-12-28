@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping GBPUSD 202612290007", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (GBPUSD) dari mapping 2026-12-28T17:07:49.979Z (harga 1.27867).
+indicator("KPX Mapping GBPUSD 202612290107", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (GBPUSD) dari mapping 2026-12-28T18:07:35.561Z (harga 1.27867).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -25,12 +25,12 @@ if barstate.islast and not drawn
         drawLine(1.27526, color.green, "S S1 harian", false)
         drawLine(1.27486, color.green, "S Low kemarin (PDL)", false)
     if showPlans
-        box.new(bar_index - 20, 1.28027 + offset, bar_index + 40, 1.27969 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 66%", text_color=color.red, text_size=size.small)
-        drawLine(1.28157, color.red, "SL SELL", true)
+        box.new(bar_index - 20, 1.28027 + offset, bar_index + 40, 1.27969 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 67%", text_color=color.red, text_size=size.small)
+        drawLine(1.28156, color.red, "SL SELL", true)
         drawLine(1.27823, color.blue, "TP1 SELL", true)
         drawLine(1.27735, color.blue, "TP2 SELL", true)
-        box.new(bar_index - 20, 1.27852 + offset, bar_index + 40, 1.27794 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 34%", text_color=color.green, text_size=size.small)
-        drawLine(1.27664, color.red, "SL BUY", true)
+        box.new(bar_index - 20, 1.27852 + offset, bar_index + 40, 1.27794 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 33%", text_color=color.green, text_size=size.small)
+        drawLine(1.27665, color.red, "SL BUY", true)
         drawLine(1.27998, color.blue, "TP1 BUY", true)
         drawLine(1.28227, color.blue, "TP2 BUY", true)
 
