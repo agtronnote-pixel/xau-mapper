@@ -1,32 +1,32 @@
 {
  "versi": 3,
  "aset": "LTCUSD",
- "dibuat": "2026-12-27T05:08:20.313Z",
- "periode": "2026-11-02 – 2026-12-26",
+ "dibuat": "2026-12-28T02:08:18.302Z",
+ "periode": "2026-11-03 – 2026-12-27",
  "sampel_jam": 1296,
  "bobot": {
-  "trend": 0.276,
-  "momentum": 0.169,
-  "structure": 0.277,
-  "macro": 0.174,
-  "news": 0.052,
-  "claude": 0.052
+  "trend": 0.273,
+  "momentum": 0.188,
+  "structure": 0.267,
+  "macro": 0.176,
+  "news": 0.048,
+  "claude": 0.048
  },
  "ic": {
   "trend": {
-   "ic": -0.014,
+   "ic": 0.004,
    "n": 777
   },
   "momentum": {
-   "ic": -0.047,
+   "ic": -0.005,
    "n": 777
   },
   "structure": {
-   "ic": -0.029,
+   "ic": -0.018,
    "n": 777
   },
   "macro": {
-   "ic": 0.099,
+   "ic": 0.132,
    "n": 777
   }
  },
@@ -34,44 +34,44 @@
   {
    "dari": 5,
    "sampai": 40,
-   "n": 105,
-   "peluang": 0.426,
-   "ekspektasi_R": -0.043
+   "n": 102,
+   "peluang": 0.429,
+   "ekspektasi_R": -0.036
   },
   {
    "dari": 40,
    "sampai": 50,
-   "n": 32,
-   "peluang": 0.405,
-   "ekspektasi_R": -0.189
+   "n": 35,
+   "peluang": 0.444,
+   "ekspektasi_R": -0.047
   },
   {
    "dari": 50,
    "sampai": 60,
-   "n": 26,
-   "peluang": 0.611,
-   "ekspektasi_R": 0.493
+   "n": 24,
+   "peluang": 0.588,
+   "ekspektasi_R": 0.443
   },
   {
    "dari": 60,
    "sampai": 70,
-   "n": 32,
-   "peluang": 0.452,
-   "ekspektasi_R": 0.095
+   "n": 28,
+   "peluang": 0.395,
+   "ekspektasi_R": -0.136
   },
   {
    "dari": 70,
    "sampai": 96,
-   "n": 66,
-   "peluang": 0.632,
-   "ekspektasi_R": 0.505
+   "n": 70,
+   "peluang": 0.637,
+   "ekspektasi_R": 0.527
   }
  ],
  "sesi": {
   "asia": {
-   "n": 64,
-   "peluang": 0.473,
-   "ekspektasi_R": 0.029
+   "n": 63,
+   "peluang": 0.466,
+   "ekspektasi_R": 0.012
   },
   "london": {
    "n": 15,
@@ -84,82 +84,82 @@
    "ekspektasi_R": 0.327
   },
   "ny": {
-   "n": 18,
+   "n": 16,
    "peluang": 0.5,
-   "ekspektasi_R": 0.075
+   "ekspektasi_R": 0.1
   },
   "sepi": {
-   "n": 60,
-   "peluang": 0.529,
-   "ekspektasi_R": 0.305
+   "n": 59,
+   "peluang": 0.536,
+   "ekspektasi_R": 0.327
   },
   "akhir-pekan": {
-   "n": 75,
+   "n": 77,
    "peluang": 0.494,
-   "ekspektasi_R": 0.121
+   "ekspektasi_R": 0.113
   }
  },
  "proyeksi": {
   "15": {
-   "k": 0.008,
-   "q80": 0.254,
+   "k": 0.006,
+   "q80": 0.253,
    "n": 1296
   },
   "30": {
-   "k": -0.014,
-   "q80": 0.351,
+   "k": -0.018,
+   "q80": 0.35,
    "n": 1296
   },
   "60": {
-   "k": 0.065,
-   "q80": 0.734,
+   "k": 0.055,
+   "q80": 0.738,
    "n": 1296
   },
   "120": {
-   "k": 0.137,
-   "q80": 1.051,
+   "k": 0.116,
+   "q80": 1.057,
    "n": 1296
   },
   "240": {
-   "k": 0.252,
-   "q80": 1.509,
+   "k": 0.214,
+   "q80": 1.501,
    "n": 1296
   },
   "480": {
-   "k": 0.493,
-   "q80": 2.245,
+   "k": 0.436,
+   "q80": 2.227,
    "n": 1296
   },
   "720": {
-   "k": 0.69,
-   "q80": 2.592,
+   "k": 0.63,
+   "q80": 2.552,
    "n": 1296
   },
   "1440": {
-   "k": 1.553,
-   "q80": 3.715,
+   "k": 1.505,
+   "q80": 3.697,
    "n": 1296
   }
  },
  "arah": {
-  "h1": 0.497,
-  "h4": 0.509,
-  "n": 978
+  "h1": 0.493,
+  "h4": 0.501,
+  "n": 975
  },
  "rencana": {
-  "rencana": 334,
-  "tersentuh": 261,
-  "tp1": 130,
-  "sl": 131,
+  "rencana": 332,
+  "tersentuh": 259,
+  "tp1": 129,
+  "sl": 130,
   "winrate": 0.498,
   "ekspektasi_R": 0.148,
   "oos": {
-   "rencana": 132,
-   "tersentuh": 100,
-   "tp1": 54,
-   "sl": 46,
-   "winrate": 0.54,
-   "ekspektasi_R": 0.206
+   "rencana": 126,
+   "tersentuh": 96,
+   "tp1": 53,
+   "sl": 43,
+   "winrate": 0.552,
+   "ekspektasi_R": 0.221
   }
  },
  "catatan": "Bobot dipelajari dari 60% data awal; angka \"oos\" diuji pada 40% data terakhir yang tidak dipakai kalibrasi. Entry dihitung saat harga menyentuh zona (tanpa syarat candle konfirmasi); bila SL & TP tersentuh di candle yang sama dianggap SL."
