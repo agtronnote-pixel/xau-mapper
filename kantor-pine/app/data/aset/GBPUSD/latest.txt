@@ -1,29 +1,41 @@
-📊 MAPPING GBPUSD — Sen, 28 Des 2026, 06.07 WIB
-Harga: 1.27845 | Bias: SIDEWAYS (44%)
+📊 MAPPING GBPUSD — Sen, 28 Des 2026, 07.07 WIB
+Harga: 1.27867 | Bias: BEARISH (54%)
 
-➡️ KEPUTUSAN: JANGAN TRADING
-Data harga basi — tunggu sampai data kembali normal.
+➡️ KEPUTUSAN: SELL
+SELL di 1.27975–1.28021 saat harga menyentuh zona.
+💪 Kekuatan 71% (Kuat)
 ✓ struktur lower high/lower low
-✓ dolar & yield riil menguat
-✕ Penghambat: momentum beli (RSI H1 58)
+✓ momentum jual (RSI H1 52)
+❌ Batal bila candle H1 close di atas 1.28125.
+
+🎯 Utama: SELL 1.27975–1.28021
+💪 Kekuatan sinyal: 71% (Kuat) | RR 1:1.5
+SL 1.28125 | TP1 1.27808 | TP2 1.27720 | s/d 15.07 WIB
+Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
+Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
+
+🎯 Alternatif: BUY 1.27697–1.27743
+💪 Kekuatan sinyal: 31% (Lemah) · peluang 44% | RR 1:1.5
+SL 1.27593 | TP1 1.27911 | TP2 1.27998 | s/d 15.07 WIB
+Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
+Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.22): 1.27845
-+1 jam (07.07): 1.27844
-+4 jam (10.07): 1.27843
-+24 jam (06.07): 1.27846
++15 mnt (07.22): 1.27868
++1 jam (08.07): 1.27866
++4 jam (11.07): 1.27864
++24 jam (07.07): 1.27871
 
 🕒 Jadwal
-06.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 47%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.07–06.07 WAIT: Likuiditas rendah
+05.07–07.07 WAIT: Likuiditas rendah
 
 🧱 Level: R 1.28500 · R 1.28267 · R 1.28227 · R 1.28061 · R 1.27998 · P 1.27876 · S 1.27720 · S 1.27526 · S 1.27486
-❌ Invalidasi: Tidak ada skenario aktif
-⚠️ Data harga basi (2887 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Kabar, Clara
+❌ Invalidasi: Candle H1 close di atas 1.28125
+⚠️ Agent tanpa data cukup: Kabar, Clara
 
 — Kantor Pine · GBPUSD · Bukan nasihat keuangan, selalu pakai SL.
