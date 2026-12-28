@@ -1,42 +1,42 @@
-📊 MAPPING DOTUSD — Sen, 28 Des 2026, 07.54 WIB
-Harga: 0.53000 | Bias: BEARISH (70%)
+📊 MAPPING DOTUSD — Sen, 28 Des 2026, 08.07 WIB
+Harga: 0.53300 | Bias: BEARISH (60%)
 
 ➡️ KEPUTUSAN: SELL
 SELL di 0.5334–0.53594 saat harga menyentuh zona.
-💪 Kekuatan 86% (Kuat) · Peluang TP1 duluan 61% (23 sampel backtest)
+💪 Kekuatan 77% (Kuat) · Peluang TP1 duluan 61% (23 sampel backtest)
 ✓ trend H1 & harian turun
-✓ momentum jual (RSI H1 35)
-✓ struktur range
+✓ momentum jual (RSI H1 41)
+✓ dolar & yield riil menguat
 ❌ Batal bila candle H1 close di atas 0.54166.
 
 🎯 Utama: SELL 0.53340–0.53594
-💪 Kekuatan sinyal: 86% (Kuat) · peluang 61% | RR 1:1.38
-SL 0.54166 | TP1 0.52500 | TP2 0.52133 | s/d 15.54 WIB
+💪 Kekuatan sinyal: 77% (Kuat) · peluang 61% | RR 1:1.38
+SL 0.54166 | TP1 0.52500 | TP2 0.52133 | s/d 16.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 0.52373–0.52627
-💪 Kekuatan sinyal: 15% (Lemah) · peluang 30% | RR 1:1.38
-SL 0.51801 | TP1 0.53467 | TP2 0.54200 | s/d 15.54 WIB
+🎯 Alternatif: BUY 0.52773–0.53027
+💪 Kekuatan sinyal: 26% (Lemah) · peluang 30% | RR 1:1.57
+SL 0.52201 | TP1 0.54000 | TP2 0.54433 | s/d 16.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (08.09): 0.53003
-+1 jam (08.54): 0.52975
-+4 jam (11.54): 0.52903
-+24 jam (07.54): 0.52606
++15 mnt (08.22): 0.53302
++1 jam (09.07): 0.53282
++4 jam (12.07): 0.53230
++24 jam (08.07): 0.53016
 
 🕒 Jadwal
-07.54–15.24 WAIT: Sesi Asia: gerakan relatif kecil, pantau level
-15.24–20.24 ENTRY: Sesi London: entry saat zona tersentuh
-20.24–22.24 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
-22.24–00.24 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
-00.24–05.24 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.24–07.24 WAIT: Likuiditas rendah
-07.24–07.54 WAIT: Sesi Asia: gerakan relatif kecil, pantau level
+08.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level
+15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
+20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
+22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
+00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+05.07–07.07 WAIT: Likuiditas rendah
+07.07–08.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level
 
-🧱 Level: R 0.54800 · R 0.54433 · R 0.54200 · P 0.53467 · S 0.52900 · S 0.52500 · S 0.52133
+🧱 Level: R 0.54800 · R 0.54433 · R 0.54200 · R 0.54000 · P 0.53467 · S 0.52900 · S 0.52500 · S 0.52133
 ❌ Invalidasi: Candle H1 close di atas 0.54166
 ⚠️ Agent tanpa data cukup: Clara
 
