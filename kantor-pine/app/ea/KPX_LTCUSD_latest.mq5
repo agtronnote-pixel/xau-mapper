@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//| KPX_LTCUSD_202612281407.mq5                                      |
+//| KPX_LTCUSD_202612281457.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 28 Des 2026, 14.07 WIB - LTCUSD 40.680                  |
+//| Mapping: 28 Des 2026, 14.57 WIB - LTCUSD 40.700                  |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping LTCUSD 202612281407"
+#property description "Eksekusi otomatis mapping LTCUSD 202612281457"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {41.081, 40.581};
 double   P_SL[]   = {41.446, 40.054};
 double   P_TP1[]  = {40.500, 41.000};
 double   P_TP2[]  = {39.662, 41.390};
-datetime P_EXP[]  = {D'2026.12.28 15:07:00', D'2026.12.28 15:07:00'};
+datetime P_EXP[]  = {D'2026.12.28 15:57:00', D'2026.12.28 15:57:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
 int      P_STR[]  = {91, 9};   // kekuatan sinyal %
 int      P_PEL[]  = {64, 43};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.28 07:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 40.740;
+datetime REF_TIME   = D'2026.12.28 07:57:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 40.580;
 double   OFFSET_MAX = 0.407;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.28 07:07:00';
-datetime MAP_END    = D'2026.12.29 07:07:00';
+datetime MAP_START  = D'2026.12.28 07:57:00';
+datetime MAP_END    = D'2026.12.29 07:57:00';
 
 CTrade   trade;
 string   GVP;
