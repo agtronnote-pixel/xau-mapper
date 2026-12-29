@@ -1,23 +1,23 @@
 //+------------------------------------------------------------------+
-//| KPX_USA100_202612290908.mq5                                      |
+//| KPX_USA100_202612290919.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 29 Des 2026, 09.08 WIB - USA100 28207.75                |
+//| Mapping: 29 Des 2026, 09.19 WIB - USA100 28207.75                |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: BULLISH - Keyakinan 54%
-   Ringkasan: USA100 cenderung naik (3/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Utama di 28096.73-28133.28 (kekuatan sinyal 72% - Kuat).
-   Rencana 0: BUY 28096.73-28133.28 SL 28014.49 TP1 28257.25 TP2 28369.00 - Kekuatan sinyal 72% (Kuat)
+/* Bias: BULLISH - Keyakinan 53%
+   Ringkasan: USA100 cenderung naik (3/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Utama di 28096.73-28133.28 (kekuatan sinyal 71% - Kuat).
+   Rencana 0: BUY 28096.73-28133.28 SL 28014.49 TP1 28257.25 TP2 28369.00 - Kekuatan sinyal 71% (Kuat)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: SELL 28238.98-28275.53 SL 28357.77 TP1 28115.00 TP2 28057.75 - Kekuatan sinyal 30% (Lemah)
+   Rencana 1: SELL 28238.98-28275.53 SL 28357.77 TP1 28115.00 TP2 28057.75 - Kekuatan sinyal 31% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
    Invalidasi: Candle H1 close di bawah 28014.49
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping USA100 202612290908"
+#property description "Eksekusi otomatis mapping USA100 202612290919"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {28133.28, 28275.53};
 double   P_SL[]   = {28014.49, 28357.77};
 double   P_TP1[]  = {28257.25, 28115.00};
 double   P_TP2[]  = {28369.00, 28057.75};
-datetime P_EXP[]  = {D'2026.12.29 10:08:00', D'2026.12.29 10:08:00'};
+datetime P_EXP[]  = {D'2026.12.29 10:19:00', D'2026.12.29 10:19:00'};
 string   P_NAME[] = {"BUY Utama", "SELL Alternatif"};
-int      P_STR[]  = {72, 30};   // kekuatan sinyal %
+int      P_STR[]  = {71, 31};   // kekuatan sinyal %
 int      P_PEL[]  = {49, 45};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.29 02:00:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 28210.00;
+datetime REF_TIME   = D'2026.12.29 02:19:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 28156.75;
 double   OFFSET_MAX = 282.08;
-datetime NT_START[] = {D'2026.12.29 22:08:00'};
-datetime NT_END[]   = {D'2026.12.29 23:08:00'};
-datetime MAP_START  = D'2026.12.29 02:08:00';
-datetime MAP_END    = D'2026.12.30 02:08:00';
+datetime NT_START[] = {D'2026.12.29 22:19:00'};
+datetime NT_END[]   = {D'2026.12.29 23:19:00'};
+datetime MAP_START  = D'2026.12.29 02:19:00';
+datetime MAP_END    = D'2026.12.30 02:19:00';
 
 CTrade   trade;
 string   GVP;
