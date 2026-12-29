@@ -1,11 +1,11 @@
 //+------------------------------------------------------------------+
-//| KPX_SNP500_202612300507.mq5                                      |
+//| KPX_SNP500_202612300608.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 30 Des 2026, 05.07 WIB - SNP500 7482.00                 |
+//| Mapping: 30 Des 2026, 06.08 WIB - SNP500 7482.00                 |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: BEARISH - Keyakinan 42%
+/* Bias: BEARISH - Keyakinan 41%
    Ringkasan: SNP500 cenderung turun (4/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 7485.86-7490.14 (kekuatan sinyal 55% - Sedang).
    Rencana 0: SELL 7485.86-7490.14 SL 7499.77 TP1 7475.00 TP2 7467.00 - Kekuatan sinyal 55% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping SNP500 202612300507"
+#property description "Eksekusi otomatis mapping SNP500 202612300608"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {7490.14, 7477.14};
 double   P_SL[]   = {7499.77, 7463.23};
 double   P_TP1[]  = {7475.00, 7488.00};
 double   P_TP2[]  = {7467.00, 7500.00};
-datetime P_EXP[]  = {D'2026.12.30 06:07:00', D'2026.12.30 06:07:00'};
+datetime P_EXP[]  = {D'2026.12.30 07:08:00', D'2026.12.30 07:08:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
 int      P_STR[]  = {55, 21};   // kekuatan sinyal %
-int      P_PEL[]  = {41, 38};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
+int      P_PEL[]  = {42, 40};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
 datetime REF_TIME   = D'2026.12.29 22:00:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 7452.25;
+double   REF_PRICE  = 7452.00;
 double   OFFSET_MAX = 74.82;
-datetime NT_START[] = {D'2026.12.29 22:07:00', D'2026.12.30 18:37:00'};
-datetime NT_END[]   = {D'2026.12.29 23:07:00', D'2026.12.30 20:07:00'};
-datetime MAP_START  = D'2026.12.29 22:07:00';
-datetime MAP_END    = D'2026.12.30 22:07:00';
+datetime NT_START[] = {D'2026.12.30 18:38:00', D'2026.12.30 22:08:00'};
+datetime NT_END[]   = {D'2026.12.30 20:08:00', D'2026.12.30 23:08:00'};
+datetime MAP_START  = D'2026.12.29 23:08:00';
+datetime MAP_END    = D'2026.12.30 23:08:00';
 
 CTrade   trade;
 string   GVP;
