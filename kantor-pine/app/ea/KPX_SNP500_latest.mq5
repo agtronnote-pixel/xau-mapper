@@ -1,23 +1,23 @@
 //+------------------------------------------------------------------+
-//| KPX_SNP500_202612290919.mq5                                      |
+//| KPX_SNP500_202612291007.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 29 Des 2026, 09.19 WIB - SNP500 7480.50                 |
+//| Mapping: 29 Des 2026, 10.07 WIB - SNP500 7480.50                 |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: SIDEWAYS - Keyakinan 41%
-   Ringkasan: SNP500 bergerak dalam range (1/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Range di 7482.95-7488.55 (kekuatan sinyal 53% - Sedang).
-   Rencana 0: SELL 7482.95-7488.55 SL 7501.15 TP1 7461.25 TP2 7449.33 - Kekuatan sinyal 53% (Sedang)
+/* Bias: SIDEWAYS - Keyakinan 48%
+   Ringkasan: SNP500 bergerak dalam range (2/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Range di 7470.87-7476.47 (kekuatan sinyal 62% - Sedang).
+   Rencana 0: BUY 7470.87-7476.47 SL 7458.25 TP1 7498.00 TP2 7506.33 - Kekuatan sinyal 62% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: BUY 7470.87-7476.47 SL 7458.27 TP1 7498.00 TP2 7506.33 - Kekuatan sinyal 51% (Sedang)
+   Rencana 1: SELL 7482.95-7488.55 SL 7501.17 TP1 7461.25 TP2 7449.33 - Kekuatan sinyal 41% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di atas 7501.15
+   Invalidasi: Candle H1 close di bawah 7458.25
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping SNP500 202612290919"
+#property description "Eksekusi otomatis mapping SNP500 202612291007"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -47,23 +47,23 @@ input ulong  InpMagic         = 523281102; // Magic number (tetap per aset)
 input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
-int      P_TYPE[] = {1, 0};   // 0=BUY 1=SELL
-double   P_ELO[]  = {7482.95, 7470.87};
-double   P_EHI[]  = {7488.55, 7476.47};
-double   P_SL[]   = {7501.15, 7458.27};
-double   P_TP1[]  = {7461.25, 7498.00};
-double   P_TP2[]  = {7449.33, 7506.33};
-datetime P_EXP[]  = {D'2026.12.29 10:19:00', D'2026.12.29 10:19:00'};
-string   P_NAME[] = {"SELL Range", "BUY Range"};
-int      P_STR[]  = {53, 51};   // kekuatan sinyal %
-int      P_PEL[]  = {41, 41};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.29 02:19:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 7471.50;
+int      P_TYPE[] = {0, 1};   // 0=BUY 1=SELL
+double   P_ELO[]  = {7470.87, 7482.95};
+double   P_EHI[]  = {7476.47, 7488.55};
+double   P_SL[]   = {7458.25, 7501.17};
+double   P_TP1[]  = {7498.00, 7461.25};
+double   P_TP2[]  = {7506.33, 7449.33};
+datetime P_EXP[]  = {D'2026.12.29 11:07:00', D'2026.12.29 11:07:00'};
+string   P_NAME[] = {"BUY Range", "SELL Range"};
+int      P_STR[]  = {62, 41};   // kekuatan sinyal %
+int      P_PEL[]  = {41, 52};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
+datetime REF_TIME   = D'2026.12.29 03:00:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 7477.75;
 double   OFFSET_MAX = 74.81;
-datetime NT_START[] = {D'2026.12.29 22:19:00'};
-datetime NT_END[]   = {D'2026.12.29 23:19:00'};
-datetime MAP_START  = D'2026.12.29 02:19:00';
-datetime MAP_END    = D'2026.12.30 02:19:00';
+datetime NT_START[] = {D'2026.12.29 22:07:00'};
+datetime NT_END[]   = {D'2026.12.29 23:07:00'};
+datetime MAP_START  = D'2026.12.29 03:07:00';
+datetime MAP_END    = D'2026.12.30 03:07:00';
 
 CTrade   trade;
 string   GVP;
