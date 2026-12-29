@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping BCHUSD 202612291007", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (BCHUSD) dari mapping 2026-12-29T03:07:30.880Z (harga 186.90).
+indicator("KPX Mapping BCHUSD 202612291107", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (BCHUSD) dari mapping 2026-12-29T04:07:28.846Z (harga 186.50).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -14,10 +14,9 @@ var bool drawn = false
 if barstate.islast and not drawn
     drawn := true
     if showLevels
-        drawLine(190.40, color.red, "R Swing high H1", false)
         drawLine(188.00, color.red, "R Angka bulat", false)
         drawLine(187.47, color.red, "R R1 harian", false)
-        drawLine(186.90, color.green, "S High kemarin (PDH)", false)
+        drawLine(186.90, color.red, "R High kemarin (PDH)", false)
         drawLine(186.00, color.green, "S Angka bulat", false)
         drawLine(183.13, color.gray, "P Pivot harian", false)
         drawLine(182.20, color.green, "S Swing high H1", false)
@@ -25,17 +24,17 @@ if barstate.islast and not drawn
         drawLine(179.37, color.green, "S S1 harian", false)
         drawLine(178.80, color.green, "S Low kemarin (PDL)", false)
     if showPlans
-        box.new(bar_index - 20, 186.35 + offset, bar_index + 40, 185.65 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Range 58%", text_color=color.green, text_size=size.small)
-        drawLine(184.09, color.red, "SL BUY", true)
+        box.new(bar_index - 20, 186.34 + offset, bar_index + 40, 185.66 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Range 57%", text_color=color.green, text_size=size.small)
+        drawLine(184.14, color.red, "SL BUY", true)
         drawLine(188.00, color.blue, "TP1 BUY", true)
-        drawLine(190.40, color.blue, "TP2 BUY", true)
-        box.new(bar_index - 20, 187.82 + offset, bar_index + 40, 187.12 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Range 43%", text_color=color.red, text_size=size.small)
-        drawLine(189.38, color.red, "SL SELL", true)
-        drawLine(184.61, color.blue, "TP1 SELL", true)
+        drawLine(191.58, color.blue, "TP2 BUY", true)
+        box.new(bar_index - 20, 187.24 + offset, bar_index + 40, 186.56 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Range 44%", text_color=color.red, text_size=size.small)
+        drawLine(188.76, color.red, "SL SELL", true)
+        drawLine(184.11, color.blue, "TP1 SELL", true)
         drawLine(183.13, color.blue, "TP2 SELL", true)
 
-inZone0 = close >= 185.65 + offset and close <= 186.35 + offset
+inZone0 = close >= 185.66 + offset and close <= 186.34 + offset
 alertcondition(inZone0 and not inZone0[1], "KPX BUY Range: masuk zona", "BCHUSD masuk zona BUY {{close}} - EA entry")
-inZone1 = close >= 187.12 + offset and close <= 187.82 + offset
+inZone1 = close >= 186.56 + offset and close <= 187.24 + offset
 alertcondition(inZone1 and not inZone1[1], "KPX SELL Range: masuk zona", "BCHUSD masuk zona SELL {{close}} - EA entry")
 plot(na, "KPX")
