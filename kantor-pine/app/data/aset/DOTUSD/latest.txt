@@ -1,33 +1,33 @@
-📊 MAPPING DOTUSD — Rab, 30 Des 2026, 03.07 WIB
-Harga: 0.51700 | Bias: BEARISH (41%)
+📊 MAPPING DOTUSD — Rab, 30 Des 2026, 04.07 WIB
+Harga: 0.51700 | Bias: BEARISH (45%)
 
 ➡️ KEPUTUSAN: SELL
 SELL di 0.51887–0.52113 saat harga menyentuh zona.
-💪 Kekuatan 58% (Sedang)
+💪 Kekuatan 62% (Sedang) · Peluang TP1 duluan 54% (16 sampel backtest)
 ✓ trend H1 & harian turun
 ❌ Batal bila candle H1 close di atas 0.52621.
 ⚠️ Hindari entry ±45 menit di sekitar FOMC Meeting Minutes (02.00 WIB).
 
 🎯 Utama: SELL 0.51887–0.52113
-💪 Kekuatan sinyal: 58% (Sedang) | RR 1:1.13
-SL 0.52621 | TP1 0.51300 | TP2 0.50900 | s/d 11.07 WIB
+💪 Kekuatan sinyal: 62% (Sedang) · peluang 54% | RR 1:1.13
+SL 0.52621 | TP1 0.51300 | TP2 0.50900 | s/d 12.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: BUY 0.51387–0.51613
-💪 Kekuatan sinyal: 32% (Lemah) · peluang 33% | RR 1:1.18
-SL 0.50879 | TP1 0.52233 | TP2 0.52700 | s/d 11.07 WIB
+💪 Kekuatan sinyal: 28% (Lemah) · peluang 33% | RR 1:1.18
+SL 0.50879 | TP1 0.52233 | TP2 0.52700 | s/d 12.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (03.22): 0.51702
-+1 jam (04.07): 0.51690
-+4 jam (07.07): 0.51653
-+24 jam (03.07): 0.51484
++15 mnt (04.22): 0.51703
++1 jam (05.07): 0.51689
++4 jam (08.07): 0.51650
++24 jam (04.07): 0.51471
 
 🕒 Jadwal
-03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+04.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 38%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
@@ -35,6 +35,7 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–01.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 01.37–03.07 NO TRADE: Sekitar rilis FOMC Meeting Minutes (02.00 WIB)
+03.07–04.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 
 🧱 Level: R 0.53567 · R 0.53400 · R 0.52700 · R 0.52400 · P 0.52233 · R 0.52000 · S 0.51500 · S 0.51300 · S 0.51067 · S 0.50900
 ❌ Invalidasi: Candle H1 close di atas 0.52621
