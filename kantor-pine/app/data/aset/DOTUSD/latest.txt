@@ -1,35 +1,36 @@
-📊 MAPPING DOTUSD — Rab, 30 Des 2026, 11.07 WIB
-Harga: 0.51800 | Bias: BEARISH (53%)
+📊 MAPPING DOTUSD — Rab, 30 Des 2026, 12.07 WIB
+Harga: 0.52400 | Bias: SIDEWAYS (39%)
 
-➡️ KEPUTUSAN: SELL
-SELL di 0.51823–0.52043 saat harga menyentuh zona.
-💪 Kekuatan 69% (Sedang)
+➡️ KEPUTUSAN: TUNGGU
+Sinyal lemah (48%). Pantau zona SELL 0.52461–0.52673, jangan paksa entry.
+💪 Kekuatan 48% (Lemah)
 ✓ trend H1 & harian turun
-✓ momentum jual (RSI H1 46)
 ✓ dolar & yield riil menguat
-❌ Batal bila candle H1 close di atas 0.52538.
+✕ Penghambat: momentum beli (RSI H1 55)
+✕ Penghambat: struktur range
+❌ Batal bila candle H1 close di atas 0.53149.
 ⚠️ Hindari entry ±45 menit di sekitar FOMC Meeting Minutes (02.00 WIB).
 
-🎯 Utama: SELL 0.51823–0.52043
-💪 Kekuatan sinyal: 69% (Sedang) | RR 1:1.05
-SL 0.52538 | TP1 0.51300 | TP2 0.50118 | s/d 19.07 WIB
+🎯 Range: SELL 0.52461–0.52673
+💪 Kekuatan sinyal: 48% (Lemah) | RR 1:1.09
+SL 0.53149 | TP1 0.51933 | TP2 0.51500 | s/d 20.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 0.51390–0.51610
-💪 Kekuatan sinyal: 21% (Lemah) · peluang 32% | RR 1:1.32
-SL 0.50895 | TP1 0.52300 | TP2 0.52700 | s/d 19.07 WIB
+🎯 Range: BUY 0.51827–0.52039
+💪 Kekuatan sinyal: 41% (Lemah) | RR 1:1.09
+SL 0.51351 | TP1 0.52567 | TP2 0.53000 | s/d 20.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (11.22): 0.51802
-+1 jam (12.07): 0.51783
-+4 jam (15.07): 0.51730
-+24 jam (11.07): 0.51501
++15 mnt (12.22): 0.52400
++1 jam (13.07): 0.52396
++4 jam (16.07): 0.52383
++24 jam (12.07): 0.52329
 
 🕒 Jadwal
-11.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 35%
+12.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 35%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
@@ -37,10 +38,10 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 01.37–03.07 NO TRADE: Sekitar rilis FOMC Meeting Minutes (02.00 WIB)
 03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 05.07–07.07 WAIT: Likuiditas rendah
-07.07–11.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 35%
+07.07–12.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 35%
 
-🧱 Level: R 0.52700 · R 0.52500 · R 0.52300 · P 0.51933 · S 0.51500 · S 0.51300
-❌ Invalidasi: Candle H1 close di atas 0.52538
+🧱 Level: R 0.53000 · R 0.52700 · R 0.52567 · S 0.52300 · P 0.51933 · S 0.51500 · S 0.51300 · S 0.51167
+❌ Invalidasi: Candle H1 close di atas 0.53149
 ⚠️ Rilis berdampak tinggi: FOMC Meeting Minutes 02.00 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · DOTUSD · Bukan nasihat keuangan, selalu pakai SL.
