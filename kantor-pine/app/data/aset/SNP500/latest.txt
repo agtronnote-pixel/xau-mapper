@@ -1,46 +1,46 @@
-📊 MAPPING SNP500 — Rab, 30 Des 2026, 07.07 WIB
-Harga: 7482.00 | Bias: BEARISH (42%)
+📊 MAPPING SNP500 — Rab, 30 Des 2026, 07.24 WIB
+Harga: 7450.25 | Bias: BEARISH (56%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (56%). Pantau zona SELL 7485.88–7490.12, jangan paksa entry.
-💪 Kekuatan 56% (Sedang) · Peluang TP1 duluan 42% (64 sampel backtest)
+Sinyal kuat (73%). Pantau zona SELL 7457.21–7461.45, jangan paksa entry.
+💪 Kekuatan 73% (Kuat) · Peluang TP1 duluan 47% (142 sampel backtest)
+✓ struktur lower high/lower low
 ✓ momentum jual (RSI H1 40)
 ✓ dolar & yield riil menguat
-✓ berita cenderung negatif untuk emas
-❌ Batal bila candle H1 close di atas 7499.67.
+❌ Batal bila candle H1 close di atas 7471.
 ⚠️ Hindari entry ±45 menit di sekitar FOMC Meeting Minutes (02.00 WIB).
 
-🎯 Utama: SELL 7485.88–7490.12
-💪 Kekuatan sinyal: 56% (Sedang) · peluang 42% | RR 1:1.11
-SL 7499.67 | TP1 7475.00 | TP2 7467.00 | s/d 15.07 WIB
+🎯 Utama: SELL 7457.21–7461.45
+💪 Kekuatan sinyal: 73% (Kuat) · peluang 47% | RR 1:1.83
+SL 7471.00 | TP1 7438.00 | TP2 7430.67 | s/d 15.24 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 7472.88–7477.12
-💪 Kekuatan sinyal: 20% (Lemah) · peluang 40% | RR 1:1.11
-SL 7463.33 | TP1 7488.00 | TP2 7500.00 | s/d 15.07 WIB
+🎯 Alternatif: BUY 7435.88–7440.12
+💪 Kekuatan sinyal: 22% (Lemah) · peluang 40% | RR 1:1.83
+SL 7426.33 | TP1 7459.33 | TP2 7467.00 | s/d 15.24 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (07.22): 7481.96
-+1 jam (08.07): 7481.75
-+4 jam (11.07): 7481.31
-+24 jam (07.07): 7480.12
++15 mnt (07.39): 7450.18
++1 jam (08.24): 7449.86
++4 jam (11.24): 7449.17
++24 jam (07.24): 7447.31
 
 🕒 Jadwal
-07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 44%
-15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 45%
-20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 47%
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 47%
-00.07–01.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 35%
-01.37–03.07 NO TRADE: Sekitar rilis FOMC Meeting Minutes (02.00 WIB)
-03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 35%
-05.07–06.07 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
-06.07–07.07 WAIT: Likuiditas rendah
+07.24–15.24 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 44%
+15.24–20.24 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 45%
+20.24–22.24 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 47%
+22.24–00.24 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 47%
+00.24–01.24 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 35%
+01.24–02.54 NO TRADE: Sekitar rilis FOMC Meeting Minutes (02.00 WIB)
+02.54–05.24 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 35%
+05.24–06.24 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
+06.24–07.24 WAIT: Likuiditas rendah
 
-🧱 Level: R 7500.00 · R 7488.00 · S 7480.67 · S 7475.00 · S 7467.00 · P 7459.33 · S 7450.00 · S 7438.00 · S 7430.67
-❌ Invalidasi: Candle H1 close di atas 7499.67
-⚠️ Harga spot & candle berbeda 31.50 — cek sumber data · Rilis berdampak tinggi: FOMC Meeting Minutes 02.00 WIB · Agent tanpa data cukup: Clara
+🧱 Level: R 7488.00 · R 7480.67 · R 7475.00 · R 7467.00 · P 7459.33 · S 7450.00 · S 7438.00 · S 7430.67 · S 7425.00
+❌ Invalidasi: Candle H1 close di atas 7471
+⚠️ Rilis berdampak tinggi: FOMC Meeting Minutes 02.00 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · SNP500 · Bukan nasihat keuangan, selalu pakai SL.

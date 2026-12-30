@@ -1,5 +1,5 @@
-📊 MAPPING DOGEUSD — Rab, 30 Des 2026, 07.07 WIB
-Harga: 0.046290 | Bias: BEARISH (46%)
+📊 MAPPING DOGEUSD — Rab, 30 Des 2026, 07.24 WIB
+Harga: 0.046320 | Bias: BEARISH (46%)
 
 ➡️ KEPUTUSAN: TUNGGU
 Sistem belum punya keunggulan teruji di DOGEUSD (uji backtest -0.16R per trade). Pakai sebagai peta level saja — zona SELL 0.046363–0.046537.
@@ -11,31 +11,31 @@ Sistem belum punya keunggulan teruji di DOGEUSD (uji backtest -0.16R per trade).
 
 🎯 Utama: SELL 0.046363–0.046537
 💪 Kekuatan sinyal: 61% (Sedang) · peluang 40% | RR 1:1.11
-SL 0.046929 | TP1 0.045920 | TP2 0.045353 | s/d 15.07 WIB
+SL 0.046929 | TP1 0.045920 | TP2 0.045353 | s/d 15.24 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: BUY 0.045833–0.046007
 💪 Kekuatan sinyal: 29% (Lemah) · peluang 30% | RR 1:1.11
-SL 0.045441 | TP1 0.046450 | TP2 0.046820 | s/d 15.07 WIB
+SL 0.045441 | TP1 0.046450 | TP2 0.046820 | s/d 15.24 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (07.22): 0.046292
-+1 jam (08.07): 0.046280
-+4 jam (11.07): 0.046244
-+24 jam (07.07): 0.046084
++15 mnt (07.39): 0.046322
++1 jam (08.24): 0.046310
++4 jam (11.24): 0.046274
++24 jam (07.24): 0.046113
 
 🕒 Jadwal
-07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 36%
-15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
-20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
-00.07–01.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-01.37–03.07 NO TRADE: Sekitar rilis FOMC Meeting Minutes (02.00 WIB)
-03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.07–07.07 WAIT: Likuiditas rendah
+07.24–15.24 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 36%
+15.24–20.24 ENTRY: Sesi London: entry saat zona tersentuh
+20.24–22.24 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
+22.24–00.24 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
+00.24–01.24 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+01.24–02.54 NO TRADE: Sekitar rilis FOMC Meeting Minutes (02.00 WIB)
+02.54–05.24 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+05.24–07.24 WAIT: Likuiditas rendah
 
 🧱 Level: R 0.047900 · R 0.047533 · R 0.046820 · P 0.046627 · R 0.046450 · S 0.046250 · S 0.045920 · S 0.045720 · S 0.045353
 ❌ Invalidasi: Candle H1 close di atas 0.046929

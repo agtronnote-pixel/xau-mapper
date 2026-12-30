@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping BCHUSD 202612300707", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (BCHUSD) dari mapping 2026-12-30T00:07:28.604Z (harga 178.90).
+indicator("KPX Mapping BCHUSD 202612300724", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (BCHUSD) dari mapping 2026-12-30T00:24:19.717Z (harga 179.20).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -21,7 +21,7 @@ if barstate.islast and not drawn
         drawLine(180.60, color.red, "R Swing low H1", false)
         drawLine(180.00, color.red, "R Swing high H1", false)
         drawLine(179.60, color.red, "R Swing low H1", false)
-        drawLine(179.00, color.red, "R Angka bulat", false)
+        drawLine(179.00, color.green, "S Angka bulat", false)
         drawLine(177.70, color.green, "S Low kemarin (PDL)", false)
         drawLine(175.33, color.green, "S S1 harian", false)
     if showPlans
@@ -29,7 +29,7 @@ if barstate.islast and not drawn
         drawLine(181.16, color.red, "SL SELL", true)
         drawLine(177.70, color.blue, "TP1 SELL", true)
         drawLine(175.33, color.blue, "TP2 SELL", true)
-        box.new(bar_index - 20, 177.98 + offset, bar_index + 40, 177.42 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 11%", text_color=color.green, text_size=size.small)
+        box.new(bar_index - 20, 177.98 + offset, bar_index + 40, 177.42 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 12%", text_color=color.green, text_size=size.small)
         drawLine(176.14, color.red, "SL BUY", true)
         drawLine(179.60, color.blue, "TP1 BUY", true)
         drawLine(180.60, color.blue, "TP2 BUY", true)

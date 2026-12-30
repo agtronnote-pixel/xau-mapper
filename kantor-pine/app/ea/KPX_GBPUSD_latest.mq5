@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//| KPX_GBPUSD_202612300707.mq5                                      |
+//| KPX_GBPUSD_202612300724.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 30 Des 2026, 07.07 WIB - GBPUSD 1.27293                 |
+//| Mapping: 30 Des 2026, 07.24 WIB - GBPUSD 1.27293                 |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
@@ -17,7 +17,7 @@
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping GBPUSD 202612300707"
+#property description "Eksekusi otomatis mapping GBPUSD 202612300724"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {1.27532, 1.27278};
 double   P_SL[]   = {1.27674, 1.27072};
 double   P_TP1[]  = {1.27246, 1.27500};
 double   P_TP2[]  = {1.27028, 1.27670};
-datetime P_EXP[]  = {D'2026.12.30 08:07:00', D'2026.12.30 08:07:00'};
+datetime P_EXP[]  = {D'2026.12.30 08:24:00', D'2026.12.30 08:24:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
 int      P_STR[]  = {80, 12};   // kekuatan sinyal %
 int      P_PEL[]  = {-1, -1};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.30 00:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 1.27293;
+datetime REF_TIME   = D'2026.12.30 00:24:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 1.27303;
 double   OFFSET_MAX = 0.01273;
-datetime NT_START[] = {D'2026.12.30 18:37:00'};
-datetime NT_END[]   = {D'2026.12.30 20:07:00'};
-datetime MAP_START  = D'2026.12.30 00:07:00';
-datetime MAP_END    = D'2026.12.31 00:07:00';
+datetime NT_START[] = {D'2026.12.30 18:24:00'};
+datetime NT_END[]   = {D'2026.12.30 19:54:00'};
+datetime MAP_START  = D'2026.12.30 00:24:00';
+datetime MAP_END    = D'2026.12.31 00:24:00';
 
 CTrade   trade;
 string   GVP;
