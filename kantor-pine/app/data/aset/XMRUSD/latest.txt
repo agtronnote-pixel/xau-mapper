@@ -1,35 +1,33 @@
-📊 MAPPING XMRUSD — Rab, 30 Des 2026, 21.07 WIB
-Harga: 397.66 | Bias: SIDEWAYS (32%)
+📊 MAPPING XMRUSD — Rab, 30 Des 2026, 22.07 WIB
+Harga: 394.09 | Bias: BEARISH (36%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal lemah (47%). Pantau zona SELL 399.77–401.83, jangan paksa entry.
-💪 Kekuatan 47% (Lemah) · Peluang TP1 duluan 51% (141 sampel backtest)
-✓ momentum jual (RSI H1 49)
+Sinyal sedang (55%). Pantau zona SELL 394.74–396.94, jangan paksa entry.
+💪 Kekuatan 55% (Sedang) · Peluang TP1 duluan 48% (149 sampel backtest)
+✓ momentum jual (RSI H1 44)
 ✓ dolar & yield riil menguat
-✕ Penghambat: struktur higher high/higher low
-❌ Batal bila candle H1 close di atas 406.47.
+❌ Batal bila candle H1 close di atas 401.88.
 ⚠️ Hindari entry ±45 menit di sekitar FOMC Meeting Minutes (02.00 WIB).
 
-🎯 Range: SELL 399.77–401.83
-💪 Kekuatan sinyal: 47% (Lemah) · peluang 51% | RR 1:1.18
-SL 406.47 | TP1 394.11 | TP2 390.87 | s/d 05.07 WIB
+🎯 Utama: SELL 394.74–396.94
+💪 Kekuatan sinyal: 55% (Sedang) · peluang 48% | RR 1:1.09
+SL 401.88 | TP1 389.25 | TP2 377.72 | s/d 06.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: BUY 394.81–396.87
-💪 Kekuatan sinyal: 43% (Lemah) · peluang 51% | RR 1:1.16
-SL 390.17 | TP1 402.42 | TP2 406.22 | s/d 05.07 WIB
+🎯 Alternatif: BUY 391.40–393.60
+💪 Kekuatan sinyal: 35% (Lemah) · peluang 56% | RR 1:1.37
+SL 386.46 | TP1 400.80 | TP2 406.22 | s/d 06.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (21.22): 397.67
-+1 jam (22.07): 397.68
-+4 jam (01.07): 397.75
-+24 jam (21.07): 397.41
++15 mnt (22.22): 394.15
++1 jam (23.07): 394.17
++4 jam (02.07): 394.46
++24 jam (22.07): 393.02
 
 🕒 Jadwal
-21.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 55%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 55%
 00.07–01.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 53%
 01.37–03.07 NO TRADE: Sekitar rilis FOMC Meeting Minutes (02.00 WIB)
@@ -37,10 +35,10 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 50%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 44%
-20.07–21.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 55%
+20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 55%
 
-🧱 Level: R 408.76 · R 406.22 · R 402.42 · R 400.80 · S 397.50 · P 395.84 · S 394.11 · S 390.87 · S 389.25
-❌ Invalidasi: Candle H1 close di atas 406.47
+🧱 Level: R 408.76 · R 406.22 · R 402.42 · R 400.80 · R 397.50 · P 395.84 · R 394.11 · S 392.50 · S 390.87 · S 389.25
+❌ Invalidasi: Candle H1 close di atas 401.88
 ⚠️ Rilis berdampak tinggi: FOMC Meeting Minutes 02.00 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · XMRUSD · Bukan nasihat keuangan, selalu pakai SL.
