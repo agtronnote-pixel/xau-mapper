@@ -1,45 +1,43 @@
-📊 MAPPING BTCUSD — Kam, 31 Des 2026, 02.07 WIB
-Harga: 48350.75 | Bias: BEARISH (50%)
+📊 MAPPING BTCUSD — Kam, 31 Des 2026, 03.08 WIB
+Harga: 48404.60 | Bias: BEARISH (59%)
 
-➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (64%). Pantau zona SELL 48468.68–48625.54, jangan paksa entry.
-💪 Kekuatan 64% (Sedang) · Peluang TP1 duluan 43% (108 sampel backtest)
+➡️ KEPUTUSAN: SELL
+SELL di 48477.69–48616.53 saat harga menyentuh zona.
+💪 Kekuatan 76% (Kuat) · Peluang TP1 duluan 50% (249 sampel backtest)
 ✓ trend H1 & harian turun
-✓ momentum jual (RSI H1 44)
+✓ momentum jual (RSI H1 47)
 ✓ dolar & yield riil menguat
-❌ Batal bila candle H1 close di atas 48978.48.
-⚠️ Hindari entry ±45 menit di sekitar FOMC Meeting Minutes (02.00 WIB).
+❌ Batal bila candle H1 close di atas 48928.93.
 
-🎯 Utama: SELL 48468.68–48625.54
-💪 Kekuatan sinyal: 64% (Sedang) · peluang 43% | RR 1:1.49
-SL 48978.48 | TP1 47905.50 | TP2 47440.39 | s/d 10.07 WIB
+🎯 Utama: SELL 48477.69–48616.53
+💪 Kekuatan sinyal: 76% (Kuat) · peluang 50% | RR 1:1.5
+SL 48928.93 | TP1 47974.38 | TP2 47735.60 | s/d 11.08 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 48171.57–48328.43
-💪 Kekuatan sinyal: 28% (Lemah) · peluang 43% | RR 1:1.46
-SL 47818.63 | TP1 48880.41 | TP2 49299.99 | s/d 10.07 WIB
+🎯 Alternatif: BUY 48128.67–48267.51
+💪 Kekuatan sinyal: 27% (Lemah) · peluang 43% | RR 1:1.45
+SL 47816.27 | TP1 48750.00 | TP2 49004.78 | s/d 11.08 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (02.22): 48351.98
-+1 jam (03.07): 48336.78
-+4 jam (06.07): 48299.66
-+24 jam (02.07): 48122.95
++15 mnt (03.23): 48405.47
++1 jam (04.08): 48392.23
++4 jam (07.08): 48356.62
++24 jam (03.08): 48181.02
 
 🕒 Jadwal
-02.07–03.07 NO TRADE: Sekitar rilis FOMC Meeting Minutes (02.00 WIB)
-03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 39%
-05.07–07.07 WAIT: Likuiditas rendah
-07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 43%
-15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 53%
-20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 49%
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 49%
-00.07–02.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 39%
+03.08–05.08 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 40%
+05.08–07.08 WAIT: Likuiditas rendah
+07.08–15.08 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 44%
+15.08–20.08 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 52%
+20.08–22.08 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 49%
+22.08–00.08 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 49%
+00.08–03.08 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 40%
 
-🧱 Level: R 49299.99 · R 49004.78 · R 48880.41 · R 48547.11 · P 48370.19 · S 48250.00 · S 47905.50 · S 47735.60 · S 47440.39
-❌ Invalidasi: Candle H1 close di atas 48978.48
-⚠️ Rilis berdampak tinggi: FOMC Meeting Minutes 02.00 WIB · Agent tanpa data cukup: Clara
+🧱 Level: R 49299.99 · R 49004.78 · R 48880.41 · R 48750.00 · R 48547.11 · P 48370.19 · S 48198.09 · S 47735.60 · S 47440.39
+❌ Invalidasi: Candle H1 close di atas 48928.93
+⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · BTCUSD · Bukan nasihat keuangan, selalu pakai SL.
