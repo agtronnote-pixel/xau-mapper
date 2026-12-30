@@ -1,35 +1,36 @@
-📊 MAPPING SOLUSD — Rab, 30 Des 2026, 09.07 WIB
-Harga: 59.360 | Bias: BEARISH (51%)
+📊 MAPPING SOLUSD — Rab, 30 Des 2026, 10.07 WIB
+Harga: 59.480 | Bias: BEARISH (52%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sistem belum punya keunggulan teruji di SOLUSD (uji backtest -0.02R per trade). Pakai sebagai peta level saja — zona SELL 59.399–59.581.
-💪 Kekuatan 64% (Sedang) · Peluang TP1 duluan 47% (37 sampel backtest)
+Sistem belum punya keunggulan teruji di SOLUSD (uji backtest -0.02R per trade). Pakai sebagai peta level saja — zona SELL 59.594–59.786.
+💪 Kekuatan 65% (Sedang) · Peluang TP1 duluan 47% (37 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ struktur lower high/lower low
-✕ Penghambat: momentum beli (RSI H1 49)
-❌ Batal bila candle H1 close di atas 59.992.
+✓ dolar & yield riil menguat
+✕ Penghambat: momentum beli (RSI H1 50)
+❌ Batal bila candle H1 close di atas 60.217.
 ⚠️ Hindari entry ±45 menit di sekitar FOMC Meeting Minutes (02.00 WIB).
 
-🎯 Utama: SELL 59.399–59.581
-💪 Kekuatan sinyal: 64% (Sedang) · peluang 47% | RR 1:1.1
-SL 59.992 | TP1 58.940 | TP2 58.680 | s/d 17.07 WIB
+🎯 Utama: SELL 59.594–59.786
+💪 Kekuatan sinyal: 65% (Sedang) · peluang 47% | RR 1:1.42
+SL 60.217 | TP1 58.940 | TP2 58.510 | s/d 18.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 58.849–59.031
-💪 Kekuatan sinyal: 26% (Lemah) · peluang 43% | RR 1:1.1
-SL 58.438 | TP1 59.490 | TP2 59.830 | s/d 17.07 WIB
+🎯 Alternatif: BUY 59.224–59.416
+💪 Kekuatan sinyal: 27% (Lemah) · peluang 43% | RR 1:1.39
+SL 58.793 | TP1 60.050 | TP2 60.470 | s/d 18.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (09.22): 59.363
-+1 jam (10.07): 59.349
-+4 jam (13.07): 59.319
-+24 jam (09.07): 59.306
++15 mnt (10.22): 59.483
++1 jam (11.07): 59.468
++4 jam (14.07): 59.436
++24 jam (10.07): 59.422
 
 🕒 Jadwal
-09.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 49%
+10.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 49%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 43%
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 47%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 47%
@@ -37,10 +38,10 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 01.37–03.07 NO TRADE: Sekitar rilis FOMC Meeting Minutes (02.00 WIB)
 03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 43%
 05.07–07.07 WAIT: Likuiditas rendah
-07.07–09.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 49%
+07.07–10.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 49%
 
 🧱 Level: R 60.470 · R 60.300 · R 60.050 · R 59.830 · R 59.690 · P 59.490 · S 59.320 · S 58.940 · S 58.680 · S 58.510
-❌ Invalidasi: Candle H1 close di atas 59.992
+❌ Invalidasi: Candle H1 close di atas 60.217
 ⚠️ Rilis berdampak tinggi: FOMC Meeting Minutes 02.00 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · SOLUSD · Bukan nasihat keuangan, selalu pakai SL.
