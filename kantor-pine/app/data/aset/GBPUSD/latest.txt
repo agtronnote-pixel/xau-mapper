@@ -1,47 +1,46 @@
-📊 MAPPING GBPUSD — Rab, 30 Des 2026, 14.49 WIB
-Harga: 1.27293 | Bias: BEARISH (64%)
+📊 MAPPING GBPUSD — Rab, 30 Des 2026, 15.07 WIB
+Harga: 1.27293 | Bias: BEARISH (58%)
 
 ➡️ KEPUTUSAN: SELL
 SELL di 1.27326–1.2736 saat harga menyentuh zona.
-💪 Kekuatan 81% (Kuat)
-✓ momentum jual (RSI H1 32)
+💪 Kekuatan 75% (Kuat)
 ✓ trend H1 & harian turun
 ✓ struktur lower high/lower low
+✓ dolar & yield riil menguat
 ✕ Penghambat: berita cenderung positif untuk emas
-❌ Batal bila candle H1 close di atas 1.27435.
+❌ Batal bila candle H1 close di atas 1.27437.
 ⚠️ Hindari entry ±45 menit di sekitar FOMC Meeting Minutes (02.00 WIB).
 
 🎯 Utama: SELL 1.27326–1.27360
-💪 Kekuatan sinyal: 81% (Kuat) | RR 1:1.05
-SL 1.27435 | TP1 1.27246 | TP2 1.27016 | s/d 22.49 WIB
+💪 Kekuatan sinyal: 75% (Kuat) | RR 1:1.03
+SL 1.27437 | TP1 1.27246 | TP2 1.27016 | s/d 23.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: BUY 1.27229–1.27263
-💪 Kekuatan sinyal: 8% (Lemah) · peluang 42% | RR 1:1.05
-SL 1.27154 | TP1 1.27343 | TP2 1.27439 | s/d 22.49 WIB
+💪 Kekuatan sinyal: 14% (Lemah) · peluang 42% | RR 1:1.03
+SL 1.27152 | TP1 1.27343 | TP2 1.27439 | s/d 23.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (15.04): 1.27294
-+1 jam (15.49): 1.27290
-+4 jam (18.49): 1.27285
-+24 jam (14.49): 1.27275
++15 mnt (15.22): 1.27293
++1 jam (16.07): 1.27291
++4 jam (19.07): 1.27287
++24 jam (15.07): 1.27280
 
 🕒 Jadwal
-14.49–15.19 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 45%
-15.19–20.19 ENTRY: Sesi London: entry saat zona tersentuh
-20.19–22.19 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
-22.19–00.19 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
-00.19–01.19 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-01.19–02.49 NO TRADE: Sekitar rilis FOMC Meeting Minutes (02.00 WIB)
-02.49–05.19 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.19–07.19 WAIT: Likuiditas rendah
-07.19–14.49 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 45%
+15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
+20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
+22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
+00.07–01.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+01.37–03.07 NO TRADE: Sekitar rilis FOMC Meeting Minutes (02.00 WIB)
+03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+05.07–07.07 WAIT: Likuiditas rendah
+07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 45%
 
 🧱 Level: R 1.28059 · R 1.28002 · R 1.27829 · R 1.27707 · P 1.27537 · R 1.27500 · R 1.27439 · R 1.27343 · S 1.27246 · S 1.27223 · S 1.27016
-❌ Invalidasi: Candle H1 close di atas 1.27435
+❌ Invalidasi: Candle H1 close di atas 1.27437
 ⚠️ Rilis berdampak tinggi: FOMC Meeting Minutes 02.00 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · GBPUSD · Bukan nasihat keuangan, selalu pakai SL.
