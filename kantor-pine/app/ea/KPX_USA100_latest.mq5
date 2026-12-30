@@ -1,23 +1,23 @@
 //+------------------------------------------------------------------+
-//| KPX_USA100_202612301407.mq5                                      |
+//| KPX_USA100_202612301449.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 30 Des 2026, 14.07 WIB - USA100 28109.75                |
+//| Mapping: 30 Des 2026, 14.49 WIB - USA100 28109.75                |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: SIDEWAYS - Keyakinan 32%
-   Ringkasan: USA100 bergerak dalam range (1/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Range di 28062.38-28093.96 (kekuatan sinyal 47% - Lemah).
-   Rencana 0: BUY 28062.38-28093.96 SL 27991.33 TP1 28193.58 TP2 28238.50 - Kekuatan sinyal 47% (Lemah)
+/* Bias: SIDEWAYS - Keyakinan 33%
+   Ringkasan: USA100 bergerak dalam range (1/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Range di 28114.46-28146.04 (kekuatan sinyal 52% - Sedang).
+   Rencana 0: SELL 28114.46-28146.04 SL 28217.09 TP1 28000.00 TP2 27894.08 - Kekuatan sinyal 52% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: SELL 28114.46-28146.04 SL 28217.09 TP1 28000.00 TP2 27894.08 - Kekuatan sinyal 45% (Lemah)
+   Rencana 1: BUY 28062.38-28093.96 SL 27991.33 TP1 28169.50 TP2 28262.25 - Kekuatan sinyal 39% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di bawah 27991.33
+   Invalidasi: Candle H1 close di atas 28217.09
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping USA100 202612301407"
+#property description "Eksekusi otomatis mapping USA100 202612301449"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -47,23 +47,23 @@ input ulong  InpMagic         = 524706306; // Magic number (tetap per aset)
 input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
-int      P_TYPE[] = {0, 1};   // 0=BUY 1=SELL
-double   P_ELO[]  = {28062.38, 28114.46};
-double   P_EHI[]  = {28093.96, 28146.04};
-double   P_SL[]   = {27991.33, 28217.09};
-double   P_TP1[]  = {28193.58, 28000.00};
-double   P_TP2[]  = {28238.50, 27894.08};
-datetime P_EXP[]  = {D'2026.12.30 15:07:00', D'2026.12.30 15:07:00'};
-string   P_NAME[] = {"BUY Range", "SELL Range"};
-int      P_STR[]  = {47, 45};   // kekuatan sinyal %
-int      P_PEL[]  = {59, 59};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.30 07:00:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 28128.50;
+int      P_TYPE[] = {1, 0};   // 0=BUY 1=SELL
+double   P_ELO[]  = {28114.46, 28062.38};
+double   P_EHI[]  = {28146.04, 28093.96};
+double   P_SL[]   = {28217.09, 27991.33};
+double   P_TP1[]  = {28000.00, 28169.50};
+double   P_TP2[]  = {27894.08, 28262.25};
+datetime P_EXP[]  = {D'2026.12.30 15:49:00', D'2026.12.30 15:49:00'};
+string   P_NAME[] = {"SELL Range", "BUY Range"};
+int      P_STR[]  = {52, 39};   // kekuatan sinyal %
+int      P_PEL[]  = {56, 45};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
+datetime REF_TIME   = D'2026.12.30 07:49:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 28089.25;
 double   OFFSET_MAX = 281.10;
-datetime NT_START[] = {D'2026.12.30 18:37:00', D'2026.12.30 22:07:00'};
-datetime NT_END[]   = {D'2026.12.30 20:07:00', D'2026.12.30 23:07:00'};
-datetime MAP_START  = D'2026.12.30 07:07:00';
-datetime MAP_END    = D'2026.12.31 07:07:00';
+datetime NT_START[] = {D'2026.12.30 18:19:00', D'2026.12.30 22:19:00'};
+datetime NT_END[]   = {D'2026.12.30 19:49:00', D'2026.12.30 23:19:00'};
+datetime MAP_START  = D'2026.12.30 07:49:00';
+datetime MAP_END    = D'2026.12.31 07:49:00';
 
 CTrade   trade;
 string   GVP;
