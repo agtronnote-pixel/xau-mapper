@@ -1,35 +1,36 @@
-📊 MAPPING BCHUSD — Kam, 31 Des 2026, 00.07 WIB
-Harga: 182.70 | Bias: BULLISH (38%)
+📊 MAPPING BCHUSD — Kam, 31 Des 2026, 01.07 WIB
+Harga: 181.60 | Bias: SIDEWAYS (37%)
 
-➡️ KEPUTUSAN: BUY
-BUY di 181.83–182.57 saat harga menyentuh zona.
-💪 Kekuatan 55% (Sedang) · Peluang TP1 duluan 50% (89 sampel backtest)
+➡️ KEPUTUSAN: TUNGGU
+Sinyal lemah (48%). Pantau zona BUY 180.64–181.36, jangan paksa entry.
+💪 Kekuatan 48% (Lemah) · Peluang TP1 duluan 42% (91 sampel backtest)
 ✓ struktur higher high/higher low
 ✓ trend H1 & harian naik
 ✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di bawah 180.18.
+✕ Penghambat: momentum jual (RSI H1 46)
+❌ Batal bila candle H1 close di bawah 179.01.
 ⚠️ Hindari entry ±45 menit di sekitar FOMC Meeting Minutes (02.00 WIB).
 
-🎯 Utama: BUY 181.83–182.57
-💪 Kekuatan sinyal: 55% (Sedang) · peluang 50% | RR 1:1.5
-SL 180.18 | TP1 185.23 | TP2 187.10 | s/d 08.07 WIB
+🎯 Range: BUY 180.64–181.36
+💪 Kekuatan sinyal: 48% (Lemah) · peluang 42% | RR 1:1.16
+SL 179.01 | TP1 183.30 | TP2 185.23 | s/d 09.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: SELL 182.93–183.67
-💪 Kekuatan sinyal: 37% (Lemah) · peluang 48% | RR 1:1.39
-SL 185.32 | TP1 180.50 | TP2 178.20 | s/d 08.07 WIB
+🎯 Range: SELL 181.84–182.56
+💪 Kekuatan sinyal: 42% (Lemah) · peluang 42% | RR 1:1.11
+SL 184.19 | TP1 180.00 | TP2 178.20 | s/d 09.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (00.22): 182.70
-+1 jam (01.07): 182.71
-+4 jam (04.07): 182.71
-+24 jam (00.07): 182.87
++15 mnt (01.22): 181.60
++1 jam (02.07): 181.60
++4 jam (05.07): 181.61
++24 jam (01.07): 181.71
 
 🕒 Jadwal
-00.07–01.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
+01.07–01.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
 01.37–03.07 NO TRADE: Sekitar rilis FOMC Meeting Minutes (02.00 WIB)
 03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
 05.07–07.07 WAIT: Likuiditas rendah
@@ -37,9 +38,10 @@ Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal 
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 53%
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 51%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 51%
+00.07–01.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
 
-🧱 Level: R 187.60 · R 187.10 · R 185.23 · R 184.00 · R 183.30 · S 182.20 · P 181.47 · S 180.50 · S 180.00 · S 178.20 · S 177.70 · S 175.33
-❌ Invalidasi: Candle H1 close di bawah 180.18
+🧱 Level: R 187.60 · R 187.10 · R 185.23 · R 183.30 · R 182.20 · P 181.47 · S 181.00 · S 180.50 · S 180.00 · S 178.20 · S 177.70 · S 175.33
+❌ Invalidasi: Candle H1 close di bawah 179.01
 ⚠️ Rilis berdampak tinggi: FOMC Meeting Minutes 02.00 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · BCHUSD · Bukan nasihat keuangan, selalu pakai SL.
