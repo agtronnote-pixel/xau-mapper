@@ -1,45 +1,47 @@
-📊 MAPPING SNP500 — Rab, 30 Des 2026, 22.07 WIB
-Harga: 7452.00 | Bias: SIDEWAYS (41%)
+📊 MAPPING SNP500 — Rab, 30 Des 2026, 22.59 WIB
+Harga: 7464.50 | Bias: BEARISH (44%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (57%). Pantau zona SELL 7453.06–7456.94, jangan paksa entry.
-💪 Kekuatan 57% (Sedang) · Peluang TP1 duluan 42% (64 sampel backtest)
-✓ momentum jual (RSI H1 43)
+Sinyal sedang (60%). Pantau zona SELL 7469.06–7472.94, jangan paksa entry.
+💪 Kekuatan 60% (Sedang) · Peluang TP1 duluan 40% (63 sampel backtest)
+✓ momentum jual (RSI H1 32)
+✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
-❌ Batal bila candle H1 close di atas 7465.68.
+❌ Batal bila candle H1 close di atas 7481.68.
 ⚠️ Hindari entry ±45 menit di sekitar FOMC Meeting Minutes (02.00 WIB).
 
-🎯 Range: SELL 7453.06–7456.94
-💪 Kekuatan sinyal: 57% (Sedang) · peluang 42% | RR 1:1.59
-SL 7465.68 | TP1 7438.00 | TP2 7430.67 | s/d 06.07 WIB
+🎯 Utama: SELL 7469.06–7472.94
+💪 Kekuatan sinyal: 60% (Sedang) · peluang 40% | RR 1:1.09
+SL 7481.68 | TP1 7459.33 | TP2 7451.50 | s/d 06.59 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: BUY 7444.56–7448.44
-💪 Kekuatan sinyal: 35% (Lemah) · peluang 40% | RR 1:1.2
-SL 7435.82 | TP1 7459.33 | TP2 7465.00 | s/d 06.07 WIB
+🎯 Alternatif: BUY 7457.39–7461.27
+💪 Kekuatan sinyal: 16% (Lemah) · peluang 40% | RR 1:1.09
+SL 7448.65 | TP1 7471.00 | TP2 7480.67 | s/d 06.59 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (22.22): 7451.98
-+1 jam (23.07): 7451.89
-+4 jam (02.07): 7451.69
-+24 jam (22.07): 7451.16
++15 mnt (23.14): 7464.42
++1 jam (23.59): 7464.03
++4 jam (02.59): 7463.18
++24 jam (22.59): 7460.91
 
 🕒 Jadwal
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 47%
-00.07–01.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 35%
-01.37–03.07 NO TRADE: Sekitar rilis FOMC Meeting Minutes (02.00 WIB)
-03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 35%
-05.07–06.07 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
-06.07–07.07 WAIT: Likuiditas rendah
-07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 44%
-15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 45%
-20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 47%
+22.59–00.29 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 47%
+00.29–01.29 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 35%
+01.29–02.59 NO TRADE: Sekitar rilis FOMC Meeting Minutes (02.00 WIB)
+02.59–05.29 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 35%
+05.29–06.29 NO TRADE: Jeda harian bursa CME (17.00–18.00 New York)
+06.29–07.29 WAIT: Likuiditas rendah
+07.29–15.29 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 44%
+15.29–20.29 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 45%
+20.29–22.29 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 47%
+22.29–22.59 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 47%
 
-🧱 Level: R 7488.00 · R 7480.67 · R 7475.00 · R 7471.00 · R 7465.00 · P 7459.33 · R 7455.00 · S 7451.50 · S 7446.50 · S 7438.00 · S 7430.67 · S 7425.00
-❌ Invalidasi: Candle H1 close di atas 7465.68
-⚠️ Rilis berdampak tinggi: FOMC Meeting Minutes 02.00 WIB · Agent tanpa data cukup: Clara
+🧱 Level: R 7500.00 · R 7488.00 · R 7480.67 · R 7475.00 · R 7471.00 · R 7465.00 · P 7459.33 · S 7455.00 · S 7451.50 · S 7446.50 · S 7438.00 · S 7430.67
+❌ Invalidasi: Candle H1 close di atas 7481.68
+⚠️ Harga spot & candle berbeda 36.75 — cek sumber data · Rilis berdampak tinggi: FOMC Meeting Minutes 02.00 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · SNP500 · Bukan nasihat keuangan, selalu pakai SL.

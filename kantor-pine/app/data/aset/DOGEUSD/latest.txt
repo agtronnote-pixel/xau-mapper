@@ -1,45 +1,46 @@
-📊 MAPPING DOGEUSD — Rab, 30 Des 2026, 22.07 WIB
-Harga: 0.046890 | Bias: BEARISH (40%)
+📊 MAPPING DOGEUSD — Rab, 30 Des 2026, 22.59 WIB
+Harga: 0.046570 | Bias: BEARISH (43%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sistem belum punya keunggulan teruji di DOGEUSD (uji backtest -0.16R per trade). Pakai sebagai peta level saja — zona SELL 0.046914–0.047086.
-💪 Kekuatan 54% (Sedang) · Peluang TP1 duluan 52% (15 sampel backtest)
+Sistem belum punya keunggulan teruji di DOGEUSD (uji backtest -0.13R per trade). Pakai sebagai peta level saja — zona SELL 0.046664–0.046836.
+💪 Kekuatan 61% (Sedang) · Peluang TP1 duluan 40% (15 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
-✕ Penghambat: momentum beli (RSI H1 56)
-❌ Batal bila candle H1 close di atas 0.047474.
+✓ berita cenderung negatif untuk emas
+❌ Batal bila candle H1 close di atas 0.047224.
 ⚠️ Hindari entry ±45 menit di sekitar FOMC Meeting Minutes (02.00 WIB).
 
-🎯 Utama: SELL 0.046914–0.047086
-💪 Kekuatan sinyal: 54% (Sedang) · peluang 52% | RR 1:1.16
-SL 0.047474 | TP1 0.046450 | TP2 0.045920 | s/d 06.07 WIB
+🎯 Utama: SELL 0.046664–0.046836
+💪 Kekuatan sinyal: 61% (Sedang) · peluang 40% | RR 1:1.05
+SL 0.047224 | TP1 0.046250 | TP2 0.045920 | s/d 06.59 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 0.046664–0.046836
-💪 Kekuatan sinyal: 35% (Lemah) · peluang 30% | RR 1:1.05
-SL 0.046276 | TP1 0.047250 | TP2 0.047533 | s/d 06.07 WIB
+🎯 Alternatif: BUY 0.046164–0.046336
+💪 Kekuatan sinyal: 28% (Lemah) · peluang 29% | RR 1:1.05
+SL 0.045776 | TP1 0.046750 | TP2 0.047140 | s/d 06.59 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (22.22): 0.046891
-+1 jam (23.07): 0.046885
-+4 jam (02.07): 0.046870
-+24 jam (22.07): 0.046798
++15 mnt (23.14): 0.046571
++1 jam (23.59): 0.046562
++4 jam (02.59): 0.046534
++24 jam (22.59): 0.046400
 
 🕒 Jadwal
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
-00.07–01.37 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-01.37–03.07 NO TRADE: Sekitar rilis FOMC Meeting Minutes (02.00 WIB)
-03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.07–07.07 WAIT: Likuiditas rendah
-07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 36%
-15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
-20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
+22.59–00.29 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
+00.29–01.29 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+01.29–02.59 NO TRADE: Sekitar rilis FOMC Meeting Minutes (02.00 WIB)
+02.59–05.29 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+05.29–07.29 WAIT: Likuiditas rendah
+07.29–15.29 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 38%
+15.29–20.29 ENTRY: Sesi London: entry saat zona tersentuh
+20.29–22.29 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
+22.29–22.59 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 
-🧱 Level: R 0.047900 · R 0.047533 · R 0.047250 · R 0.047140 · R 0.047000 · S 0.046750 · P 0.046627 · S 0.046450 · S 0.045920 · S 0.045720 · S 0.045353
-❌ Invalidasi: Candle H1 close di atas 0.047474
+🧱 Level: R 0.047900 · R 0.047533 · R 0.047260 · R 0.047140 · R 0.046750 · P 0.046627 · S 0.046490 · S 0.046250 · S 0.045920 · S 0.045720 · S 0.045353
+❌ Invalidasi: Candle H1 close di atas 0.047224
 ⚠️ Rilis berdampak tinggi: FOMC Meeting Minutes 02.00 WIB · Agent tanpa data cukup: Clara
 
 — Kantor Pine · DOGEUSD · Bukan nasihat keuangan, selalu pakai SL.
