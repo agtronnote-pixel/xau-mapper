@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping BCHUSD 202612311007", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (BCHUSD) dari mapping 2026-12-31T03:07:27.715Z (harga 191.10).
+indicator("KPX Mapping BCHUSD 202612311107", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (BCHUSD) dari mapping 2026-12-31T04:07:28.731Z (harga 191.20).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -24,11 +24,11 @@ if barstate.islast and not drawn
         drawLine(179.97, color.green, "S S1 harian", false)
         drawLine(178.20, color.green, "S Low kemarin (PDL)", false)
     if showPlans
-        box.new(bar_index - 20, 190.53 + offset, bar_index + 40, 189.47 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 59%", text_color=color.green, text_size=size.small)
+        box.new(bar_index - 20, 190.53 + offset, bar_index + 40, 189.47 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Utama 57%", text_color=color.green, text_size=size.small)
         drawLine(187.07, color.red, "SL BUY", true)
         drawLine(193.90, color.blue, "TP1 BUY", true)
         drawLine(198.79, color.blue, "TP2 BUY", true)
-        box.new(bar_index - 20, 192.53 + offset, bar_index + 40, 191.47 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 34%", text_color=color.red, text_size=size.small)
+        box.new(bar_index - 20, 192.53 + offset, bar_index + 40, 191.47 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Alternatif 36%", text_color=color.red, text_size=size.small)
         drawLine(194.93, color.red, "SL SELL", true)
         drawLine(188.87, color.blue, "TP1 SELL", true)
         drawLine(187.10, color.blue, "TP2 SELL", true)
