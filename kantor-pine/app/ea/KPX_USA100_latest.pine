@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping USA100 202612311908", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (USA100) dari mapping 2026-12-31T12:08:07.193Z (harga 27711.00).
+indicator("KPX Mapping USA100 202612312007", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (USA100) dari mapping 2026-12-31T13:07:32.728Z (harga 27662.50).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -15,29 +15,28 @@ if barstate.islast and not drawn
     drawn := true
     if showLevels
         drawLine(28196.00, color.red, "R High kemarin (PDH)", false)
-        drawLine(28169.50, color.red, "R Swing high H1", false)
         drawLine(28121.33, color.red, "R R1 harian", false)
-        drawLine(28044.75, color.red, "R Swing low H1", false)
         drawLine(28029.75, color.red, "R Swing low H1", false)
+        drawLine(27973.50, color.red, "R Swing low H1", false)
         drawLine(27876.17, color.gray, "P Pivot harian", false)
         drawLine(27800.00, color.red, "R Angka bulat", false)
-        drawLine(27700.00, color.green, "S Angka bulat", false)
-        drawLine(27660.00, color.green, "S Swing low H1", false)
+        drawLine(27747.50, color.red, "R Swing high H1", false)
+        drawLine(27700.00, color.red, "R Angka bulat", false)
         drawLine(27631.00, color.green, "S Low kemarin (PDL)", false)
         drawLine(27600.00, color.green, "S Angka bulat", false)
         drawLine(27556.33, color.green, "S S1 harian", false)
     if showPlans
-        box.new(bar_index - 20, 27811.40 + offset, bar_index + 40, 27788.60 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 72%", text_color=color.red, text_size=size.small)
-        drawLine(27862.72, color.red, "SL SELL", true)
-        drawLine(27705.92, color.blue, "TP1 SELL", true)
-        drawLine(27660.00, color.blue, "TP2 SELL", true)
-        box.new(bar_index - 20, 27671.40 + offset, bar_index + 40, 27648.60 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 31%", text_color=color.green, text_size=size.small)
-        drawLine(27597.28, color.red, "SL BUY", true)
-        drawLine(27754.08, color.blue, "TP1 BUY", true)
-        drawLine(27800.00, color.blue, "TP2 BUY", true)
+        box.new(bar_index - 20, 27712.30 + offset, bar_index + 40, 27687.70 + offset, border_color=color.red, bgcolor=color.new(color.red, 85), text="SELL Utama 89%", text_color=color.red, text_size=size.small)
+        drawLine(27767.63, color.red, "SL SELL", true)
+        drawLine(27631.00, color.blue, "TP1 SELL", true)
+        drawLine(27556.33, color.blue, "TP2 SELL", true)
+        box.new(bar_index - 20, 27643.30 + offset, bar_index + 40, 27618.70 + offset, border_color=color.green, bgcolor=color.new(color.green, 85), text="BUY Alternatif 10%", text_color=color.green, text_size=size.small)
+        drawLine(27563.37, color.red, "SL BUY", true)
+        drawLine(27700.00, color.blue, "TP1 BUY", true)
+        drawLine(27747.50, color.blue, "TP2 BUY", true)
 
-inZone0 = close >= 27788.60 + offset and close <= 27811.40 + offset
+inZone0 = close >= 27687.70 + offset and close <= 27712.30 + offset
 alertcondition(inZone0 and not inZone0[1], "KPX SELL Utama: masuk zona", "USA100 masuk zona SELL {{close}} - EA entry")
-inZone1 = close >= 27648.60 + offset and close <= 27671.40 + offset
+inZone1 = close >= 27618.70 + offset and close <= 27643.30 + offset
 alertcondition(inZone1 and not inZone1[1], "KPX BUY Alternatif: masuk zona", "USA100 masuk zona BUY {{close}} - EA entry")
 plot(na, "KPX")

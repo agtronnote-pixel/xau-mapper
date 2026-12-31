@@ -1,44 +1,43 @@
-📊 MAPPING SOLUSD — Kam, 31 Des 2026, 19.07 WIB
-Harga: 61.410 | Bias: BULLISH (59%)
+📊 MAPPING SOLUSD — Kam, 31 Des 2026, 20.07 WIB
+Harga: 62.460 | Bias: BULLISH (65%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sistem belum punya keunggulan teruji di SOLUSD (uji backtest -0.06R per trade). Pakai sebagai peta level saja — zona BUY 60.784–61.056.
-💪 Kekuatan 71% (Kuat) · Peluang TP1 duluan 49% (104 sampel backtest)
-✓ momentum beli (RSI H1 61)
+Sistem belum punya keunggulan teruji di SOLUSD (uji backtest -0.06R per trade). Pakai sebagai peta level saja — zona BUY 61.97–62.25.
+💪 Kekuatan 76% (Kuat) · Peluang TP1 duluan 49% (104 sampel backtest)
 ✓ struktur higher high/higher low
+✓ momentum beli (RSI H1 68)
 ✓ trend H1 & harian naik
 ✕ Penghambat: dolar & yield riil menguat
-❌ Batal bila candle H1 close di bawah 60.171.
+❌ Batal bila candle H1 close di bawah 61.341.
 
-🎯 Utama: BUY 60.784–61.056
-💪 Kekuatan sinyal: 71% (Kuat) · peluang 49% | RR 1:1.59
-SL 60.171 | TP1 62.110 | TP2 63.167 | s/d 03.07 WIB
+🎯 Utama: BUY 61.970–62.250
+💪 Kekuatan sinyal: 76% (Kuat) · peluang 49% | RR 1:1.16
+SL 61.341 | TP1 63.000 | TP2 64.417 | s/d 04.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: SELL 61.974–62.246
-💪 Kekuatan sinyal: 32% (Lemah) · peluang 44% | RR 1:1.59
-SL 62.859 | TP1 60.920 | TP2 60.330 | s/d 03.07 WIB
+🎯 Alternatif: SELL 62.860–63.140
+💪 Kekuatan sinyal: 24% (Lemah) · peluang 44% | RR 1:1.16
+SL 63.769 | TP1 62.110 | TP2 61.317 | s/d 04.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (19.22): 61.406
-+1 jam (20.07): 61.423
-+4 jam (23.07): 61.460
-+24 jam (19.07): 61.520
++15 mnt (20.22): 62.454
++1 jam (21.07): 62.481
++4 jam (00.07): 62.539
++24 jam (20.07): 62.636
 
 🕒 Jadwal
-19.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 45%
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 49%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 49%
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 43%
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 49%
-15.07–19.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 45%
+15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 45%
 
-🧱 Level: R 62.110 · R 61.500 · S 61.317 · S 60.920 · S 60.330 · P 59.893 · S 59.680 · S 58.867 · S 58.680 · S 58.470
-❌ Invalidasi: Candle H1 close di bawah 60.171
+🧱 Level: R 63.000 · R 62.500 · S 62.110 · S 61.317 · S 60.920 · S 60.330 · P 59.893 · S 59.680 · S 58.867 · S 58.680 · S 58.470
+❌ Invalidasi: Candle H1 close di bawah 61.341
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · SOLUSD · Bukan nasihat keuangan, selalu pakai SL.
