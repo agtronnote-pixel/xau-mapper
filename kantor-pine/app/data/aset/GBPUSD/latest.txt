@@ -1,43 +1,44 @@
-📊 MAPPING GBPUSD — Jum, 1 Jan 2027, 02.07 WIB
-Harga: 1.26999 | Bias: BEARISH (66%)
+📊 MAPPING GBPUSD — Jum, 1 Jan 2027, 03.07 WIB
+Harga: 1.26999 | Bias: BEARISH (60%)
 
 ➡️ KEPUTUSAN: SELL
 SELL di 1.27001–1.27073 saat harga menyentuh zona.
-💪 Kekuatan 82% (Kuat)
+💪 Kekuatan 74% (Kuat)
 ✓ momentum jual (RSI H1 36)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
-❌ Batal bila candle H1 close di atas 1.27235.
+✕ Penghambat: struktur higher high/higher low
+❌ Batal bila candle H1 close di atas 1.27236.
 
 🎯 Utama: SELL 1.27001–1.27073
-💪 Kekuatan sinyal: 82% (Kuat) | RR 1:1.5
-SL 1.27235 | TP1 1.26740 | TP2 1.26629 | s/d 10.07 WIB
+💪 Kekuatan sinyal: 74% (Kuat) | RR 1:1.79
+SL 1.27236 | TP1 1.26680 | TP2 1.26500 | s/d 11.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: BUY 1.26809–1.26881
-💪 Kekuatan sinyal: 21% (Lemah) · peluang 40% | RR 1:1.5
-SL 1.26647 | TP1 1.27142 | TP2 1.27307 | s/d 10.07 WIB
+💪 Kekuatan sinyal: 30% (Lemah) · peluang 40% | RR 1:1.49
+SL 1.26646 | TP1 1.27142 | TP2 1.27307 | s/d 11.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (02.22): 1.27000
-+1 jam (03.07): 1.26993
-+4 jam (06.07): 1.26978
-+24 jam (02.07): 1.26944
++15 mnt (03.22): 1.26999
++1 jam (04.07): 1.26995
++4 jam (07.07): 1.26984
++24 jam (03.07): 1.26960
 
 🕒 Jadwal
-02.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 05.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 43%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
-00.07–02.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+00.07–03.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
 
-🧱 Level: R 1.27500 · R 1.27439 · R 1.27307 · P 1.27142 · R 1.27037 · S 1.26978 · S 1.26845 · S 1.26629 · S 1.26500
-❌ Invalidasi: Candle H1 close di atas 1.27235
+🧱 Level: R 1.27500 · R 1.27439 · R 1.27307 · P 1.27142 · R 1.27037 · S 1.26978 · S 1.26845 · S 1.26680 · S 1.26629 · S 1.26500
+❌ Invalidasi: Candle H1 close di atas 1.27236
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · GBPUSD · Bukan nasihat keuangan, selalu pakai SL.
