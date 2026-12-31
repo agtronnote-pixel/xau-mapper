@@ -1,23 +1,23 @@
 //+------------------------------------------------------------------+
-//| KPX_Mapping_202701010407.mq5                                     |
+//| KPX_Mapping_202701010507.mq5                                     |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 1 Jan 2027, 04.07 WIB - XAUUSD 3573.09                  |
+//| Mapping: 1 Jan 2027, 05.07 WIB - XAUUSD 3577.63                  |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: SIDEWAYS - Keyakinan 45%
-   Ringkasan: XAUUSD bergerak dalam range (2/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Range di 3562.82-3569.24 (kekuatan sinyal 55% - Sedang).
-   Rencana 0: BUY 3562.82-3569.24 SL 3548.36 TP1 3590.23 TP2 3600.00 - Kekuatan sinyal 55% (Sedang)
+/* Bias: SIDEWAYS - Keyakinan 46%
+   Ringkasan: XAUUSD bergerak dalam range (2/4 analis searah). Volatilitas normal. Rencana terkuat: BUY Range di 3562.97-3569.19 (kekuatan sinyal 57% - Sedang).
+   Rencana 0: BUY 3562.97-3569.19 SL 3548.98 TP1 3590.28 TP2 3600.00 - Kekuatan sinyal 57% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: SELL 3576.82-3583.24 SL 3597.70 TP1 3560.52 TP2 3548.03 - Kekuatan sinyal 46% (Lemah)
+   Rencana 1: SELL 3587.17-3593.39 SL 3607.38 TP1 3566.08 TP2 3548.08 - Kekuatan sinyal 46% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di bawah 3548.36
+   Invalidasi: Candle H1 close di bawah 3548.98
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping XAUUSD 202701010407"
+#property description "Eksekusi otomatis mapping XAUUSD 202701010507"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -48,22 +48,22 @@ input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
 int      P_TYPE[] = {0, 1};   // 0=BUY 1=SELL
-double   P_ELO[]  = {3562.82, 3576.82};
-double   P_EHI[]  = {3569.24, 3583.24};
-double   P_SL[]   = {3548.36, 3597.70};
-double   P_TP1[]  = {3590.23, 3560.52};
-double   P_TP2[]  = {3600.00, 3548.03};
-datetime P_EXP[]  = {D'2027.01.01 05:07:00', D'2027.01.01 05:07:00'};
+double   P_ELO[]  = {3562.97, 3587.17};
+double   P_EHI[]  = {3569.19, 3593.39};
+double   P_SL[]   = {3548.98, 3607.38};
+double   P_TP1[]  = {3590.28, 3566.08};
+double   P_TP2[]  = {3600.00, 3548.08};
+datetime P_EXP[]  = {D'2027.01.01 06:07:00', D'2027.01.01 06:07:00'};
 string   P_NAME[] = {"BUY Range", "SELL Range"};
-int      P_STR[]  = {55, 46};   // kekuatan sinyal %
+int      P_STR[]  = {57, 46};   // kekuatan sinyal %
 int      P_PEL[]  = {52, 57};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2026.12.31 21:05:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 3572.24;
+datetime REF_TIME   = D'2026.12.31 22:00:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 3578.18;
 double   OFFSET_MAX = 30;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2026.12.31 21:07:00';
-datetime MAP_END    = D'2027.01.01 21:07:00';
+datetime MAP_START  = D'2026.12.31 22:07:00';
+datetime MAP_END    = D'2027.01.01 22:07:00';
 
 CTrade   trade;
 string   GVP;
