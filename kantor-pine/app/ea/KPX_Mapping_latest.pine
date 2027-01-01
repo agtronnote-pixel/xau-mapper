@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping XAUUSD 202701010717", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (XAUUSD) dari mapping 2027-01-01T00:17:52.624Z (harga 3577.63).
+indicator("KPX Mapping XAUUSD 202701010807", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (XAUUSD) dari mapping 2027-01-01T01:07:15.910Z (harga 3577.63).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -16,14 +16,14 @@ if barstate.islast and not drawn
     if showLevels
         drawLine(3612.67, color.red, "R R1 harian", false)
         drawLine(3600.00, color.red, "R Angka bulat", false)
-        drawLine(3595.05, color.red, "R High kemarin (PDH)", false)
-        drawLine(3590.25, color.red, "R Swing high H1", false)
-        drawLine(3580.05, color.red, "R Swing high H1", false)
-        drawLine(3575.25, color.green, "S Swing high H1", false)
-        drawLine(3566.05, color.green, "S Swing low H1", false)
-        drawLine(3560.56, color.gray, "P Pivot harian", false)
-        drawLine(3548.05, color.green, "S Swing low H1", false)
+        drawLine(3595.06, color.red, "R High kemarin (PDH)", false)
+        drawLine(3590.26, color.red, "R Swing high H1", false)
+        drawLine(3580.06, color.red, "R Swing high H1", false)
+        drawLine(3575.26, color.green, "S Swing high H1", false)
+        drawLine(3566.06, color.green, "S Swing low H1", false)
+        drawLine(3560.57, color.gray, "P Pivot harian", false)
+        drawLine(3548.06, color.green, "S Swing low H1", false)
         drawLine(3526.07, color.green, "S S1 harian", false)
-        drawLine(3508.45, color.green, "S Low kemarin (PDL)", false)
+        drawLine(3508.46, color.green, "S Low kemarin (PDL)", false)
 
 plot(na, "KPX")
