@@ -1,42 +1,41 @@
-📊 MAPPING BTCUSD — Jum, 1 Jan 2027, 13.07 WIB
-Harga: 49200.97 | Bias: BEARISH (66%)
+📊 MAPPING BTCUSD — Jum, 1 Jan 2027, 14.07 WIB
+Harga: 49369.37 | Bias: BEARISH (49%)
 
-➡️ KEPUTUSAN: SELL
-SELL di 49355.23–49473.73 saat harga menyentuh zona.
-💪 Kekuatan 81% (Kuat) · Peluang TP1 duluan 50% (252 sampel backtest)
-✓ trend H1 & harian turun
+➡️ KEPUTUSAN: TUNGGU
+Sinyal sedang (67%). Pantau zona SELL 49449.57–49550.43, jangan paksa entry.
+💪 Kekuatan 67% (Sedang) · Peluang TP1 duluan 45% (99 sampel backtest)
 ✓ dolar & yield riil menguat
-✓ momentum jual (RSI H1 42)
-❌ Batal bila candle H1 close di atas 49740.35.
+✓ trend H1 & harian turun
+❌ Batal bila candle H1 close di atas 49777.38.
 
-🎯 Utama: SELL 49355.23–49473.73
-💪 Kekuatan sinyal: 81% (Kuat) · peluang 50% | RR 1:1.02
-SL 49740.35 | TP1 49080.65 | TP2 48874.01 | s/d 21.07 WIB
+🎯 Utama: SELL 49449.57–49550.43
+💪 Kekuatan sinyal: 67% (Sedang) · peluang 45% | RR 1:1.51
+SL 49777.38 | TP1 49080.65 | TP2 48874.01 | s/d 22.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 49021.40–49139.90
-💪 Kekuatan sinyal: 18% (Lemah) · peluang 44% | RR 1:1.02
-SL 48754.78 | TP1 49414.48 | TP2 49728.99 | s/d 21.07 WIB
+🎯 Alternatif: BUY 49199.57–49300.43
+💪 Kekuatan sinyal: 37% (Lemah) · peluang 44% | RR 1:1.73
+SL 48972.62 | TP1 49728.99 | TP2 49990.03 | s/d 22.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (13.22): 49201.82
-+1 jam (14.07): 49184.85
-+4 jam (17.07): 49137.67
-+24 jam (13.07): 48918.43
++15 mnt (14.22): 49369.64
++1 jam (15.07): 49364.17
++4 jam (18.07): 49348.96
++24 jam (14.07): 49278.26
 
 🕒 Jadwal
-13.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 45%
+14.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 45%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh · backtest TP1 duluan 53%
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 49%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 49%
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 41%
-05.07–13.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 46%
+05.07–14.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 46%
 
-🧱 Level: R 51691.63 · R 51185.05 · R 51106.06 · R 50680.44 · P 49990.03 · R 49728.99 · R 49500.00 · R 49414.48 · R 49250.00 · S 49080.65 · S 49000.00 · S 48874.01 · S 48288.44
-❌ Invalidasi: Candle H1 close di atas 49740.35
+🧱 Level: R 51691.63 · R 51185.05 · R 51106.06 · R 50680.44 · P 49990.03 · R 49728.99 · R 49500.00 · R 49414.48 · S 49250.00 · S 49080.65 · S 49000.00 · S 48874.01 · S 48288.44
+❌ Invalidasi: Candle H1 close di atas 49777.38
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · BTCUSD · Bukan nasihat keuangan, selalu pakai SL.
