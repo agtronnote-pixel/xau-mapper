@@ -1,26 +1,26 @@
-📊 MAPPING XAUUSD — Jum, 1 Jan 2027, 21.07 WIB
-Harga: 3577.63 | Bias: SIDEWAYS (47%)
+📊 MAPPING XAUUSD — Jum, 1 Jan 2027, 22.07 WIB
+Harga: 3577.63 | Bias: SIDEWAYS (46%)
 
 ➡️ KEPUTUSAN: JANGAN TRADING
 Data harga basi — tunggu sampai data kembali normal.
 ✓ momentum beli (RSI H1 58)
 ✓ trend belum jelas
 ✕ Penghambat: dolar & yield riil menguat
+✕ Penghambat: berita cenderung negatif untuk emas
 
 📈 Proyeksi
-+15 mnt (21.22): 3577.61
-+1 jam (22.07): 3577.69
-+4 jam (01.07): 3577.92
-+24 jam (21.07): 3578.70
++15 mnt (22.22): 3577.62
++1 jam (23.07): 3577.67
++4 jam (02.07): 3577.84
++24 jam (22.07): 3578.40
 
 🕒 Jadwal
-21.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 39%
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 39%
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
-05.07–21.07 NO TRADE: Pasar tutup
+05.07–22.07 NO TRADE: Pasar tutup
 
 🧱 Level: R 3612.52 · R 3600.00 · R 3594.61 · R 3589.81 · R 3579.61 · S 3574.81 · S 3565.61 · P 3560.27 · S 3547.61 · S 3525.92 · S 3508.01
 ❌ Invalidasi: Tidak ada skenario aktif
-⚠️ Data harga basi (967 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
+⚠️ Data harga basi (1027 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
 
 — Kantor Pine · XAUUSD · Bukan nasihat keuangan, selalu pakai SL.

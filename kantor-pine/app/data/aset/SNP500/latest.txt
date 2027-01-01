@@ -1,4 +1,4 @@
-📊 MAPPING SNP500 — Jum, 1 Jan 2027, 21.09 WIB
+📊 MAPPING SNP500 — Jum, 1 Jan 2027, 22.07 WIB
 Harga: 7306.00 | Bias: BEARISH (64%)
 
 ➡️ KEPUTUSAN: JANGAN TRADING
@@ -8,19 +8,18 @@ Data harga basi — tunggu sampai data kembali normal.
 ✓ dolar & yield riil menguat
 
 📈 Proyeksi
-+15 mnt (21.24): 7305.69
-+1 jam (22.09): 7304.80
-+4 jam (01.09): 7302.92
-+24 jam (21.09): 7296.10
++15 mnt (22.22): 7305.69
++1 jam (23.07): 7304.80
++4 jam (02.07): 7302.92
++24 jam (22.07): 7296.11
 
 🕒 Jadwal
-21.09–22.09 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 48%
-22.09–00.09 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 48%
-00.09–05.09 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 35%
-05.09–21.09 NO TRADE: Pasar tutup
+22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 48%
+00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 35%
+05.07–22.07 NO TRADE: Pasar tutup
 
 🧱 Level: R 7451.50 · R 7393.50 · R 7375.67 · R 7368.00 · R 7359.00 · R 7351.00 · P 7323.83 · S 7300.00 · S 7272.00 · S 7254.17
 ❌ Invalidasi: Tidak ada skenario aktif
-⚠️ Data harga basi (969 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
+⚠️ Data harga basi (1028 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
 
 — Kantor Pine · SNP500 · Bukan nasihat keuangan, selalu pakai SL.

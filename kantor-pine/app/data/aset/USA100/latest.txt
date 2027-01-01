@@ -1,4 +1,4 @@
-📊 MAPPING USA100 — Jum, 1 Jan 2027, 21.09 WIB
+📊 MAPPING USA100 — Jum, 1 Jan 2027, 22.07 WIB
 Harga: 27471.00 | Bias: BEARISH (59%)
 
 ➡️ KEPUTUSAN: JANGAN TRADING
@@ -8,19 +8,18 @@ Data harga basi — tunggu sampai data kembali normal.
 ✓ dolar & yield riil menguat
 
 📈 Proyeksi
-+15 mnt (21.24): 27470.25
-+1 jam (22.09): 27469.23
-+4 jam (01.09): 27462.85
-+24 jam (21.09): 27448.59
++15 mnt (22.22): 27470.25
++1 jam (23.07): 27469.23
++4 jam (02.07): 27462.85
++24 jam (22.07): 27448.59
 
 🕒 Jadwal
-21.09–22.09 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh · backtest TP1 duluan 55%
-22.09–00.09 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 55%
-00.09–05.09 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
-05.09–21.09 NO TRADE: Pasar tutup
+22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 55%
+00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
+05.07–22.07 NO TRADE: Pasar tutup
 
 🧱 Level: R 28029.75 · R 27884.00 · R 27814.33 · R 27747.50 · R 27631.00 · R 27600.00 · P 27540.67 · R 27500.00 · S 27400.00 · S 27267.00 · S 27197.33
 ❌ Invalidasi: Tidak ada skenario aktif
-⚠️ Data harga basi (969 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
+⚠️ Data harga basi (1028 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
 
 — Kantor Pine · USA100 · Bukan nasihat keuangan, selalu pakai SL.
