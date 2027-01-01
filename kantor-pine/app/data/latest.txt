@@ -1,4 +1,4 @@
-📊 MAPPING XAUUSD — Jum, 1 Jan 2027, 23.07 WIB
+📊 MAPPING XAUUSD — Jum, 1 Jan 2027, 23.34 WIB
 Harga: 3577.63 | Bias: SIDEWAYS (46%)
 
 ➡️ KEPUTUSAN: JANGAN TRADING
@@ -9,18 +9,18 @@ Data harga basi — tunggu sampai data kembali normal.
 ✕ Penghambat: berita cenderung negatif untuk emas
 
 📈 Proyeksi
-+15 mnt (23.22): 3577.62
-+1 jam (00.07): 3577.68
-+4 jam (03.07): 3577.86
-+24 jam (23.07): 3578.49
++15 mnt (23.49): 3577.62
++1 jam (00.34): 3577.67
++4 jam (03.34): 3577.84
++24 jam (23.34): 3578.40
 
 🕒 Jadwal
-23.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 39%
-00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
-05.07–23.07 NO TRADE: Pasar tutup
+23.34–00.04 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai · backtest TP1 duluan 39%
+00.04–05.04 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
+05.04–23.34 NO TRADE: Pasar tutup
 
-🧱 Level: R 3612.52 · R 3600.00 · R 3594.61 · R 3589.81 · R 3579.61 · S 3574.81 · S 3565.61 · P 3560.27 · S 3547.61 · S 3525.92 · S 3508.01
+🧱 Level: R 3612.51 · R 3600.00 · R 3594.56 · R 3589.76 · R 3579.56 · S 3574.76 · S 3565.56 · P 3560.23 · S 3547.56 · S 3525.91 · S 3507.96
 ❌ Invalidasi: Tidak ada skenario aktif
-⚠️ Data harga basi (1087 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
+⚠️ Data harga basi (1115 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
 
 — Kantor Pine · XAUUSD · Bukan nasihat keuangan, selalu pakai SL.
