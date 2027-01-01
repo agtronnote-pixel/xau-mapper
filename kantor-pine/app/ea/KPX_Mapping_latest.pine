@@ -1,6 +1,6 @@
 //@version=6
-indicator("KPX Mapping XAUUSD 202701011107", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
-// Dibuat otomatis oleh Kantor Pine (XAUUSD) dari mapping 2027-01-01T04:07:12.018Z (harga 3577.63).
+indicator("KPX Mapping XAUUSD 202701011207", overlay=true, max_lines_count=100, max_boxes_count=20, max_labels_count=60)
+// Dibuat otomatis oleh Kantor Pine (XAUUSD) dari mapping 2027-01-01T05:07:12.657Z (harga 3577.63).
 // Bukan nasihat keuangan. Konfirmasi di chart dan selalu gunakan stop loss.
 offset = input.float(0.0, "Selisih harga broker - mapping (USD)", group="Umum", tooltip="Isi bila harga broker berbeda dari harga mapping")
 showLevels = input.bool(true, "Tampilkan level kunci", group="Tampilan")
@@ -14,16 +14,16 @@ var bool drawn = false
 if barstate.islast and not drawn
     drawn := true
     if showLevels
-        drawLine(3612.66, color.red, "R R1 harian", false)
+        drawLine(3612.64, color.red, "R R1 harian", false)
         drawLine(3600.00, color.red, "R Angka bulat", false)
-        drawLine(3595.03, color.red, "R High kemarin (PDH)", false)
-        drawLine(3590.23, color.red, "R Swing high H1", false)
-        drawLine(3580.03, color.red, "R Swing high H1", false)
-        drawLine(3575.23, color.green, "S Swing high H1", false)
-        drawLine(3566.03, color.green, "S Swing low H1", false)
-        drawLine(3560.55, color.gray, "P Pivot harian", false)
-        drawLine(3548.03, color.green, "S Swing low H1", false)
-        drawLine(3526.06, color.green, "S S1 harian", false)
-        drawLine(3508.43, color.green, "S Low kemarin (PDL)", false)
+        drawLine(3594.95, color.red, "R High kemarin (PDH)", false)
+        drawLine(3590.15, color.red, "R Swing high H1", false)
+        drawLine(3579.95, color.red, "R Swing high H1", false)
+        drawLine(3575.15, color.green, "S Swing high H1", false)
+        drawLine(3565.95, color.green, "S Swing low H1", false)
+        drawLine(3560.49, color.gray, "P Pivot harian", false)
+        drawLine(3547.95, color.green, "S Swing low H1", false)
+        drawLine(3526.04, color.green, "S S1 harian", false)
+        drawLine(3508.35, color.green, "S Low kemarin (PDL)", false)
 
 plot(na, "KPX")
