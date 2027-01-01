@@ -1,5 +1,5 @@
-📊 MAPPING GBPUSD — Jum, 1 Jan 2027, 08.07 WIB
-Harga: 1.26760 | Bias: BEARISH (62%)
+📊 MAPPING GBPUSD — Jum, 1 Jan 2027, 09.09 WIB
+Harga: 1.26760 | Bias: BEARISH (61%)
 
 ➡️ KEPUTUSAN: JANGAN TRADING
 Data harga basi — tunggu sampai data kembali normal.
@@ -8,21 +8,21 @@ Data harga basi — tunggu sampai data kembali normal.
 ✓ momentum jual (RSI H1 40)
 
 📈 Proyeksi
-+15 mnt (08.22): 1.26761
-+1 jam (09.07): 1.26757
-+4 jam (12.07): 1.26747
-+24 jam (08.07): 1.26724
++15 mnt (09.24): 1.26761
++1 jam (10.09): 1.26757
++4 jam (13.09): 1.26747
++24 jam (09.09): 1.26725
 
 🕒 Jadwal
-08.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 43%
-15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
-20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
-22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
-00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.07–08.07 NO TRADE: Pasar tutup
+09.09–15.09 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 43%
+15.09–20.09 ENTRY: Sesi London: entry saat zona tersentuh
+20.09–22.09 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
+22.09–00.09 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
+00.09–05.09 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+05.09–09.09 NO TRADE: Pasar tutup
 
 🧱 Level: R 1.27500 · R 1.27273 · R 1.27086 · R 1.27037 · R 1.26978 · P 1.26858 · S 1.26629 · S 1.26500 · S 1.26442
 ❌ Invalidasi: Tidak ada skenario aktif
-⚠️ Data harga basi (128 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
+⚠️ Data harga basi (190 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Kabar, Clara
 
 — Kantor Pine · GBPUSD · Bukan nasihat keuangan, selalu pakai SL.
