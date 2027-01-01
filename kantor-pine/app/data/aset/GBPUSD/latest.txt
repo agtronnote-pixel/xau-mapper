@@ -1,43 +1,28 @@
-📊 MAPPING GBPUSD — Jum, 1 Jan 2027, 06.07 WIB
-Harga: 1.26999 | Bias: BEARISH (62%)
+📊 MAPPING GBPUSD — Jum, 1 Jan 2027, 07.07 WIB
+Harga: 1.26733 | Bias: BEARISH (66%)
 
-➡️ KEPUTUSAN: SELL
-SELL di 1.27007–1.27067 saat harga menyentuh zona.
-💪 Kekuatan 76% (Kuat)
+➡️ KEPUTUSAN: JANGAN TRADING
+Data harga basi — tunggu sampai data kembali normal.
+✓ momentum jual (RSI H1 35)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
-✓ momentum jual (RSI H1 41)
-❌ Batal bila candle H1 close di atas 1.27203.
-
-🎯 Utama: SELL 1.27007–1.27067
-💪 Kekuatan sinyal: 76% (Kuat) | RR 1:1.08
-SL 1.27203 | TP1 1.26858 | TP2 1.26629 | s/d 14.07 WIB
-Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
-Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-
-🎯 Alternatif: BUY 1.26828–1.26888
-💪 Kekuatan sinyal: 23% (Lemah) · peluang 40% | RR 1:1.08
-SL 1.26692 | TP1 1.27037 | TP2 1.27273 | s/d 14.07 WIB
-Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
-Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (06.22): 1.26999
-+1 jam (07.07): 1.26995
-+4 jam (10.07): 1.26985
-+24 jam (06.07): 1.26963
++15 mnt (07.22): 1.26734
++1 jam (08.07): 1.26728
++4 jam (11.07): 1.26712
++24 jam (07.07): 1.26677
 
 🕒 Jadwal
-06.07–07.07 WAIT: Likuiditas rendah
 07.07–15.07 WAIT: Sesi Asia: gerakan relatif kecil, pantau level · backtest TP1 duluan 43%
 15.07–20.07 ENTRY: Sesi London: entry saat zona tersentuh
 20.07–22.07 ENTRY: Pembukaan New York: gerakan terbesar hari ini — entry saat zona tersentuh
 22.07–00.07 HOLD: Overlap London–NY: kelola posisi, geser SL bila TP1 tercapai
 00.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.07–06.07 NO TRADE: Pasar tutup
+05.07–07.07 NO TRADE: Pasar tutup
 
-🧱 Level: R 1.27500 · R 1.27273 · R 1.27086 · R 1.27037 · S 1.26978 · P 1.26858 · S 1.26629 · S 1.26500 · S 1.26442
-❌ Invalidasi: Candle H1 close di atas 1.27203
-⚠️ Agent tanpa data cukup: Clara
+🧱 Level: R 1.27273 · R 1.27128 · R 1.27037 · R 1.26978 · P 1.26878 · S 1.26629 · S 1.26483 · S 1.26000
+❌ Invalidasi: Tidak ada skenario aktif
+⚠️ Data harga basi (248 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
 
 — Kantor Pine · GBPUSD · Bukan nasihat keuangan, selalu pakai SL.
