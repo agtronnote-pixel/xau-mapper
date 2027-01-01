@@ -1,4 +1,4 @@
-📊 MAPPING XAUUSD — Sab, 2 Jan 2027, 02.07 WIB
+📊 MAPPING XAUUSD — Sab, 2 Jan 2027, 03.07 WIB
 Harga: 3577.63 | Bias: SIDEWAYS (46%)
 
 ➡️ KEPUTUSAN: JANGAN TRADING
@@ -9,17 +9,17 @@ Data harga basi — tunggu sampai data kembali normal.
 ✕ Penghambat: berita cenderung negatif untuk emas
 
 📈 Proyeksi
-+15 mnt (02.22): 3577.62
-+1 jam (03.07): 3577.67
-+4 jam (06.07): 3577.83
-+24 jam (02.07): 3578.38
++15 mnt (03.22): 3577.62
++1 jam (04.07): 3577.66
++4 jam (07.07): 3577.79
++24 jam (03.07): 3578.22
 
 🕒 Jadwal
-02.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
-05.07–02.07 NO TRADE: Pasar tutup
+03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
+05.07–03.07 NO TRADE: Pasar tutup
 
 🧱 Level: R 3612.49 · R 3600.00 · R 3594.51 · R 3589.71 · R 3579.51 · S 3574.71 · S 3565.51 · P 3560.20 · S 3547.51 · S 3525.89 · S 3507.91
 ❌ Invalidasi: Tidak ada skenario aktif
-⚠️ Data harga basi (1267 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
+⚠️ Data harga basi (1327 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
 
 — Kantor Pine · XAUUSD · Bukan nasihat keuangan, selalu pakai SL.
