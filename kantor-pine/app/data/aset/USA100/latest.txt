@@ -1,4 +1,4 @@
-📊 MAPPING USA100 — Sab, 2 Jan 2027, 01.07 WIB
+📊 MAPPING USA100 — Sab, 2 Jan 2027, 02.07 WIB
 Harga: 27471.00 | Bias: BEARISH (59%)
 
 ➡️ KEPUTUSAN: JANGAN TRADING
@@ -8,17 +8,17 @@ Data harga basi — tunggu sampai data kembali normal.
 ✓ dolar & yield riil menguat
 
 📈 Proyeksi
-+15 mnt (01.22): 27470.26
-+1 jam (02.07): 27469.25
-+4 jam (05.07): 27462.96
-+24 jam (01.07): 27448.89
++15 mnt (02.22): 27470.27
++1 jam (03.07): 27469.27
++4 jam (06.07): 27463.02
++24 jam (02.07): 27449.06
 
 🕒 Jadwal
-01.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
-05.07–01.07 NO TRADE: Pasar tutup
+02.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 47%
+05.07–02.07 NO TRADE: Pasar tutup
 
 🧱 Level: R 28029.75 · R 27884.00 · R 27814.33 · R 27747.50 · R 27631.00 · R 27600.00 · P 27540.67 · R 27500.00 · S 27400.00 · S 27267.00 · S 27197.33
 ❌ Invalidasi: Tidak ada skenario aktif
-⚠️ Data harga basi (1208 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
+⚠️ Data harga basi (1267 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
 
 — Kantor Pine · USA100 · Bukan nasihat keuangan, selalu pakai SL.

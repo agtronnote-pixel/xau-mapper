@@ -1,23 +1,23 @@
 //+------------------------------------------------------------------+
-//| KPX_BCHUSD_202701020107.mq5                                      |
+//| KPX_BCHUSD_202701020207.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 2 Jan 2027, 01.07 WIB - BCHUSD 186.20                   |
+//| Mapping: 2 Jan 2027, 02.07 WIB - BCHUSD 184.90                   |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: SIDEWAYS - Keyakinan 41%
-   Ringkasan: BCHUSD bergerak dalam range (2/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Range di 186.74-187.26 (kekuatan sinyal 52% - Sedang).
-   Rencana 0: SELL 186.74-187.26 SL 188.41 TP1 185.50 TP2 184.70 - Kekuatan sinyal 52% (Sedang)
+/* Bias: BEARISH - Keyakinan 49%
+   Ringkasan: BCHUSD cenderung turun (2/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 185.24-185.76 (kekuatan sinyal 69% - Sedang).
+   Rencana 0: SELL 185.24-185.76 SL 186.92 TP1 184.00 TP2 182.30 - Kekuatan sinyal 69% (Sedang)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: BUY 185.64-186.16 SL 184.49 TP1 187.90 TP2 191.30 - Kekuatan sinyal 49% (Lemah)
+   Rencana 1: BUY 183.74-184.26 SL 182.58 TP1 185.50 TP2 186.40 - Kekuatan sinyal 31% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Invalidasi: Candle H1 close di atas 188.41
+   Invalidasi: Candle H1 close di atas 186.92
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping BCHUSD 202701020107"
+#property description "Eksekusi otomatis mapping BCHUSD 202701020207"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -48,22 +48,22 @@ input bool   InpDrawLevels    = true;  // Gambar zona & level di chart
 
 //--- data mapping (waktu dalam GMT)
 int      P_TYPE[] = {1, 0};   // 0=BUY 1=SELL
-double   P_ELO[]  = {186.74, 185.64};
-double   P_EHI[]  = {187.26, 186.16};
-double   P_SL[]   = {188.41, 184.49};
-double   P_TP1[]  = {185.50, 187.90};
-double   P_TP2[]  = {184.70, 191.30};
-datetime P_EXP[]  = {D'2027.01.02 02:07:00', D'2027.01.02 02:07:00'};
-string   P_NAME[] = {"SELL Range", "BUY Range"};
-int      P_STR[]  = {52, 49};   // kekuatan sinyal %
-int      P_PEL[]  = {47, 46};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2027.01.01 18:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 186.30;
-double   OFFSET_MAX = 1.86;
+double   P_ELO[]  = {185.24, 183.74};
+double   P_EHI[]  = {185.76, 184.26};
+double   P_SL[]   = {186.92, 182.58};
+double   P_TP1[]  = {184.00, 185.50};
+double   P_TP2[]  = {182.30, 186.40};
+datetime P_EXP[]  = {D'2027.01.02 03:07:00', D'2027.01.02 03:07:00'};
+string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
+int      P_STR[]  = {69, 31};   // kekuatan sinyal %
+int      P_PEL[]  = {37, 49};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
+datetime REF_TIME   = D'2027.01.01 19:07:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 184.90;
+double   OFFSET_MAX = 1.85;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2027.01.01 18:07:00';
-datetime MAP_END    = D'2027.01.02 18:07:00';
+datetime MAP_START  = D'2027.01.01 19:07:00';
+datetime MAP_END    = D'2027.01.02 19:07:00';
 
 CTrade   trade;
 string   GVP;
