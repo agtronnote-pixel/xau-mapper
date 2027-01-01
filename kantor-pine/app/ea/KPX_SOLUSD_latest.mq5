@@ -1,23 +1,23 @@
 //+------------------------------------------------------------------+
-//| KPX_SOLUSD_202701010707.mq5                                      |
+//| KPX_SOLUSD_202701010718.mq5                                      |
 //| Dibuat otomatis oleh Kantor Pine XAUUSD                          |
-//| Mapping: 1 Jan 2027, 07.07 WIB - SOLUSD 59.920                   |
+//| Mapping: 1 Jan 2027, 07.18 WIB - SOLUSD 60.000                   |
 //| PERINGATAN: uji di akun DEMO dulu. Bukan nasihat keuangan.       |
 //| EA hanya aktif selama 24 jam masa berlaku mapping ini.           |
 //+------------------------------------------------------------------+
-/* Bias: BEARISH - Keyakinan 62%
-   Ringkasan: SOLUSD cenderung turun (4/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 60.169-60.491 (kekuatan sinyal 77% - Kuat).
-   Rencana 0: SELL 60.169-60.491 SL 61.216 TP1 59.050 TP2 58.470 - Kekuatan sinyal 77% (Kuat)
+/* Bias: BEARISH - Keyakinan 57%
+   Ringkasan: SOLUSD cenderung turun (3/4 analis searah). Volatilitas normal. Rencana terkuat: SELL Utama di 60.169-60.491 (kekuatan sinyal 72% - Kuat).
+   Rencana 0: SELL 60.169-60.491 SL 61.216 TP1 59.050 TP2 58.470 - Kekuatan sinyal 72% (Kuat)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
-   Rencana 1: BUY 59.339-59.661 SL 58.614 TP1 60.653 TP2 62.257 - Kekuatan sinyal 25% (Lemah)
+   Rencana 1: BUY 59.339-59.661 SL 58.614 TP1 60.653 TP2 62.257 - Kekuatan sinyal 30% (Lemah)
      Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
      Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
    Invalidasi: Candle H1 close di atas 61.216
 */
 #property copyright "Kantor Pine XAUUSD"
 #property version   "1.00"
-#property description "Eksekusi otomatis mapping SOLUSD 202701010707"
+#property description "Eksekusi otomatis mapping SOLUSD 202701010718"
 #include <Trade/Trade.mqh>
 
 input group "Risiko"
@@ -53,17 +53,17 @@ double   P_EHI[]  = {60.491, 59.661};
 double   P_SL[]   = {61.216, 58.614};
 double   P_TP1[]  = {59.050, 60.653};
 double   P_TP2[]  = {58.470, 62.257};
-datetime P_EXP[]  = {D'2027.01.01 08:07:00', D'2027.01.01 08:07:00'};
+datetime P_EXP[]  = {D'2027.01.01 08:18:00', D'2027.01.01 08:18:00'};
 string   P_NAME[] = {"SELL Utama", "BUY Alternatif"};
-int      P_STR[]  = {77, 25};   // kekuatan sinyal %
+int      P_STR[]  = {72, 30};   // kekuatan sinyal %
 int      P_PEL[]  = {49, 44};   // peluang TP1 duluan dari backtest % (-1 = sampel belum cukup)
-datetime REF_TIME   = D'2027.01.01 00:07:00';   // waktu harga acuan mapping (GMT)
-double   REF_PRICE  = 59.840;
-double   OFFSET_MAX = 0.599;
+datetime REF_TIME   = D'2027.01.01 00:18:00';   // waktu harga acuan mapping (GMT)
+double   REF_PRICE  = 60.020;
+double   OFFSET_MAX = 0.600;
 datetime NT_START[] = {D'1970.01.01 00:00:00'};
 datetime NT_END[]   = {D'1970.01.01 00:00:00'};
-datetime MAP_START  = D'2027.01.01 00:07:00';
-datetime MAP_END    = D'2027.01.02 00:07:00';
+datetime MAP_START  = D'2027.01.01 00:18:00';
+datetime MAP_END    = D'2027.01.02 00:18:00';
 
 CTrade   trade;
 string   GVP;
