@@ -1,39 +1,39 @@
-📊 MAPPING LTCUSD — Sab, 2 Jan 2027, 03.07 WIB
-Harga: 40.590 | Bias: SIDEWAYS (43%)
+📊 MAPPING LTCUSD — Sab, 2 Jan 2027, 04.07 WIB
+Harga: 40.160 | Bias: SIDEWAYS (45%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sinyal sedang (54%). Pantau zona SELL 40.685–40.815, jangan paksa entry.
+Sinyal sedang (54%). Pantau zona SELL 40.187–40.313, jangan paksa entry.
 💪 Kekuatan 54% (Sedang) · Peluang TP1 duluan 56% (24 sampel backtest)
 ✓ trend H1 & harian turun
 ✓ dolar & yield riil menguat
 ✕ Penghambat: struktur higher high/higher low
-✕ Penghambat: momentum beli (RSI H1 58)
-❌ Batal bila candle H1 close di atas 41.106.
+✕ Penghambat: momentum beli (RSI H1 55)
+❌ Batal bila candle H1 close di atas 40.597.
 
-🎯 Range: SELL 40.685–40.815
-💪 Kekuatan sinyal: 54% (Sedang) · peluang 56% | RR 1:1.4
-SL 41.106 | TP1 40.250 | TP2 39.870 | s/d 11.07 WIB
+🎯 Range: SELL 40.187–40.313
+💪 Kekuatan sinyal: 54% (Sedang) · peluang 56% | RR 1:1.1
+SL 40.597 | TP1 39.870 | TP2 39.610 | s/d 12.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Range: BUY 40.435–40.565
-💪 Kekuatan sinyal: 49% (Lemah) · peluang 49% | RR 1:1.5
-SL 40.144 | TP1 41.034 | TP2 41.300 | s/d 11.07 WIB
+🎯 Range: BUY 39.937–40.063
+💪 Kekuatan sinyal: 47% (Lemah) · peluang 49% | RR 1:1.45
+SL 39.654 | TP1 40.500 | TP2 40.840 | s/d 12.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (03.22): 40.590
-+1 jam (04.07): 40.589
-+4 jam (07.07): 40.584
-+24 jam (03.07): 40.550
++15 mnt (04.22): 40.160
++1 jam (05.07): 40.158
++4 jam (08.07): 40.151
++24 jam (04.07): 40.096
 
 🕒 Jadwal
-03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 48%
-05.07–03.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 48%
+04.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi · backtest TP1 duluan 48%
+05.07–04.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 48%
 
-🧱 Level: R 41.800 · R 41.300 · R 40.840 · R 40.750 · P 40.500 · S 40.250 · S 39.870 · S 39.700 · S 39.610 · S 39.480 · S 39.200
-❌ Invalidasi: Candle H1 close di atas 41.106
+🧱 Level: R 41.800 · R 41.300 · R 40.840 · P 40.500 · R 40.250 · S 40.000 · S 39.870 · S 39.700 · S 39.610 · S 39.480 · S 39.200
+❌ Invalidasi: Candle H1 close di atas 40.597
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · LTCUSD · Bukan nasihat keuangan, selalu pakai SL.

@@ -1,24 +1,25 @@
-📊 MAPPING GBPUSD — Sab, 2 Jan 2027, 03.07 WIB
-Harga: 1.26669 | Bias: BEARISH (64%)
+📊 MAPPING GBPUSD — Sab, 2 Jan 2027, 04.07 WIB
+Harga: 1.26669 | Bias: BEARISH (65%)
 
 ➡️ KEPUTUSAN: JANGAN TRADING
 Data harga basi — tunggu sampai data kembali normal.
 ✓ trend H1 & harian turun
 ✓ momentum jual (RSI H1 36)
 ✓ dolar & yield riil menguat
+✕ Penghambat: berita cenderung positif untuk emas
 
 📈 Proyeksi
-+15 mnt (03.22): 1.26670
-+1 jam (04.07): 1.26666
-+4 jam (07.07): 1.26657
-+24 jam (03.07): 1.26628
++15 mnt (04.22): 1.26670
++1 jam (05.07): 1.26666
++4 jam (08.07): 1.26657
++24 jam (04.07): 1.26630
 
 🕒 Jadwal
-03.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
-05.07–03.07 NO TRADE: Pasar tutup
+04.07–05.07 TAKE PROFIT: Akhir sesi NY: amankan profit, kurangi posisi
+05.07–04.07 NO TRADE: Pasar tutup
 
 🧱 Level: R 1.27273 · R 1.27086 · R 1.27037 · R 1.26978 · P 1.26858 · R 1.26784 · S 1.26661 · S 1.26629 · S 1.26500 · S 1.26442 · S 1.26000
 ❌ Invalidasi: Tidak ada skenario aktif
-⚠️ Data harga basi (908 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Kabar, Clara
+⚠️ Data harga basi (968 menit tanpa pembaruan) — tidak ada rencana entry · Agent tanpa data cukup: Clara
 
 — Kantor Pine · GBPUSD · Bukan nasihat keuangan, selalu pakai SL.
