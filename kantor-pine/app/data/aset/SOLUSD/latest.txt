@@ -1,37 +1,37 @@
-📊 MAPPING SOLUSD — Sab, 2 Jan 2027, 19.07 WIB
-Harga: 57.630 | Bias: BEARISH (65%)
+📊 MAPPING SOLUSD — Sab, 2 Jan 2027, 20.07 WIB
+Harga: 57.510 | Bias: BEARISH (71%)
 
 ➡️ KEPUTUSAN: TUNGGU
-Sistem belum punya keunggulan teruji di SOLUSD (uji backtest -0.08R per trade). Pakai sebagai peta level saja — zona SELL 57.884–58.116.
-💪 Kekuatan 82% (Kuat) · Peluang TP1 duluan 50% (105 sampel backtest)
+Sistem belum punya keunggulan teruji di SOLUSD (uji backtest -0.08R per trade). Pakai sebagai peta level saja — zona SELL 57.712–57.928.
+💪 Kekuatan 87% (Kuat) · Peluang TP1 duluan 50% (105 sampel backtest)
 ✓ trend H1 & harian turun
-✓ momentum jual (RSI H1 35)
+✓ struktur lower high/lower low
 ✓ dolar & yield riil menguat
-❌ Batal bila candle H1 close di atas 58.639.
+❌ Batal bila candle H1 close di atas 58.412.
 
-🎯 Utama: SELL 57.884–58.116
-💪 Kekuatan sinyal: 82% (Kuat) · peluang 50% | RR 1:1.24
-SL 58.639 | TP1 57.210 | TP2 56.083 | s/d 03.07 WIB
+🎯 Utama: SELL 57.712–57.928
+💪 Kekuatan sinyal: 87% (Kuat) · peluang 50% | RR 1:1.03
+SL 58.412 | TP1 57.210 | TP2 56.044 | s/d 04.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
-🎯 Alternatif: BUY 57.094–57.326
-💪 Kekuatan sinyal: 19% (Lemah) · peluang 44% | RR 1:1.24
-SL 56.571 | TP1 58.000 | TP2 58.350 | s/d 03.07 WIB
+🎯 Alternatif: BUY 57.102–57.318
+💪 Kekuatan sinyal: 12% (Lemah) · peluang 44% | RR 1:1.03
+SL 56.618 | TP1 57.820 | TP2 58.350 | s/d 04.07 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (19.22): 57.640
-+1 jam (20.07): 57.617
-+4 jam (23.07): 57.592
-+24 jam (19.07): 57.529
++15 mnt (20.22): 57.520
++1 jam (21.07): 57.497
++4 jam (00.07): 57.472
++24 jam (20.07): 57.409
 
 🕒 Jadwal
-19.07–19.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 45%
+20.07–20.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 45%
 
-🧱 Level: R 61.310 · R 60.477 · R 60.240 · R 60.050 · P 59.413 · R 58.350 · R 58.000 · S 57.517 · S 57.210 · S 57.000
-❌ Invalidasi: Candle H1 close di atas 58.639
+🧱 Level: R 61.310 · R 60.477 · R 60.240 · R 60.050 · P 59.413 · R 58.350 · R 58.000 · R 57.820 · R 57.517 · S 57.210 · S 57.000
+❌ Invalidasi: Candle H1 close di atas 58.412
 ⚠️ Agent tanpa data cukup: Clara
 
 — Kantor Pine · SOLUSD · Bukan nasihat keuangan, selalu pakai SL.
