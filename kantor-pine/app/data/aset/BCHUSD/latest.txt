@@ -1,5 +1,5 @@
-📊 MAPPING BCHUSD — Sab, 2 Jan 2027, 18.07 WIB
-Harga: 177.20 | Bias: BEARISH (67%)
+📊 MAPPING BCHUSD — Sab, 2 Jan 2027, 18.17 WIB
+Harga: 177.50 | Bias: BEARISH (67%)
 
 ➡️ KEPUTUSAN: SELL
 SELL di 177.6–178.4 saat harga menyentuh zona.
@@ -11,26 +11,26 @@ SELL di 177.6–178.4 saat harga menyentuh zona.
 
 🎯 Utama: SELL 177.60–178.40
 💪 Kekuatan sinyal: 90% (Kuat) · peluang 52% | RR 1:1.63
-SL 180.21 | TP1 174.40 | TP2 171.37 | s/d 02.07 WIB
+SL 180.21 | TP1 174.40 | TP2 171.37 | s/d 02.17 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: BUY 176.10–176.90
 💪 Kekuatan sinyal: 11% (Lemah) · peluang 49% | RR 1:1.04
-SL 174.29 | TP1 178.80 | TP2 181.80 | s/d 02.07 WIB
+SL 174.29 | TP1 178.80 | TP2 181.80 | s/d 02.17 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (18.22): 177.21
-+1 jam (19.07): 177.19
-+4 jam (22.07): 177.25
-+24 jam (18.07): 176.94
++15 mnt (18.32): 177.51
++1 jam (19.17): 177.49
++4 jam (22.17): 177.55
++24 jam (18.17): 177.24
 
 🕒 Jadwal
-18.07–18.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 45%
+18.17–18.17 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 45%
 
-🧱 Level: R 186.30 · R 184.80 · P 181.80 · R 178.80 · R 178.00 · R 177.30 · S 176.50 · S 174.40
+🧱 Level: R 186.30 · R 184.80 · P 181.80 · R 178.80 · R 178.00 · S 177.30 · S 176.50 · S 174.40
 ❌ Invalidasi: Candle H1 close di atas 180.21
 ⚠️ Agent tanpa data cukup: Clara
 

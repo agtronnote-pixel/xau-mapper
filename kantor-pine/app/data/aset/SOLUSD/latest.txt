@@ -1,5 +1,5 @@
-📊 MAPPING SOLUSD — Sab, 2 Jan 2027, 18.07 WIB
-Harga: 57.690 | Bias: BEARISH (64%)
+📊 MAPPING SOLUSD — Sab, 2 Jan 2027, 18.17 WIB
+Harga: 57.720 | Bias: BEARISH (64%)
 
 ➡️ KEPUTUSAN: TUNGGU
 Sistem belum punya keunggulan teruji di SOLUSD (uji backtest -0.08R per trade). Pakai sebagai peta level saja — zona SELL 57.865–58.135.
@@ -11,24 +11,24 @@ Sistem belum punya keunggulan teruji di SOLUSD (uji backtest -0.08R per trade). 
 
 🎯 Utama: SELL 57.865–58.135
 💪 Kekuatan sinyal: 81% (Kuat) · peluang 50% | RR 1:1.07
-SL 58.741 | TP1 57.210 | TP2 55.777 | s/d 02.07 WIB
+SL 58.741 | TP1 57.210 | TP2 55.777 | s/d 02.17 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 🎯 Alternatif: BUY 57.382–57.652
 💪 Kekuatan sinyal: 19% (Lemah) · peluang 44% | RR 1:1.12
-SL 56.776 | TP1 58.350 | TP2 59.413 | s/d 02.07 WIB
+SL 56.776 | TP1 58.350 | TP2 59.413 | s/d 02.17 WIB
 Trigger: Entry saat harga menyentuh zona (sama dengan backtest)
 Manajemen: Tutup 50% di TP1 lalu geser SL ke titik impas; sisanya ke TP2. Batal bila candle H1 close melewati SL.
 
 📈 Proyeksi
-+15 mnt (18.22): 57.701
-+1 jam (19.07): 57.676
-+4 jam (22.07): 57.647
-+24 jam (18.07): 57.578
++15 mnt (18.32): 57.731
++1 jam (19.17): 57.706
++4 jam (22.17): 57.677
++24 jam (18.17): 57.607
 
 🕒 Jadwal
-18.07–18.07 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 45%
+18.17–18.17 WAIT: Akhir pekan: likuiditas tipis, gerakan bisa liar — kecilkan lot · backtest TP1 duluan 45%
 
 🧱 Level: R 61.310 · R 60.477 · R 60.240 · R 60.050 · P 59.413 · R 58.350 · R 58.000 · S 57.517 · S 57.210 · S 57.000
 ❌ Invalidasi: Candle H1 close di atas 58.741
